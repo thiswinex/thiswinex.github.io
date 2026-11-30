@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f5f2e9">
+  <title>VividLog · 三格日常漫画 V4</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f5f2e9;
+      --stock: #fffcf4;
+      --ink: #252921;
+      --muted: #5e6056;
+      --line: #cfc7b8;
+      --comic: #973e33;
+      --focus: #3b614e;
+      --serif: "Noto Serif CJK SC", "Songti SC", "SimSun", serif;
+      --sans: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-padding-top: 20px; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.55 var(--sans); }
+    h1, h2, h3, p { margin: 0; }
+    a { color: inherit; text-underline-offset: .24em; }
+    :focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
+
+    .sheet { width: min(calc(100% - 44px), 1100px); margin-inline: auto; }
+    .masthead { border-top: 4px solid var(--ink); padding: 16px 0 22px; }
+    .mastbar { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+    .brand { font: 600 23px/1 Georgia, serif; letter-spacing: .06em; }
+    .related { display: flex; flex-wrap: wrap; gap: 4px 18px; justify-content: end; }
+    .related a { padding-block: 8px; font-size: .875rem; }
+    .related a:hover, .credit a:hover { color: var(--comic); }
+    h1 { margin-top: clamp(20px, 4vw, 39px); font: 700 clamp(33px, 5vw, 62px)/1.18 var(--serif); }
+
+    .clip-group h2 .tab {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px 8px 0 0;
+      color: white;
+    }
+
+    main { padding-block: 27px 42px; }
+    .clip-group h2 {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 2px solid var(--ink);
+      font: 700 clamp(23px, 3vw, 35px)/1.25 var(--serif);
+    }
+    .tab { min-width: 1.9em; padding: .34em; }
+    #f { --accent: var(--comic); }
+    #f .tab { background: var(--comic); }
+    .clips { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 15px; }
+    .clip { min-width: 0; border: 1px solid var(--line); background: var(--stock); }
+    .clip-head { display: flex; justify-content: space-between; gap: 5px 12px; flex-wrap: wrap; align-items: baseline; padding: 11px 12px; }
+    .clip h3 { font-size: 1.058rem; }
+    .clip-meta { color: var(--muted); font-size: .875rem; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: contain; background: #171a19; }
+    .actions { padding-inline: 12px; }
+    .actions a { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); font-size: .9rem; }
+    .actions a:hover { color: var(--ink); }
+    .credit { padding: 15px 0 28px; border-top: 1px solid var(--line); color: var(--muted); font-size: .875rem; }
+
+    @media (max-width: 830px) {
+      .clips { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 560px) {
+      .sheet { width: calc(100% - 28px); }
+      .masthead { padding: 10px 0 15px; }
+      .brand { font-size: 20px; }
+      .related { gap: 0 11px; }
+      .related a { font-size: .79rem; min-height: 44px; display: inline-flex; align-items: center; }
+      main { padding-top: 19px; }
+      .clips { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead sheet">
+    <div class="mastbar">
+      <span class="brand">VividLog</span>
+      <nav class="related" aria-label="其他预览">
+        <a href="../">七条视频评审</a>
+        <a href="../f-v3/">F V3 对照</a>
+        <a href="../f-v2/">F V2</a>
+        <a href="../fg-v1/">F / G 初版</a>
+      </nav>
+    </div>
+    <h1>三格日常漫画 V4</h1>
+  </header>
+
+  <main class="sheet">
+    <section id="f" class="clip-group" aria-labelledby="f-title">
+      <h2 id="f-title"><span class="tab">F</span> 三种格数</h2>
+      <div class="clips">
+        <article class="clip" aria-labelledby="f-dali-title">
+          <header class="clip-head"><h3 id="f-dali-title">大理旅拍</h3><p class="clip-meta">3 格 · 9.93 秒</p></header>
+          <video controls playsinline preload="metadata" width="720" height="1280" src="media/f-3-dali.mp4" poster="posters/f-3-dali.jpg" aria-label="三格日常漫画，大理旅拍，3 格"></video>
+          <div class="actions"><a href="originals/f-3-dali.mp4" download="三格日常漫画-大理旅拍-3格.mp4">下载原片</a></div>
+        </article>
+        <article class="clip" aria-labelledby="f-zoo-title">
+          <header class="clip-head"><h3 id="f-zoo-title">亲子动物园</h3><p class="clip-meta">4 格 · 12.50 秒</p></header>
+          <video controls playsinline preload="metadata" width="720" height="1280" src="media/f-4-zoo.mp4" poster="posters/f-4-zoo.jpg" aria-label="三格日常漫画，亲子动物园，4 格"></video>
+          <div class="actions"><a href="originals/f-4-zoo.mp4" download="三格日常漫画-亲子动物园-4格.mp4">下载原片</a></div>
+        </article>
+        <article class="clip" aria-labelledby="f-outing-title">
+          <header class="clip-head"><h3 id="f-outing-title">日常逛街</h3><p class="clip-meta">6 格 · 13.77 秒</p></header>
+          <video controls playsinline preload="metadata" width="720" height="1280" src="media/f-6-outing.mp4" poster="posters/f-6-outing.jpg" aria-label="三格日常漫画，日常逛街，6 格"></video>
+          <div class="actions"><a href="originals/f-6-outing.mp4" download="三格日常漫画-日常逛街-6格.mp4">下载原片</a></div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="credit sheet">
+    <p>配乐由 Kevin MacLeod 创作 · 《Vibing Over Venus》 · <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a> · 音轨随成片剪辑</p>
+  </footer>
+
+  <script>
+    const players = document.querySelectorAll('video');
+    for (const player of players) {
+      player.addEventListener('play', () => {
+        for (const other of players) {
+          if (other !== player && !other.paused) other.pause();
+        }
+      });
+    }
+  </script>
+</body>
+</html>
