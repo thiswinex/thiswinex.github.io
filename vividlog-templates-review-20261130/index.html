@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#19171b"><title>VividLog 模板精选</title><style>
+:root {color-scheme:dark; --ink:#f3eae0; --muted:#b8aea9; --page:#19171b; --well:#111015; --edge:#40383e; --accent:#edc394;
+  font-family:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif; background:var(--page); color:var(--ink)}
+*,*::before,*::after {box-sizing:border-box}
+body {margin:0}
+.wrap {width:min(100% - 64px, 1440px); margin:auto}
+header {display:flex; align-items:flex-end; justify-content:space-between; gap:24px; padding:36px 0 24px; border-bottom:1px solid var(--edge)}
+h1 {font-size:clamp(1.55rem,3.8vw,3.55rem); letter-spacing:-.045em; line-height:1.17; margin:0 0 .38em; font-weight:680}
+.brand {font-family:Georgia,"Times New Roman",serif; color:var(--accent); font-weight:400; margin-right:.25em}
+header p {color:var(--muted); margin:0; line-height:1.65}
+nav {display:flex; gap:8px; flex-shrink:0}
+nav a {border:1px solid var(--edge); border-radius:100px; padding:9px 14px; color:var(--ink); font-size:.875rem; text-decoration:none}
+nav a:hover {border-color:var(--accent)}
+section {scroll-margin-top:16px}
+h2 {font-size:1.25rem; font-weight:650; margin:27px 0 16px; letter-spacing:.015em}
+.grid {display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px}
+article {min-width:0; background:#211e23; border:1px solid #383039; border-radius:12px; padding:13px 13px 10px; display:flex; flex-direction:column}
+article h3 {margin:1px 0 6px; font-size:1.07rem; font-weight:680}
+article p {margin:0; font-size:.875rem; line-height:1.6; color:var(--muted); min-height:3.2em}
+.glass {--height:clamp(330px,59vh,565px); --controls:78px; position:relative;
+  width:min(100%,calc((var(--height) - var(--controls)) * var(--ratio)));
+  margin:12px auto 0; padding-bottom:var(--controls); overflow:hidden; background:var(--well); border-radius:7px}
+.glass::before {content:''; display:block; padding-top:calc(100% / var(--ratio))}
+.glass video {position:absolute; inset:0; width:100%; height:100%; min-width:0; min-height:0; display:block;
+  object-fit:contain; object-position:center top; background:var(--well)}
+.download {align-self:flex-start; color:var(--accent); min-height:36px; display:inline-flex; align-items:center;
+  margin-top:3px; font-size:.86rem; text-decoration-thickness:1px; text-underline-offset:4px}
+.archive {margin-top:26px; border-top:1px solid var(--edge); padding-bottom:5px}
+footer {border-top:1px solid var(--edge); margin:27px 0 0; padding:16px 0 28px; color:var(--muted);
+  font-size:.79rem; line-height:1.65}
+footer a {color:var(--accent)}
+a:focus-visible, video:focus-visible {outline:2px solid var(--accent); outline-offset:3px}
+@media (max-width:1100px) {
+  .grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:620px) {
+  .wrap {width:calc(100% - 28px)}
+  header {display:block; padding:22px 0 17px}
+  header p {font-size:.9rem}
+  nav {margin-top:12px}
+  nav a {display:inline-flex; align-items:center; min-height:42px}
+  h2 {margin-top:19px}
+  .grid {grid-template-columns:minmax(0,1fr); gap:13px}
+  article {padding:12px 10px 8px}
+  article p {min-height:0}
+  .glass {--height:clamp(350px,63svh,575px); margin-top:10px}
+  .download {min-height:44px}
+}
+</style></head>
+<body><div class="wrap">
+<header><div><h1><span class="brand">VividLog</span> 模板精选</h1>
+<p>看完欢迎直接回复，你更想用哪一套记录日常？</p></div>
+<nav aria-label="片单分区"><a href="#updated">新版模板</a><a href="#archive">早期参考</a></nav></header>
+<main><section id="updated" aria-labelledby="updated-title"><h2 id="updated-title">新版模板</h2><div class="grid"><article aria-labelledby="title-depth-layers">
+<h3 id="title-depth-layers">画境叠层</h3><p>水墨画慢慢变成实拍，远景、人物和细节在同一幅画里展开。</p>
+<div class="glass" style="--ratio:0.5625000000">
+<video id="depth-layers" aria-label="画境叠层" controls playsinline webkit-playsinline x5-playsinline
+ preload="none" poster="media/depth-layers.jpg" src="media/depth-layers.mp4"></video>
+</div><a class="download" download href="originals/depth-layers.mp4" aria-label="下载画境叠层原画">下载原画</a></article>
+<article aria-labelledby="title-scrapbook-wall">
+<h3 id="title-scrapbook-wall">棉纸手账墙</h3><p>四段视频像拍立得贴在纸上，小人带着视线挨张看。</p>
+<div class="glass" style="--ratio:0.5625000000">
+<video id="scrapbook-wall" aria-label="棉纸手账墙" controls playsinline webkit-playsinline x5-playsinline
+ preload="none" poster="media/scrapbook-wall.jpg" src="media/scrapbook-wall.mp4"></video>
+</div><a class="download" download href="originals/scrapbook-wall.mp4" aria-label="下载棉纸手账墙原画">下载原画</a></article>
+<article aria-labelledby="title-editorial-bento">
+<h3 id="title-editorial-bento">杂志拼版画报</h3><p>三格同时在动，主画面随版式换位，最后定格成一张封面。</p>
+<div class="glass" style="--ratio:0.5625000000">
+<video id="editorial-bento" aria-label="杂志拼版画报" controls playsinline webkit-playsinline x5-playsinline
+ preload="none" poster="media/editorial-bento.jpg" src="media/editorial-bento.mp4"></video>
+</div><a class="download" download href="originals/editorial-bento.mp4" aria-label="下载杂志拼版画报原画">下载原画</a></article>
+<article aria-labelledby="title-modern-relay">
+<h3 id="title-modern-relay">电影分镜接力</h3><p>四格轮流拉近铺满屏幕，最后一幕变成漫画。</p>
+<div class="glass" style="--ratio:0.5625000000">
+<video id="modern-relay" aria-label="电影分镜接力" controls playsinline webkit-playsinline x5-playsinline
+ preload="none" poster="media/modern-relay.jpg" src="media/modern-relay.mp4"></video>
+</div><a class="download" download href="originals/modern-relay.mp4" aria-label="下载电影分镜接力原画">下载原画</a></article></div></section>
+<section class="archive" id="archive" aria-labelledby="archive-title"><h2 id="archive-title">早期参考</h2><div class="grid"><article aria-labelledby="title-ink-reveal">
+<h3 id="title-ink-reveal">水墨显影</h3><p>几层实拍依次从水墨底图里晕开。</p>
+<div class="glass" style="--ratio:0.7500000000">
+<video id="ink-reveal" aria-label="水墨显影" controls playsinline webkit-playsinline x5-playsinline
+ preload="none" poster="media/ink-reveal.jpg" src="media/ink-reveal.mp4"></video>
+</div><a class="download" download href="originals/ink-reveal.mp4" aria-label="下载水墨显影原画">下载原画</a></article>
+<article aria-labelledby="title-scrapbook-tour">
+<h3 id="title-scrapbook-tour">手账巡演</h3><p>拍立得一张张抬起来播放，小贴纸在旁边串场。</p>
+<div class="glass" style="--ratio:0.5625000000">
+<video id="scrapbook-tour" aria-label="手账巡演" controls playsinline webkit-playsinline x5-playsinline
+ preload="none" poster="media/scrapbook-tour.jpg" src="media/scrapbook-tour.mp4"></video>
+</div><a class="download" download href="originals/scrapbook-tour.mp4" aria-label="下载手账巡演原画">下载原画</a></article>
+<article aria-labelledby="title-comic-relay">
+<h3 id="title-comic-relay">气球字接力</h3><p>镜头在异形格子里接龙，气泡和立体大字一起收尾。</p>
+<div class="glass" style="--ratio:0.7500000000">
+<video id="comic-relay" aria-label="气球字接力" controls playsinline webkit-playsinline x5-playsinline
+ preload="none" poster="media/comic-relay.jpg" src="media/comic-relay.mp4"></video>
+</div><a class="download" download href="originals/comic-relay.mp4" aria-label="下载气球字接力原画">下载原画</a></article></div></section></main>
+<footer>新版配乐《Guzheng City》《Carefree》《Vibing Over Venus》《Life of Riley》由 Kevin MacLeod
+（<a href="https://incompetech.com/">Incompetech</a>）创作，采用 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC BY 4.0</a> 许可。</footer>
+</div><script>
+document.addEventListener('play', function (event) {
+  if (!(event.target instanceof HTMLVideoElement)) return;
+  for (const video of document.querySelectorAll('video')) {
+    if (video !== event.target && !video.paused) video.pause();
+  }
+}, true);
+</script></body></html>
