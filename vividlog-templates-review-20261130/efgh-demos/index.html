@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f5f2e9">
+  <title>VividLog · 四套模板静帧</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper:#f5f2e9;
+      --white:#fffdf6;
+      --ink:#252921;
+      --muted:#595b50;
+      --line:#ccc5b5;
+      --signal:#9b402f;
+      --serif:"Noto Serif CJK SC","Songti SC","SimSun",serif;
+      --sans:"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif;
+    }
+    *, *::before, *::after {box-sizing:border-box}
+    html {scroll-padding-top:20px}
+    body {
+      margin:0;
+      background:var(--paper);
+      color:var(--ink);
+      font-family:var(--sans);
+      line-height:1.65;
+    }
+    a {color:inherit;text-decoration:none}
+    a:focus-visible, button:focus-visible {outline:2px solid #217869;outline-offset:4px}
+    .sheet {width:min(100% - 56px,1280px);margin-inline:auto}
+    .masthead {padding:24px 0 32px;border-top:4px solid var(--ink)}
+    .mastbar {display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand {font:600 22px Georgia,serif;letter-spacing:.08em}
+    .back {color:var(--signal);font-size:14px;padding:7px 0;text-decoration:underline;text-underline-offset:4px}
+    .headline {padding-top:34px;display:grid;grid-template-columns:1fr minmax(0,320px);align-items:end;gap:20px}
+    h1,h2,p {margin:0}
+    h1 {font:600 clamp(31px,5.4vw,64px)/1.22 var(--serif);letter-spacing:.035em}
+    .intro {color:var(--muted);font-size:14px;padding-bottom:3px}
+    .index {border-block:1px solid var(--line)}
+    .index .sheet {display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+    .index a {display:flex;align-items:center;gap:10px;padding:10px 4px 10px 0;font-size:14px}
+    .index span {color:var(--signal);font:600 17px Georgia,serif}
+    .index a:hover,.back:hover {color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+    .gallery {padding:24px 0 64px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .card {background:var(--white);border:1px solid var(--line);min-width:0;display:flex;flex-direction:column}
+    .card-head {display:grid;grid-template-columns:38px minmax(0,1fr);align-items:center;padding:15px 16px;gap:12px}
+    .symbol {color:var(--signal);font:500 32px/1 Georgia,serif}
+    h2 {font:600 clamp(19px,2.35vw,27px)/1.35 var(--serif)}
+    .figure {margin:0}
+    .image-link {
+      display:flex;align-items:center;justify-content:center;
+      background:#eee8d9;border-block:1px solid var(--line);
+      height:clamp(245px,36vw,412px);padding:10px;cursor:zoom-in;
+    }
+    .image-link img {display:block;width:100%;height:100%;object-fit:contain;min-width:0;min-height:0}
+    .figure-actions {display:flex;flex-wrap:wrap;gap:8px 15px;padding:11px 16px;border-bottom:1px solid var(--line)}
+    .figure-actions a,.viewer-actions a,.close {
+      color:var(--signal);font-size:13px;text-decoration:underline;text-underline-offset:4px;
+      padding:4px 0;display:inline-flex;align-items:center;gap:5px;
+    }
+    .figure-actions a:hover,.viewer-actions a:hover,.close:hover {color:var(--ink)}
+    dl {display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;margin:0;padding:17px 16px 18px;font-size:14px}
+    dt {font-weight:650;letter-spacing:.06em;color:var(--ink)}
+    dd {margin:0;color:var(--muted);min-width:0}
+    .engineering {font-size:13px;color:#704032;padding:0 16px 17px}
+    dialog {
+      width:min(100% - 24px,1500px);max-width:none;max-height:calc(100% - 20px);
+      overflow:auto;padding:12px;border:1px solid var(--line);background:var(--white);color:var(--ink)
+    }
+    dialog::backdrop {background:#24231de0}
+    .viewer-head {display:flex;justify-content:space-between;align-items:center;gap:8px 14px;flex-wrap:wrap;padding:0 1px 10px}
+    .viewer-title {font:600 clamp(17px,2vw,24px)/1.3 var(--serif)}
+    .viewer-actions {display:flex;gap:13px;flex-wrap:wrap}
+    .close {border:0;background:transparent;font-family:inherit;cursor:pointer}
+    .viewer-media {display:block;width:100%;height:calc(100svh - 118px);max-height:1020px;min-height:0;object-fit:contain;background:#eee8d9}
+    @media (min-width:1200px) {
+      .gallery {grid-template-columns:repeat(4,minmax(0,1fr))}
+      .image-link {height:clamp(360px,30.6vw,460px)}
+    }
+    @media (max-width:720px) {
+      .sheet {width:calc(100% - 28px)}
+      .masthead {padding:18px 0 19px}
+      .headline {display:block;padding-top:24px}
+      .intro {margin-top:10px;font-size:13px}
+      .index a {gap:4px;font-size:11px;padding:8px 1px 8px 0}
+      .index span {font-size:14px}
+      .gallery {grid-template-columns:minmax(0,1fr);padding-top:15px;gap:14px}
+      .card-head {padding:12px}
+      .image-link {height:min(370px,52svh);min-height:188px;padding:6px}
+      dl {padding:15px 12px;font-size:13px;gap:7px 12px}
+      .figure-actions {padding:8px 12px}
+      .engineering {padding:0 12px 13px}
+      dialog {padding:7px}
+      .viewer-media {height:calc(100svh - 120px)}
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead sheet">
+    <div class="mastbar"><span class="brand">VividLog</span><a class="back" href="../">返回视频页</a></div>
+    <div class="headline">
+      <h1>四套模板静帧</h1>
+      <p class="intro">对照观看四种画面的焦点与转场构想。点击画板可放大，保留全画幅。</p>
+    </div>
+  </header>
+  <nav class="index" aria-label="模板索引">
+    <div class="sheet">
+      <a href="#e"><span>E</span>粉笔涂鸦</a>
+      <a href="#f"><span>F</span>日常漫画</a>
+      <a href="#g"><span>G</span>文件夹</a>
+      <a href="#h"><span>H</span>邮票任意门</a>
+    </div>
+  </nav>
+  <main class="sheet gallery">
+    <article class="card" id="e" aria-labelledby="e-title">
+      <header class="card-head"><span class="symbol" aria-hidden="true">E</span><h2 id="e-title">Live 粉笔涂鸦贴</h2></header>
+      <figure class="figure">
+        <a class="image-link" href="e-live-chalk.jpg" data-title="E · Live 粉笔涂鸦贴" aria-label="放大 Live 粉笔涂鸦贴" aria-haspopup="dialog">
+          <img src="e-live-chalk.jpg" alt="湖面为背景，人物和咖啡出现在小窗里，粉笔线勾勒画框">
+        </a>
+        <figcaption class="figure-actions"><a href="e-live-chalk.jpg">打开原图</a><a href="e-live-chalk.jpg" download>下载 JPG</a></figcaption>
+      </figure>
+      <dl>
+        <dt>风格</dt><dd>湖面作为流动背景，人物与咖啡小窗由粉笔边框串联。</dd>
+        <dt>节奏</dt><dd>先看湖面，再沿粉笔线转向人物和咖啡。</dd>
+        <dt>AI</dt><dd>为实拍画面生成粉笔小动物和涂鸦，线条跟随小窗的边框。</dd>
+      </dl>
+    </article>
+    <article class="card" id="f" aria-labelledby="f-title">
+      <header class="card-head"><span class="symbol" aria-hidden="true">F</span><h2 id="f-title">三格日常漫画</h2></header>
+      <figure class="figure">
+        <a class="image-link" href="f-daily-comic.jpg" data-title="F · 三格日常漫画" aria-label="放大三格日常漫画" aria-haspopup="dialog">
+          <img src="f-daily-comic.jpg" alt="上格黑白咖啡，下格黑白街景，中格的彩色人物与帽子跨过格线和珊瑚红时间字">
+        </a>
+        <figcaption class="figure-actions"><a href="f-daily-comic.jpg">打开原图</a><a href="f-daily-comic.jpg" download>下载 JPG</a></figcaption>
+      </figure>
+      <dl>
+        <dt>风格</dt><dd>黑白咖啡和树荫街景夹住中间的彩色人物，时间字用珊瑚红。</dd>
+        <dt>节奏</dt><dd>咖啡开场，人物接住视线，最后落在「今天也要慢下来」。</dd>
+        <dt>AI</dt><dd>提取人物前景。帽子越过格线，压在 15:22 前面。</dd>
+      </dl>
+    </article>
+    <article class="card" id="g" aria-labelledby="g-title">
+      <header class="card-head"><span class="symbol" aria-hidden="true">G</span><h2 id="g-title">彩色文件夹抽屉</h2></header>
+      <figure class="figure">
+        <a class="image-link" href="g-color-folders.jpg" data-title="G · 彩色文件夹抽屉" aria-label="放大彩色文件夹抽屉" aria-haspopup="dialog">
+          <img src="g-color-folders.jpg" alt="带顺序和颜色标签的文件夹堆叠，撕纸视频窗在不同层露出">
+        </a>
+        <figcaption class="figure-actions"><a href="g-color-folders.jpg">打开原图</a><a href="g-color-folders.jpg" download>下载 JPG</a></figcaption>
+      </figure>
+      <dl>
+        <dt>风格</dt><dd>按顺序叠放彩色文件夹，撕纸窗里露出多段实拍。</dd>
+        <dt>节奏</dt><dd>每次抽出一个标签，对应片段来到前层，其他片段仍留在画面里。</dd>
+        <dt>AI</dt><dd>生成纸纹和撕边，配合实拍画面形成前后层次。</dd>
+      </dl>
+      <p class="engineering">工程落地时会将撕纸视频窗纵向放大至 68%–74% 屏高。</p>
+    </article>
+    <article class="card" id="h" aria-labelledby="h-title">
+      <header class="card-head"><span class="symbol" aria-hidden="true">H</span><h2 id="h-title">邮票任意门</h2></header>
+      <figure class="figure">
+        <a class="image-link" href="h-postage-portal.jpg" data-title="H · 邮票任意门" aria-label="放大邮票任意门" aria-haspopup="dialog">
+          <img src="h-postage-portal.jpg" alt="大理实拍街景中嵌有同景水粉邮窗，一名行人经过下齿沿，旁边有两枚小邮票">
+        </a>
+        <figcaption class="figure-actions"><a href="h-postage-portal.jpg">打开原图</a><a href="h-postage-portal.jpg" download>下载 JPG</a></figcaption>
+      </figure>
+      <dl>
+        <dt>风格</dt><dd>大理实拍街景嵌入画有同一场景的水粉邮窗，旁边放两枚收藏邮票。</dd>
+        <dt>节奏</dt><dd>先看整条街，再聚焦邮窗，行人从下沿经过后，两枚小邮票提示其他片段。</dd>
+        <dt>AI</dt><dd>根据原帧生成对位水粉画，并提取行人前景，让行人从齿孔跟前走过。</dd>
+      </dl>
+    </article>
+  </main>
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <div class="viewer-head">
+      <span class="viewer-title" id="viewer-title"></span>
+      <div class="viewer-actions">
+        <a id="viewer-original" href="#">打开原图</a>
+        <a id="viewer-download" href="#" download>下载 JPG</a>
+        <button type="button" class="close" id="close-viewer" autofocus>关闭</button>
+      </div>
+    </div>
+    <img class="viewer-media" id="viewer-image" alt="">
+  </dialog>
+  <script>
+    (() => {
+      const viewer = document.querySelector('#viewer');
+      const content = document.querySelector('#viewer-image');
+      let activeLink;
+      for (const link of document.querySelectorAll('.image-link')) {
+        link.addEventListener('click', event => {
+          if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey || !viewer.showModal) return;
+          event.preventDefault();
+          activeLink = link;
+          const img = link.querySelector('img');
+          content.src = img.currentSrc || img.src;
+          content.alt = img.alt;
+          document.querySelector('#viewer-title').textContent = link.dataset.title;
+          document.querySelector('#viewer-original').href = link.href;
+          document.querySelector('#viewer-download').href = link.href;
+          viewer.showModal();
+        });
+      }
+      document.querySelector('#close-viewer').addEventListener('click', () => viewer.close());
+      viewer.addEventListener('click', event => {
+        if (event.target === viewer) viewer.close();
+      });
+      viewer.addEventListener('close', () => {
+        content.removeAttribute('src');
+        if (activeLink) activeLink.focus();
+      });
+    })();
+  </script>
+</body>
+</html>
