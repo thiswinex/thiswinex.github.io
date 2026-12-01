@@ -1,0 +1,219 @@
+{
+  "status": "passed",
+  "official_sha256": "3a5f8abf1f6145923f8437180ceeb8cbe1258feff5e8a012c651f9c3c9c28f8c",
+  "identity": {
+    "schema": "vividlog.template-identity/1",
+    "template": "daily_comic",
+    "native_baseline": "5151c141",
+    "native_path": "daily_comic.py",
+    "checks": {
+      "hook/full_page_ink": {
+        "frames": 39,
+        "phase_frames": 39,
+        "passed": true
+      },
+      "hook/ink_panels": {
+        "frames": 39,
+        "phase_frames": 39,
+        "passed": true
+      },
+      "body/full_page_ink": {
+        "frames": 345,
+        "phase_frames": 345,
+        "passed": true
+      },
+      "body/ink_panels": {
+        "frames": 345,
+        "phase_frames": 345,
+        "passed": true
+      },
+      "body/speaker_bubble": {
+        "frames": 297,
+        "phase_frames": 345,
+        "passed": true
+      },
+      "outro/full_page_ink": {
+        "frames": 60,
+        "phase_frames": 60,
+        "passed": true
+      },
+      "outro/ink_panels": {
+        "frames": 60,
+        "phase_frames": 60,
+        "passed": true
+      },
+      "decoded_signature": {
+        "passed": true,
+        "maximum_dark_ink_fraction": 0.22044324417009603
+      }
+    },
+    "status": "passed"
+  },
+  "metrics": {
+    "privacy_hits": 0,
+    "back_view_slots": 0,
+    "same_subject_slots": 1,
+    "text_dominant_hero": 0,
+    "low_value_slots": 0,
+    "distinct_scenes": {
+      "selected": 4,
+      "available": 4
+    },
+    "hook_quality": true,
+    "face_or_text_cut": 0,
+    "headroom_violations": 0,
+    "font_fallback": 0,
+    "min_text_px": {
+      "title": 104,
+      "body": 48,
+      "metadata": "absent"
+    },
+    "safe_area_violations": 0,
+    "fabricated_metadata": 0,
+    "caption_lint": true,
+    "max_window_area": 0.3727830825617284,
+    "gray_area_ratio": 0.1854062395729069,
+    "slot_color_spread": {
+      "lightness": 0.2177,
+      "temperature": 0.0112
+    },
+    "has_outro": true,
+    "fps": 30,
+    "duplicate_frame_ratio": 0.0,
+    "h3_calls": 0,
+    "blur_pad_pixels": 0,
+    "max_anchor_jump_px": 0,
+    "no_hard_layout_jump": true,
+    "single_focus_hierarchy": true,
+    "no_empty_caption_cell": true,
+    "native_motion_recap": true,
+    "template_identity": true,
+    "breakout_slots": 0
+  },
+  "motion": {
+    "geometry": {
+      "hard_steps": [],
+      "moving_steps": {
+        "main": 0,
+        "comic-page-0": 11,
+        "comic-page-1": 11
+      },
+      "tracked_keys": [
+        "comic-page-0",
+        "comic-page-1",
+        "main"
+      ]
+    },
+    "minimum_focus_ratio": 3.4295,
+    "minimum_luma_advantage": 16.534,
+    "minimum_chroma_advantage": 4.8,
+    "focus_failures": [],
+    "caption_failures": [],
+    "companion_fraction": 1.0,
+    "recap_slots": [
+      3,
+      4,
+      5
+    ]
+  },
+  "rhythm": {
+    "track": "vibing-over-venus",
+    "bpm": 94.0,
+    "transitions": [
+      {
+        "frame": 39,
+        "beat_seconds": 1.316596,
+        "offset_ms": -16.596,
+        "slot_frames": 58
+      },
+      {
+        "frame": 97,
+        "beat_seconds": 3.231489,
+        "offset_ms": 1.844,
+        "slot_frames": 57
+      },
+      {
+        "frame": 154,
+        "beat_seconds": 5.146383,
+        "offset_ms": -13.05,
+        "slot_frames": 58
+      },
+      {
+        "frame": 212,
+        "beat_seconds": 7.061277,
+        "offset_ms": 5.39,
+        "slot_frames": 57
+      },
+      {
+        "frame": 269,
+        "beat_seconds": 8.97617,
+        "offset_ms": -9.503,
+        "slot_frames": 58
+      },
+      {
+        "frame": 327,
+        "beat_seconds": 10.891064,
+        "offset_ms": 8.936,
+        "slot_frames": 57
+      },
+      {
+        "frame": 384,
+        "beat_seconds": 12.805957,
+        "offset_ms": -5.957
+      }
+    ],
+    "opening_start_frame": 0,
+    "score_first_beat_seconds": 0.04,
+    "foley": "none",
+    "max_beat_offset_ms": 16.596
+  },
+  "opening": {
+    "title": "红灯笼挂满",
+    "visible_evidence": "两帧中建筑檐下均可见成排红色灯笼。"
+  },
+  "diary": {
+    "lines": {
+      "S06": "看红灯笼亮着",
+      "S17": "看远山云雾散",
+      "S15": "捧着蝴蝶染布",
+      "S12": "伸手碰蓝印花布",
+      "S07": "想绕圆楼走圈",
+      "S02": "先摸石墙凉意"
+    },
+    "closing": "翻翻旧时光"
+  },
+  "transition_strips": [
+    {
+      "frame": 0,
+      "path": "transitions/f-dali/t00-f000.jpg"
+    },
+    {
+      "frame": 39,
+      "path": "transitions/f-dali/t01-f039.jpg"
+    },
+    {
+      "frame": 97,
+      "path": "transitions/f-dali/t02-f097.jpg"
+    },
+    {
+      "frame": 154,
+      "path": "transitions/f-dali/t03-f154.jpg"
+    },
+    {
+      "frame": 212,
+      "path": "transitions/f-dali/t04-f212.jpg"
+    },
+    {
+      "frame": 269,
+      "path": "transitions/f-dali/t05-f269.jpg"
+    },
+    {
+      "frame": 327,
+      "path": "transitions/f-dali/t06-f327.jpg"
+    },
+    {
+      "frame": 384,
+      "path": "transitions/f-dali/t07-f384.jpg"
+    }
+  ]
+}

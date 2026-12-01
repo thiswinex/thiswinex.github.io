@@ -1,0 +1,215 @@
+{
+  "status": "passed",
+  "official_sha256": "042763716d37a662a8adb15f440c38ddbd15be8f4497e33eea4530cddf275691",
+  "identity": {
+    "schema": "vividlog.template-identity/1",
+    "template": "daily_comic",
+    "native_baseline": "5151c141",
+    "native_path": "daily_comic.py",
+    "checks": {
+      "hook/full_page_ink": {
+        "frames": 39,
+        "phase_frames": 39,
+        "passed": true
+      },
+      "hook/ink_panels": {
+        "frames": 39,
+        "phase_frames": 39,
+        "passed": true
+      },
+      "body/full_page_ink": {
+        "frames": 288,
+        "phase_frames": 288,
+        "passed": true
+      },
+      "body/ink_panels": {
+        "frames": 288,
+        "phase_frames": 288,
+        "passed": true
+      },
+      "body/speaker_bubble": {
+        "frames": 178,
+        "phase_frames": 288,
+        "passed": true
+      },
+      "outro/full_page_ink": {
+        "frames": 60,
+        "phase_frames": 60,
+        "passed": true
+      },
+      "outro/ink_panels": {
+        "frames": 60,
+        "phase_frames": 60,
+        "passed": true
+      },
+      "opaque_foreground": {
+        "frames": 58,
+        "required": true,
+        "passed": true
+      },
+      "decoded_signature": {
+        "passed": true,
+        "maximum_dark_ink_fraction": 0.20108882030178327
+      }
+    },
+    "status": "passed"
+  },
+  "metrics": {
+    "privacy_hits": 0,
+    "back_view_slots": 1,
+    "same_subject_slots": 1,
+    "text_dominant_hero": 0,
+    "low_value_slots": 0,
+    "distinct_scenes": {
+      "selected": 3,
+      "available": 3
+    },
+    "hook_quality": true,
+    "face_or_text_cut": 0,
+    "headroom_violations": 0,
+    "font_fallback": 0,
+    "min_text_px": {
+      "body": 48,
+      "metadata": 30,
+      "title": 104
+    },
+    "safe_area_violations": 0,
+    "fabricated_metadata": 0,
+    "caption_lint": true,
+    "max_window_area": 0.3727830825617284,
+    "gray_area_ratio": 0.1815754946645618,
+    "slot_color_spread": {
+      "lightness": 0.0087,
+      "temperature": 0.0133
+    },
+    "has_outro": true,
+    "fps": 30,
+    "duplicate_frame_ratio": 0.0,
+    "h3_calls": 0,
+    "blur_pad_pixels": 0,
+    "max_anchor_jump_px": 0,
+    "no_hard_layout_jump": true,
+    "single_focus_hierarchy": true,
+    "no_empty_caption_cell": true,
+    "native_motion_recap": true,
+    "f_foreground_opaque": true,
+    "f_foreground_full_focus": true,
+    "template_identity": true,
+    "breakout_slots": 1
+  },
+  "motion": {
+    "geometry": {
+      "hard_steps": [],
+      "moving_steps": {
+        "main": 0,
+        "comic-page-0": 11,
+        "comic-page-1": 11
+      },
+      "tracked_keys": [
+        "comic-page-0",
+        "comic-page-1",
+        "main"
+      ]
+    },
+    "minimum_focus_ratio": 3.06158,
+    "minimum_luma_advantage": 13.873,
+    "minimum_chroma_advantage": 14.806,
+    "focus_failures": [],
+    "caption_failures": [],
+    "companion_fraction": 1.0,
+    "recap_slots": [
+      2,
+      3,
+      4
+    ]
+  },
+  "rhythm": {
+    "track": "vibing-over-venus",
+    "bpm": 94.0,
+    "transitions": [
+      {
+        "frame": 39,
+        "beat_seconds": 1.316596,
+        "offset_ms": -16.596,
+        "slot_frames": 58
+      },
+      {
+        "frame": 97,
+        "beat_seconds": 3.231489,
+        "offset_ms": 1.844,
+        "slot_frames": 57
+      },
+      {
+        "frame": 154,
+        "beat_seconds": 5.146383,
+        "offset_ms": -13.05,
+        "slot_frames": 58
+      },
+      {
+        "frame": 212,
+        "beat_seconds": 7.061277,
+        "offset_ms": 5.39,
+        "slot_frames": 57
+      },
+      {
+        "frame": 269,
+        "beat_seconds": 8.97617,
+        "offset_ms": -9.503,
+        "slot_frames": 58
+      },
+      {
+        "frame": 327,
+        "beat_seconds": 10.891064,
+        "offset_ms": 8.936
+      }
+    ],
+    "opening_start_frame": 0,
+    "score_first_beat_seconds": 0.04,
+    "foley": "none",
+    "max_beat_offset_ms": 16.596
+  },
+  "opening": {
+    "title": "木桌剥葡萄",
+    "visible_evidence": "白衣幼儿坐在木桌前，双手在透明盒上方剥紫红色葡萄。"
+  },
+  "diary": {
+    "lines": {
+      "S04": "先吃颗葡萄",
+      "S06": "低头找吃的",
+      "S03": "抱紧别乱动",
+      "S01": "先走进去看看",
+      "S07": "隔着栏杆看"
+    },
+    "closing": "画下这瞬间"
+  },
+  "transition_strips": [
+    {
+      "frame": 0,
+      "path": "transitions/f-zoo/t00-f000.jpg"
+    },
+    {
+      "frame": 39,
+      "path": "transitions/f-zoo/t01-f039.jpg"
+    },
+    {
+      "frame": 97,
+      "path": "transitions/f-zoo/t02-f097.jpg"
+    },
+    {
+      "frame": 154,
+      "path": "transitions/f-zoo/t03-f154.jpg"
+    },
+    {
+      "frame": 212,
+      "path": "transitions/f-zoo/t04-f212.jpg"
+    },
+    {
+      "frame": 269,
+      "path": "transitions/f-zoo/t05-f269.jpg"
+    },
+    {
+      "frame": 327,
+      "path": "transitions/f-zoo/t06-f327.jpg"
+    }
+  ]
+}

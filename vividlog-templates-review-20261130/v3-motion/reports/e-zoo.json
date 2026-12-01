@@ -1,0 +1,218 @@
+{
+  "status": "passed",
+  "official_sha256": "4505bfde2f61f9a417f0b9a41405e17c36240eb045e672e0e21247c4273bf339",
+  "identity": {
+    "schema": "vividlog.template-identity/1",
+    "template": "chalk_live",
+    "native_baseline": "5151c141",
+    "native_path": "chalk_live.py",
+    "checks": {
+      "hook/dark_chalk_board": {
+        "frames": 38,
+        "phase_frames": 38,
+        "passed": true
+      },
+      "hook/white_chalk_frames": {
+        "frames": 38,
+        "phase_frames": 38,
+        "passed": true
+      },
+      "hook/chalk_camera": {
+        "frames": 38,
+        "phase_frames": 38,
+        "passed": true
+      },
+      "body/dark_chalk_board": {
+        "frames": 225,
+        "phase_frames": 225,
+        "passed": true
+      },
+      "body/white_chalk_frames": {
+        "frames": 225,
+        "phase_frames": 225,
+        "passed": true
+      },
+      "body/chalk_camera": {
+        "frames": 225,
+        "phase_frames": 225,
+        "passed": true
+      },
+      "body/chalk_sticker": {
+        "frames": 225,
+        "phase_frames": 225,
+        "passed": true
+      },
+      "outro/dark_chalk_board": {
+        "frames": 60,
+        "phase_frames": 60,
+        "passed": true
+      },
+      "outro/white_chalk_frames": {
+        "frames": 60,
+        "phase_frames": 60,
+        "passed": true
+      },
+      "outro/chalk_camera": {
+        "frames": 60,
+        "phase_frames": 60,
+        "passed": true
+      },
+      "decoded_signature": {
+        "passed": true,
+        "maximum_dark_top_fraction": 1.0
+      }
+    },
+    "status": "passed"
+  },
+  "metrics": {
+    "privacy_hits": 0,
+    "back_view_slots": 0,
+    "same_subject_slots": 1,
+    "text_dominant_hero": 0,
+    "low_value_slots": 0,
+    "distinct_scenes": {
+      "selected": 3,
+      "available": 3
+    },
+    "hook_quality": true,
+    "face_or_text_cut": 0,
+    "headroom_violations": 0,
+    "font_fallback": 0,
+    "min_text_px": {
+      "title": 104,
+      "body": 48,
+      "metadata": "absent"
+    },
+    "safe_area_violations": 0,
+    "fabricated_metadata": 0,
+    "caption_lint": true,
+    "max_window_area": 0.43948109567901233,
+    "gray_area_ratio": 0.02967110488810528,
+    "slot_color_spread": {
+      "lightness": 0.0156,
+      "temperature": 0.0313
+    },
+    "has_outro": true,
+    "fps": 30,
+    "duplicate_frame_ratio": 0.0,
+    "h3_calls": 0,
+    "blur_pad_pixels": 0,
+    "max_anchor_jump_px": 0,
+    "no_hard_layout_jump": true,
+    "single_focus_hierarchy": true,
+    "no_empty_caption_cell": true,
+    "native_motion_recap": true,
+    "template_identity": true
+  },
+  "motion": {
+    "geometry": {
+      "hard_steps": [],
+      "moving_steps": {
+        "main": 66,
+        "card-0": 42,
+        "support": 18,
+        "card-1": 21,
+        "card-2": 23,
+        "card-3": 18
+      },
+      "tracked_keys": [
+        "card-0",
+        "card-1",
+        "card-2",
+        "card-3",
+        "main",
+        "support"
+      ]
+    },
+    "minimum_focus_ratio": 5.38701,
+    "minimum_luma_advantage": 44.494,
+    "minimum_chroma_advantage": 9.222,
+    "focus_failures": [],
+    "caption_failures": [],
+    "companion_fraction": 0.9733333333333334,
+    "recap_slots": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "rhythm": {
+    "track": "carefree",
+    "bpm": 96.0,
+    "transitions": [
+      {
+        "frame": 38,
+        "beat_seconds": 1.277,
+        "offset_ms": -10.333,
+        "slot_frames": 57
+      },
+      {
+        "frame": 95,
+        "beat_seconds": 3.152,
+        "offset_ms": 14.667,
+        "slot_frames": 56
+      },
+      {
+        "frame": 151,
+        "beat_seconds": 5.027,
+        "offset_ms": 6.333,
+        "slot_frames": 56
+      },
+      {
+        "frame": 207,
+        "beat_seconds": 6.902,
+        "offset_ms": -2.0,
+        "slot_frames": 56
+      },
+      {
+        "frame": 263,
+        "beat_seconds": 8.777,
+        "offset_ms": -10.333
+      }
+    ],
+    "opening_start_frame": 0,
+    "score_first_beat_seconds": 0.027,
+    "foley": "none",
+    "max_beat_offset_ms": 14.667
+  },
+  "opening": {
+    "title": "木桌剥葡萄",
+    "visible_evidence": "白衣幼儿坐在木桌前，双手在透明盒上方剥紫红色葡萄。"
+  },
+  "diary": {
+    "lines": {
+      "S04": "先吃颗葡萄",
+      "S07": "蹲下仔细看",
+      "S01": "先走进去看看",
+      "S06": "低头找吃的"
+    },
+    "closing": "记得留个影"
+  },
+  "transition_strips": [
+    {
+      "frame": 0,
+      "path": "transitions/e-zoo/t00-f000.jpg"
+    },
+    {
+      "frame": 38,
+      "path": "transitions/e-zoo/t01-f038.jpg"
+    },
+    {
+      "frame": 95,
+      "path": "transitions/e-zoo/t02-f095.jpg"
+    },
+    {
+      "frame": 151,
+      "path": "transitions/e-zoo/t03-f151.jpg"
+    },
+    {
+      "frame": 207,
+      "path": "transitions/e-zoo/t04-f207.jpg"
+    },
+    {
+      "frame": 263,
+      "path": "transitions/e-zoo/t05-f263.jpg"
+    }
+  ]
+}

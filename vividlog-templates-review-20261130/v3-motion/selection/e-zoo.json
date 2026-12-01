@@ -1,0 +1,25 @@
+{
+  "selected": [
+    {
+      "shot": "S04",
+      "role": "hook",
+      "scene": "transport"
+    },
+    {
+      "shot": "S07",
+      "role": "body",
+      "scene": "animal"
+    },
+    {
+      "shot": "S01",
+      "role": "body",
+      "scene": "park"
+    },
+    {
+      "shot": "S06",
+      "role": "body",
+      "scene": "animal"
+    }
+  ],
+  "scope": "Selected sources and verified image geometry"
+}

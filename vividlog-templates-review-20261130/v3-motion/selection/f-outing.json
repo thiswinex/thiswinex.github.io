@@ -1,0 +1,25 @@
+{
+  "selected": [
+    {
+      "shot": "S50",
+      "role": "hook",
+      "scene": "study"
+    },
+    {
+      "shot": "S60",
+      "role": "hero",
+      "scene": "street"
+    },
+    {
+      "shot": "S61",
+      "role": "body",
+      "scene": "study"
+    },
+    {
+      "shot": "S18",
+      "role": "body",
+      "scene": "clinic"
+    }
+  ],
+  "scope": "Selected sources and verified image geometry"
+}

@@ -1,0 +1,220 @@
+{
+  "status": "passed",
+  "official_sha256": "f2948ae13dc83281b744d04f70fea853f77598beecd11a66d1d6fc2dd37004a8",
+  "identity": {
+    "schema": "vividlog.template-identity/1",
+    "template": "color_folders",
+    "native_baseline": "cae1c4c3",
+    "native_path": "color_folders.py",
+    "checks": {
+      "hook/macaron_folders": {
+        "frames": 38,
+        "phase_frames": 38,
+        "passed": true
+      },
+      "hook/torn_paper_windows": {
+        "frames": 38,
+        "phase_frames": 38,
+        "passed": true
+      },
+      "hook/layered_index_tabs": {
+        "frames": 38,
+        "phase_frames": 38,
+        "passed": true
+      },
+      "body/macaron_folders": {
+        "frames": 169,
+        "phase_frames": 169,
+        "passed": true
+      },
+      "body/torn_paper_windows": {
+        "frames": 169,
+        "phase_frames": 169,
+        "passed": true
+      },
+      "body/layered_index_tabs": {
+        "frames": 169,
+        "phase_frames": 169,
+        "passed": true
+      },
+      "body/live_previous_folder": {
+        "frames": 169,
+        "phase_frames": 169,
+        "passed": true
+      },
+      "body/folder_sticker": {
+        "frames": 169,
+        "phase_frames": 169,
+        "passed": true
+      },
+      "outro/folder_fan": {
+        "frames": 59,
+        "phase_frames": 60,
+        "passed": true
+      },
+      "outro/torn_paper_windows": {
+        "frames": 60,
+        "phase_frames": 60,
+        "passed": true
+      },
+      "decoded_signature": {
+        "passed": true,
+        "maximum_tinted_top_fraction": 1.0
+      }
+    },
+    "status": "passed"
+  },
+  "metrics": {
+    "privacy_hits": 0,
+    "back_view_slots": 1,
+    "same_subject_slots": 2,
+    "text_dominant_hero": 0,
+    "low_value_slots": 0,
+    "distinct_scenes": {
+      "selected": 3,
+      "available": 4
+    },
+    "hook_quality": true,
+    "face_or_text_cut": 0,
+    "headroom_violations": 0,
+    "font_fallback": 0,
+    "min_text_px": {
+      "body": 40,
+      "title": 104,
+      "metadata": "absent"
+    },
+    "safe_area_violations": 0,
+    "fabricated_metadata": 0,
+    "caption_lint": true,
+    "max_window_area": 0.48357590663580247,
+    "gray_area_ratio": 0.025955720858186444,
+    "slot_color_spread": {
+      "lightness": 0.0174,
+      "temperature": 0.0247
+    },
+    "has_outro": true,
+    "fps": 30,
+    "duplicate_frame_ratio": 0.0,
+    "h3_calls": 0,
+    "blur_pad_pixels": 0,
+    "max_anchor_jump_px": 0,
+    "no_hard_layout_jump": true,
+    "single_focus_hierarchy": true,
+    "no_empty_caption_cell": true,
+    "native_motion_recap": true,
+    "template_identity": true
+  },
+  "motion": {
+    "geometry": {
+      "hard_steps": [],
+      "moving_steps": {
+        "folder_cover": 10,
+        "main": 65,
+        "index_tab_0": 2,
+        "index_tab_1": 4,
+        "index_tab_2": 2,
+        "folder_sticker": 0,
+        "previous_window": 46,
+        "turned_paper": 30,
+        "incoming_cover_1": 11,
+        "incoming_cover_2": 11,
+        "fan_page_1": 10,
+        "fan_page_2": 11,
+        "fan_page_0": 10
+      },
+      "tracked_keys": [
+        "fan_page_0",
+        "fan_page_1",
+        "fan_page_2",
+        "folder_cover",
+        "folder_sticker",
+        "incoming_cover_1",
+        "incoming_cover_2",
+        "index_tab_0",
+        "index_tab_1",
+        "index_tab_2",
+        "main",
+        "previous_window",
+        "turned_paper"
+      ]
+    },
+    "minimum_focus_ratio": 6.28251,
+    "minimum_luma_advantage": 15.646,
+    "minimum_chroma_advantage": 6.251,
+    "focus_failures": [],
+    "caption_failures": [],
+    "companion_fraction": 0.9053254437869822,
+    "recap_slots": [
+      0,
+      1,
+      2
+    ]
+  },
+  "rhythm": {
+    "track": "carefree",
+    "bpm": 96.0,
+    "transitions": [
+      {
+        "frame": 38,
+        "beat_seconds": 1.277,
+        "offset_ms": -10.333,
+        "slot_frames": 57
+      },
+      {
+        "frame": 95,
+        "beat_seconds": 3.152,
+        "offset_ms": 14.667,
+        "slot_frames": 56
+      },
+      {
+        "frame": 151,
+        "beat_seconds": 5.027,
+        "offset_ms": 6.333,
+        "slot_frames": 56
+      },
+      {
+        "frame": 207,
+        "beat_seconds": 6.902,
+        "offset_ms": -2.0
+      }
+    ],
+    "opening_start_frame": 0,
+    "score_first_beat_seconds": 0.027,
+    "foley": "none",
+    "max_beat_offset_ms": 14.667
+  },
+  "opening": {
+    "title": "抱着娃自拍",
+    "visible_evidence": "男子怀抱幼儿，镜头近距自拍"
+  },
+  "diary": {
+    "lines": {
+      "S50": "想逗他笑",
+      "S60": "看树影晃",
+      "S18": "先歇口气"
+    },
+    "closing": "记得这组"
+  },
+  "transition_strips": [
+    {
+      "frame": 0,
+      "path": "transitions/g-outing/t00-f000.jpg"
+    },
+    {
+      "frame": 38,
+      "path": "transitions/g-outing/t01-f038.jpg"
+    },
+    {
+      "frame": 95,
+      "path": "transitions/g-outing/t02-f095.jpg"
+    },
+    {
+      "frame": 151,
+      "path": "transitions/g-outing/t03-f151.jpg"
+    },
+    {
+      "frame": 207,
+      "path": "transitions/g-outing/t04-f207.jpg"
+    }
+  ]
+}

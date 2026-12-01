@@ -1,0 +1,35 @@
+{
+  "selected": [
+    {
+      "shot": "S06",
+      "role": "hook",
+      "scene": "shop"
+    },
+    {
+      "shot": "S17",
+      "role": "hero",
+      "scene": "street"
+    },
+    {
+      "shot": "S15",
+      "role": "body",
+      "scene": "craft_textile"
+    },
+    {
+      "shot": "S12",
+      "role": "body",
+      "scene": "architecture"
+    },
+    {
+      "shot": "S07",
+      "role": "body",
+      "scene": "architecture"
+    },
+    {
+      "shot": "S02",
+      "role": "body",
+      "scene": "architecture"
+    }
+  ],
+  "scope": "Selected sources and verified image geometry"
+}

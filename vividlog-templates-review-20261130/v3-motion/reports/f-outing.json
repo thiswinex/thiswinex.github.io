@@ -1,0 +1,195 @@
+{
+  "status": "passed",
+  "official_sha256": "cbed00b28e6c9480109142b7381a84e52aed93e3b945beaa45a3e8017fba0f2e",
+  "identity": {
+    "schema": "vividlog.template-identity/1",
+    "template": "daily_comic",
+    "native_baseline": "5151c141",
+    "native_path": "daily_comic.py",
+    "checks": {
+      "hook/full_page_ink": {
+        "frames": 39,
+        "phase_frames": 39,
+        "passed": true
+      },
+      "hook/ink_panels": {
+        "frames": 39,
+        "phase_frames": 39,
+        "passed": true
+      },
+      "body/full_page_ink": {
+        "frames": 230,
+        "phase_frames": 230,
+        "passed": true
+      },
+      "body/ink_panels": {
+        "frames": 230,
+        "phase_frames": 230,
+        "passed": true
+      },
+      "body/speaker_bubble": {
+        "frames": 142,
+        "phase_frames": 230,
+        "passed": true
+      },
+      "outro/full_page_ink": {
+        "frames": 60,
+        "phase_frames": 60,
+        "passed": true
+      },
+      "outro/ink_panels": {
+        "frames": 60,
+        "phase_frames": 60,
+        "passed": true
+      },
+      "decoded_signature": {
+        "passed": true,
+        "maximum_dark_ink_fraction": 0.22059327846364885
+      }
+    },
+    "status": "passed"
+  },
+  "metrics": {
+    "privacy_hits": 0,
+    "back_view_slots": 1,
+    "same_subject_slots": 2,
+    "text_dominant_hero": 0,
+    "low_value_slots": 0,
+    "distinct_scenes": {
+      "selected": 3,
+      "available": 4
+    },
+    "hook_quality": true,
+    "face_or_text_cut": 0,
+    "headroom_violations": 0,
+    "font_fallback": 0,
+    "min_text_px": {
+      "metadata": 30,
+      "title": 104,
+      "body": 48
+    },
+    "safe_area_violations": 0,
+    "fabricated_metadata": 0,
+    "caption_lint": true,
+    "max_window_area": 0.3727830825617284,
+    "gray_area_ratio": 0.17735456771361088,
+    "slot_color_spread": {
+      "lightness": 0.0018,
+      "temperature": 0.0104
+    },
+    "has_outro": true,
+    "fps": 30,
+    "duplicate_frame_ratio": 0.0,
+    "h3_calls": 0,
+    "blur_pad_pixels": 0,
+    "max_anchor_jump_px": 0,
+    "no_hard_layout_jump": true,
+    "single_focus_hierarchy": true,
+    "no_empty_caption_cell": true,
+    "native_motion_recap": true,
+    "template_identity": true,
+    "breakout_slots": 0
+  },
+  "motion": {
+    "geometry": {
+      "hard_steps": [],
+      "moving_steps": {
+        "main": 0,
+        "comic-page-0": 0
+      },
+      "tracked_keys": [
+        "comic-page-0",
+        "main"
+      ]
+    },
+    "minimum_focus_ratio": 3.47539,
+    "minimum_luma_advantage": 15.081,
+    "minimum_chroma_advantage": 8.259,
+    "focus_failures": [],
+    "caption_failures": [],
+    "companion_fraction": 1.0,
+    "recap_slots": [
+      1,
+      2,
+      3
+    ]
+  },
+  "rhythm": {
+    "track": "vibing-over-venus",
+    "bpm": 94.0,
+    "transitions": [
+      {
+        "frame": 39,
+        "beat_seconds": 1.316596,
+        "offset_ms": -16.596,
+        "slot_frames": 58
+      },
+      {
+        "frame": 97,
+        "beat_seconds": 3.231489,
+        "offset_ms": 1.844,
+        "slot_frames": 57
+      },
+      {
+        "frame": 154,
+        "beat_seconds": 5.146383,
+        "offset_ms": -13.05,
+        "slot_frames": 58
+      },
+      {
+        "frame": 212,
+        "beat_seconds": 7.061277,
+        "offset_ms": 5.39,
+        "slot_frames": 57
+      },
+      {
+        "frame": 269,
+        "beat_seconds": 8.97617,
+        "offset_ms": -9.503
+      }
+    ],
+    "opening_start_frame": 0,
+    "score_first_beat_seconds": 0.04,
+    "foley": "none",
+    "max_beat_offset_ms": 16.596
+  },
+  "opening": {
+    "title": "抱着娃自拍",
+    "visible_evidence": "男子怀抱幼童，镜头前近距离自拍"
+  },
+  "diary": {
+    "lines": {
+      "S50": "想摸摸头",
+      "S60": "看树影晃",
+      "S61": "想递杯茶",
+      "S18": "先歇口气"
+    },
+    "closing": "慢慢回味"
+  },
+  "transition_strips": [
+    {
+      "frame": 0,
+      "path": "transitions/f-outing/t00-f000.jpg"
+    },
+    {
+      "frame": 39,
+      "path": "transitions/f-outing/t01-f039.jpg"
+    },
+    {
+      "frame": 97,
+      "path": "transitions/f-outing/t02-f097.jpg"
+    },
+    {
+      "frame": 154,
+      "path": "transitions/f-outing/t03-f154.jpg"
+    },
+    {
+      "frame": 212,
+      "path": "transitions/f-outing/t04-f212.jpg"
+    },
+    {
+      "frame": 269,
+      "path": "transitions/f-outing/t05-f269.jpg"
+    }
+  ]
+}

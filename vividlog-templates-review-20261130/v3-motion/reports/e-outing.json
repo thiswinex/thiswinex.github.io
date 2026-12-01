@@ -1,0 +1,204 @@
+{
+  "status": "passed",
+  "official_sha256": "e0829279897cb9c19df46ac7589c9d01536aa7779123489048890589febadaf1",
+  "identity": {
+    "schema": "vividlog.template-identity/1",
+    "template": "chalk_live",
+    "native_baseline": "5151c141",
+    "native_path": "chalk_live.py",
+    "checks": {
+      "hook/dark_chalk_board": {
+        "frames": 38,
+        "phase_frames": 38,
+        "passed": true
+      },
+      "hook/white_chalk_frames": {
+        "frames": 38,
+        "phase_frames": 38,
+        "passed": true
+      },
+      "hook/chalk_camera": {
+        "frames": 38,
+        "phase_frames": 38,
+        "passed": true
+      },
+      "body/dark_chalk_board": {
+        "frames": 169,
+        "phase_frames": 169,
+        "passed": true
+      },
+      "body/white_chalk_frames": {
+        "frames": 169,
+        "phase_frames": 169,
+        "passed": true
+      },
+      "body/chalk_camera": {
+        "frames": 169,
+        "phase_frames": 169,
+        "passed": true
+      },
+      "body/chalk_sticker": {
+        "frames": 169,
+        "phase_frames": 169,
+        "passed": true
+      },
+      "outro/dark_chalk_board": {
+        "frames": 60,
+        "phase_frames": 60,
+        "passed": true
+      },
+      "outro/white_chalk_frames": {
+        "frames": 60,
+        "phase_frames": 60,
+        "passed": true
+      },
+      "outro/chalk_camera": {
+        "frames": 60,
+        "phase_frames": 60,
+        "passed": true
+      },
+      "decoded_signature": {
+        "passed": true,
+        "maximum_dark_top_fraction": 1.0
+      }
+    },
+    "status": "passed"
+  },
+  "metrics": {
+    "privacy_hits": 0,
+    "back_view_slots": 1,
+    "same_subject_slots": 2,
+    "text_dominant_hero": 0,
+    "low_value_slots": 0,
+    "distinct_scenes": {
+      "selected": 3,
+      "available": 4
+    },
+    "hook_quality": true,
+    "face_or_text_cut": 0,
+    "headroom_violations": 0,
+    "font_fallback": 0,
+    "min_text_px": {
+      "body": 48,
+      "title": 104,
+      "metadata": "absent"
+    },
+    "safe_area_violations": 0,
+    "fabricated_metadata": 0,
+    "caption_lint": true,
+    "max_window_area": 0.4230348186728395,
+    "gray_area_ratio": 0.025258774838743284,
+    "slot_color_spread": {
+      "lightness": 0.0294,
+      "temperature": 0.0491
+    },
+    "has_outro": true,
+    "fps": 30,
+    "duplicate_frame_ratio": 0.0,
+    "h3_calls": 0,
+    "blur_pad_pixels": 0,
+    "max_anchor_jump_px": 0,
+    "no_hard_layout_jump": true,
+    "single_focus_hierarchy": true,
+    "no_empty_caption_cell": true,
+    "native_motion_recap": true,
+    "template_identity": true
+  },
+  "motion": {
+    "geometry": {
+      "hard_steps": [],
+      "moving_steps": {
+        "main": 60,
+        "card-0": 42,
+        "support": 18,
+        "card-1": 25,
+        "card-2": 20
+      },
+      "tracked_keys": [
+        "card-0",
+        "card-1",
+        "card-2",
+        "main",
+        "support"
+      ]
+    },
+    "minimum_focus_ratio": 5.71421,
+    "minimum_luma_advantage": 46.286,
+    "minimum_chroma_advantage": 2.898,
+    "focus_failures": [],
+    "caption_failures": [],
+    "companion_fraction": 0.9644970414201184,
+    "recap_slots": [
+      0,
+      1,
+      2
+    ]
+  },
+  "rhythm": {
+    "track": "carefree",
+    "bpm": 96.0,
+    "transitions": [
+      {
+        "frame": 38,
+        "beat_seconds": 1.277,
+        "offset_ms": -10.333,
+        "slot_frames": 57
+      },
+      {
+        "frame": 95,
+        "beat_seconds": 3.152,
+        "offset_ms": 14.667,
+        "slot_frames": 56
+      },
+      {
+        "frame": 151,
+        "beat_seconds": 5.027,
+        "offset_ms": 6.333,
+        "slot_frames": 56
+      },
+      {
+        "frame": 207,
+        "beat_seconds": 6.902,
+        "offset_ms": -2.0
+      }
+    ],
+    "opening_start_frame": 0,
+    "score_first_beat_seconds": 0.027,
+    "foley": "none",
+    "max_beat_offset_ms": 14.667
+  },
+  "opening": {
+    "title": "抱着娃自拍",
+    "visible_evidence": "男子怀抱幼童，镜头前近距离自拍"
+  },
+  "diary": {
+    "lines": {
+      "S50": "想摸摸头",
+      "S60": "看树影晃",
+      "S18": "先歇口气"
+    },
+    "closing": "记得这刻"
+  },
+  "transition_strips": [
+    {
+      "frame": 0,
+      "path": "transitions/e-outing/t00-f000.jpg"
+    },
+    {
+      "frame": 38,
+      "path": "transitions/e-outing/t01-f038.jpg"
+    },
+    {
+      "frame": 95,
+      "path": "transitions/e-outing/t02-f095.jpg"
+    },
+    {
+      "frame": 151,
+      "path": "transitions/e-outing/t03-f151.jpg"
+    },
+    {
+      "frame": 207,
+      "path": "transitions/e-outing/t04-f207.jpg"
+    }
+  ]
+}
