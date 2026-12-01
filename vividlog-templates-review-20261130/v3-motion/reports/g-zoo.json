@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "official_sha256": "a62e7833f203675ac8608d53c1a70b96976c0f724eb516d58658618758cf05cb",
+  "official_sha256": "2830409b34517aa0be2ba42fc0a3526ea79c715f35b760610c2755e3aa6acf36",
   "identity": {
     "schema": "vividlog.template-identity/1",
     "template": "color_folders",
@@ -48,7 +48,7 @@
         "passed": true
       },
       "outro/folder_fan": {
-        "frames": 59,
+        "frames": 60,
         "phase_frames": 60,
         "passed": true
       },
@@ -80,14 +80,13 @@
     "font_fallback": 0,
     "min_text_px": {
       "body": 40,
-      "title": 104,
+      "title": 96,
       "metadata": "absent"
     },
     "safe_area_violations": 0,
     "fabricated_metadata": 0,
     "caption_lint": true,
-    "max_window_area": 0.48225308641975306,
-    "gray_area_ratio": 0.023997133057657702,
+    "gray_area_ratio": 0.004121784113856121,
     "slot_color_spread": {
       "lightness": 0.0076,
       "temperature": 0.0079
@@ -99,63 +98,65 @@
     "blur_pad_pixels": 0,
     "max_anchor_jump_px": 0,
     "no_hard_layout_jump": true,
-    "single_focus_hierarchy": true,
     "no_empty_caption_cell": true,
     "native_motion_recap": true,
+    "live_collage_focus_gate": true,
+    "live_collage_beat_sync": true,
+    "no_blank_transition_frame": true,
     "template_identity": true
   },
   "motion": {
     "geometry": {
       "hard_steps": [],
       "moving_steps": {
-        "folder_cover": 10,
-        "main": 53,
-        "index_tab_0": 2,
-        "index_tab_1": 4,
-        "index_tab_2": 4,
-        "index_tab_3": 2,
-        "folder_sticker": 0,
-        "previous_window": 59,
-        "turned_paper": 40,
-        "incoming_cover_1": 11,
-        "incoming_cover_2": 11,
-        "incoming_cover_3": 11,
-        "fan_page_2": 11,
-        "fan_page_3": 11,
-        "fan_page_0": 10,
-        "fan_page_1": 10
+        "folder-fold-0": 10,
+        "folder-fold-1": 20,
+        "folder-fold-2": 20,
+        "folder-fold-3": 10,
+        "window-0": 36,
+        "window-1": 35,
+        "window-2": 36,
+        "window-3": 35,
+        "index-tab-0": 4,
+        "index-tab-1": 8,
+        "index-tab-2": 8,
+        "index-tab-3": 4
       },
       "tracked_keys": [
-        "fan_page_0",
-        "fan_page_1",
-        "fan_page_2",
-        "fan_page_3",
-        "folder_cover",
-        "folder_sticker",
-        "incoming_cover_1",
-        "incoming_cover_2",
-        "incoming_cover_3",
-        "index_tab_0",
-        "index_tab_1",
-        "index_tab_2",
-        "index_tab_3",
-        "main",
-        "previous_window",
-        "turned_paper"
+        "folder-fold-0",
+        "folder-fold-1",
+        "folder-fold-2",
+        "folder-fold-3",
+        "index-tab-0",
+        "index-tab-1",
+        "index-tab-2",
+        "index-tab-3",
+        "window-0",
+        "window-1",
+        "window-2",
+        "window-3"
       ]
     },
-    "minimum_focus_ratio": 14.55829,
-    "minimum_luma_advantage": 5.459,
-    "minimum_chroma_advantage": 9.157,
-    "focus_failures": [],
+    "minimum_focus_ratio": 1.27416,
+    "minimum_luma_advantage": -12.882,
+    "minimum_chroma_advantage": -13.294,
     "caption_failures": [],
-    "companion_fraction": 0.8888888888888888,
+    "companion_fraction": 1.0,
     "recap_slots": [
       0,
       1,
       2,
       3
-    ]
+    ],
+    "collage_failing_frames": [],
+    "blank_window_frames": [],
+    "sparse_comic_frames": [],
+    "minimum_visible_window_area": 0.126042,
+    "minimum_visible_window_width": 0.366667,
+    "minimum_visible_windows": 4,
+    "minimum_comic_coverage": null,
+    "minimum_folder_window_fill": 0.889748,
+    "maximum_focus_ratio": 1.5625
   },
   "rhythm": {
     "track": "carefree",

@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "official_sha256": "e0829279897cb9c19df46ac7589c9d01536aa7779123489048890589febadaf1",
+  "official_sha256": "a4a40dfd8712b4fb8d242be557a0d8cd40af4610cb5b3eb0ba0f884c46e2fd61",
   "identity": {
     "schema": "vividlog.template-identity/1",
     "template": "chalk_live",
@@ -59,7 +59,7 @@
       },
       "decoded_signature": {
         "passed": true,
-        "maximum_dark_top_fraction": 1.0
+        "maximum_dark_top_fraction": 0.823559670781893
       }
     },
     "status": "passed"
@@ -86,8 +86,7 @@
     "safe_area_violations": 0,
     "fabricated_metadata": 0,
     "caption_lint": true,
-    "max_window_area": 0.4230348186728395,
-    "gray_area_ratio": 0.025258774838743284,
+    "gray_area_ratio": 0.0,
     "slot_color_spread": {
       "lightness": 0.0294,
       "temperature": 0.0491
@@ -99,40 +98,53 @@
     "blur_pad_pixels": 0,
     "max_anchor_jump_px": 0,
     "no_hard_layout_jump": true,
-    "single_focus_hierarchy": true,
     "no_empty_caption_cell": true,
     "native_motion_recap": true,
+    "live_collage_focus_gate": true,
+    "live_collage_beat_sync": true,
     "template_identity": true
   },
   "motion": {
     "geometry": {
       "hard_steps": [],
       "moving_steps": {
-        "main": 60,
-        "card-0": 42,
-        "support": 18,
-        "card-1": 25,
-        "card-2": 20
+        "main": 0,
+        "arrival-0": 22,
+        "window-0": 22,
+        "arrival-1": 4,
+        "window-1": 0,
+        "arrival-2": 4,
+        "window-2": 0
       },
       "tracked_keys": [
-        "card-0",
-        "card-1",
-        "card-2",
+        "arrival-0",
+        "arrival-1",
+        "arrival-2",
         "main",
-        "support"
+        "window-0",
+        "window-1",
+        "window-2"
       ]
     },
-    "minimum_focus_ratio": 5.71421,
-    "minimum_luma_advantage": 46.286,
-    "minimum_chroma_advantage": 2.898,
-    "focus_failures": [],
+    "minimum_focus_ratio": 1.25497,
+    "minimum_luma_advantage": -17.709,
+    "minimum_chroma_advantage": -14.045,
     "caption_failures": [],
-    "companion_fraction": 0.9644970414201184,
+    "companion_fraction": 1.0,
     "recap_slots": [
       0,
       1,
       2
-    ]
+    ],
+    "collage_failing_frames": [],
+    "blank_window_frames": [],
+    "sparse_comic_frames": [],
+    "minimum_visible_window_area": 0.196282,
+    "minimum_visible_window_width": 0.463889,
+    "minimum_visible_windows": 2,
+    "minimum_comic_coverage": null,
+    "minimum_folder_window_fill": null,
+    "maximum_focus_ratio": 1.3148
   },
   "rhythm": {
     "track": "carefree",

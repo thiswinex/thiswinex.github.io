@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "official_sha256": "4505bfde2f61f9a417f0b9a41405e17c36240eb045e672e0e21247c4273bf339",
+  "official_sha256": "fd7fa28d70ab30b8f29bc61372e18085d306a2a8cabdf2e3fbc43ba7a3f59370",
   "identity": {
     "schema": "vividlog.template-identity/1",
     "template": "chalk_live",
@@ -59,7 +59,7 @@
       },
       "decoded_signature": {
         "passed": true,
-        "maximum_dark_top_fraction": 1.0
+        "maximum_dark_top_fraction": 0.9845679012345679
       }
     },
     "status": "passed"
@@ -79,15 +79,14 @@
     "headroom_violations": 0,
     "font_fallback": 0,
     "min_text_px": {
-      "title": 104,
-      "body": 48,
+      "body": 44,
+      "title": 92,
       "metadata": "absent"
     },
     "safe_area_violations": 0,
     "fabricated_metadata": 0,
     "caption_lint": true,
-    "max_window_area": 0.43948109567901233,
-    "gray_area_ratio": 0.02967110488810528,
+    "gray_area_ratio": 0.0,
     "slot_color_spread": {
       "lightness": 0.0156,
       "temperature": 0.0313
@@ -99,43 +98,58 @@
     "blur_pad_pixels": 0,
     "max_anchor_jump_px": 0,
     "no_hard_layout_jump": true,
-    "single_focus_hierarchy": true,
     "no_empty_caption_cell": true,
     "native_motion_recap": true,
+    "live_collage_focus_gate": true,
+    "live_collage_beat_sync": true,
     "template_identity": true
   },
   "motion": {
     "geometry": {
       "hard_steps": [],
       "moving_steps": {
-        "main": 66,
-        "card-0": 42,
-        "support": 18,
-        "card-1": 21,
-        "card-2": 23,
-        "card-3": 18
+        "main": 0,
+        "arrival-0": 22,
+        "window-0": 22,
+        "arrival-1": 4,
+        "window-1": 0,
+        "arrival-2": 4,
+        "window-2": 0,
+        "arrival-3": 4,
+        "window-3": 0
       },
       "tracked_keys": [
-        "card-0",
-        "card-1",
-        "card-2",
-        "card-3",
+        "arrival-0",
+        "arrival-1",
+        "arrival-2",
+        "arrival-3",
         "main",
-        "support"
+        "window-0",
+        "window-1",
+        "window-2",
+        "window-3"
       ]
     },
-    "minimum_focus_ratio": 5.38701,
-    "minimum_luma_advantage": 44.494,
-    "minimum_chroma_advantage": 9.222,
-    "focus_failures": [],
+    "minimum_focus_ratio": 1.02016,
+    "minimum_luma_advantage": -24.864,
+    "minimum_chroma_advantage": -23.497,
     "caption_failures": [],
-    "companion_fraction": 0.9733333333333334,
+    "companion_fraction": 1.0,
     "recap_slots": [
       0,
       1,
       2,
       3
-    ]
+    ],
+    "collage_failing_frames": [],
+    "blank_window_frames": [],
+    "sparse_comic_frames": [],
+    "minimum_visible_window_area": 0.184658,
+    "minimum_visible_window_width": 0.460185,
+    "minimum_visible_windows": 2,
+    "minimum_comic_coverage": null,
+    "minimum_folder_window_fill": null,
+    "maximum_focus_ratio": 1.06389
   },
   "rhythm": {
     "track": "carefree",
@@ -177,17 +191,17 @@
     "max_beat_offset_ms": 14.667
   },
   "opening": {
-    "title": "木桌剥葡萄",
-    "visible_evidence": "白衣幼儿坐在木桌前，双手在透明盒上方剥紫红色葡萄。"
+    "title": "剥葡萄皮",
+    "visible_evidence": "男孩双手捏着葡萄，桌上有盛葡萄的碗。"
   },
   "diary": {
     "lines": {
       "S04": "先吃颗葡萄",
-      "S07": "蹲下仔细看",
-      "S01": "先走进去看看",
-      "S06": "低头找吃的"
+      "S07": "想跟它打个招呼",
+      "S01": "想钻进去看看",
+      "S06": "看它低头找食"
     },
-    "closing": "记得留个影"
+    "closing": "记得这趟旅程"
   },
   "transition_strips": [
     {

@@ -1,6 +1,6 @@
 {
   "status": "passed",
-  "official_sha256": "f2948ae13dc83281b744d04f70fea853f77598beecd11a66d1d6fc2dd37004a8",
+  "official_sha256": "39c13353361674c4e0604464997a766e44b64010dfd5076900688bb8628c6f7a",
   "identity": {
     "schema": "vividlog.template-identity/1",
     "template": "color_folders",
@@ -48,7 +48,7 @@
         "passed": true
       },
       "outro/folder_fan": {
-        "frames": 59,
+        "frames": 60,
         "phase_frames": 60,
         "passed": true
       },
@@ -86,11 +86,10 @@
     "safe_area_violations": 0,
     "fabricated_metadata": 0,
     "caption_lint": true,
-    "max_window_area": 0.48357590663580247,
-    "gray_area_ratio": 0.025955720858186444,
+    "gray_area_ratio": 0.00168885918118529,
     "slot_color_spread": {
-      "lightness": 0.0174,
-      "temperature": 0.0247
+      "lightness": 0.0397,
+      "temperature": 0.0552
     },
     "has_outro": true,
     "fps": 30,
@@ -99,56 +98,58 @@
     "blur_pad_pixels": 0,
     "max_anchor_jump_px": 0,
     "no_hard_layout_jump": true,
-    "single_focus_hierarchy": true,
     "no_empty_caption_cell": true,
     "native_motion_recap": true,
+    "live_collage_focus_gate": true,
+    "live_collage_beat_sync": true,
+    "no_blank_transition_frame": true,
     "template_identity": true
   },
   "motion": {
     "geometry": {
       "hard_steps": [],
       "moving_steps": {
-        "folder_cover": 10,
-        "main": 65,
-        "index_tab_0": 2,
-        "index_tab_1": 4,
-        "index_tab_2": 2,
-        "folder_sticker": 0,
-        "previous_window": 46,
-        "turned_paper": 30,
-        "incoming_cover_1": 11,
-        "incoming_cover_2": 11,
-        "fan_page_1": 10,
-        "fan_page_2": 11,
-        "fan_page_0": 10
+        "folder-fold-0": 10,
+        "folder-fold-1": 20,
+        "folder-fold-2": 10,
+        "window-0": 25,
+        "window-1": 27,
+        "window-2": 26,
+        "index-tab-0": 4,
+        "index-tab-1": 8,
+        "index-tab-2": 4
       },
       "tracked_keys": [
-        "fan_page_0",
-        "fan_page_1",
-        "fan_page_2",
-        "folder_cover",
-        "folder_sticker",
-        "incoming_cover_1",
-        "incoming_cover_2",
-        "index_tab_0",
-        "index_tab_1",
-        "index_tab_2",
-        "main",
-        "previous_window",
-        "turned_paper"
+        "folder-fold-0",
+        "folder-fold-1",
+        "folder-fold-2",
+        "index-tab-0",
+        "index-tab-1",
+        "index-tab-2",
+        "window-0",
+        "window-1",
+        "window-2"
       ]
     },
-    "minimum_focus_ratio": 6.28251,
-    "minimum_luma_advantage": 15.646,
-    "minimum_chroma_advantage": 6.251,
-    "focus_failures": [],
+    "minimum_focus_ratio": 1.27681,
+    "minimum_luma_advantage": -21.421,
+    "minimum_chroma_advantage": 0.183,
     "caption_failures": [],
-    "companion_fraction": 0.9053254437869822,
+    "companion_fraction": 1.0,
     "recap_slots": [
       0,
       1,
       2
-    ]
+    ],
+    "collage_failing_frames": [],
+    "blank_window_frames": [],
+    "sparse_comic_frames": [],
+    "minimum_visible_window_area": 0.107668,
+    "minimum_visible_window_width": 0.338889,
+    "minimum_visible_windows": 3,
+    "minimum_comic_coverage": null,
+    "minimum_folder_window_fill": 0.8541,
+    "maximum_focus_ratio": 1.57276
   },
   "rhythm": {
     "track": "carefree",
@@ -184,16 +185,16 @@
     "max_beat_offset_ms": 14.667
   },
   "opening": {
-    "title": "抱着娃自拍",
-    "visible_evidence": "男子怀抱幼儿，镜头近距自拍"
+    "title": "抱娃自拍",
+    "visible_evidence": "男子怀抱幼童，镜头贴近两人面部。"
   },
   "diary": {
     "lines": {
-      "S50": "想逗他笑",
-      "S60": "看树影晃",
-      "S18": "先歇口气"
+      "S50": "忍不住想逗逗他",
+      "S60": "先沿着树荫走",
+      "S18": "想找个角落歇歇"
     },
-    "closing": "记得这组"
+    "closing": "把这几张存起来"
   },
   "transition_strips": [
     {
