@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VividLog 多视频同屏设计提案与公开参考案例。">
+  <title>把一天拼在一起 · VividLog</title>
+  <link rel="stylesheet" href="gallery.css">
+  <script src="gallery.js" defer></script>
+</head>
+<body>
+  <header class="navigation shell">
+    <a class="brand" href="../" aria-label="VividLog 模板评审首页">VividLog</a>
+    <nav aria-label="本页导航">
+      <a href="#concepts">设计提案</a>
+      <a href="#library">参考库</a>
+    </nav>
+  </header>
+  <main>
+    <div class="shell opening">
+      <h1>把一天<br>拼在一起<span>。</span></h1>
+      <div class="opening-aside">
+        <p>几段随手拍，在同一屏里讲完一天。</p>
+        <p class="muted" id="counts"></p>
+      </div>
+    </div>
+    <section class="shell section" id="concepts" aria-labelledby="concept-title">
+      <div class="section-head">
+        <h2 id="concept-title">设计提案</h2>
+        <button type="button" class="toggle saved-toggle" aria-pressed="false" id="saved-toggle">仅看已选 <span id="saved-count">0</span></button>
+      </div>
+      <div class="concept-list" id="concept-list"></div>
+    </section>
+    <section class="shell section" id="library" aria-labelledby="library-title">
+      <div class="section-head">
+        <h2 id="library-title">参考库</h2>
+        <a class="text-link" href="references-100.json" download>下载案例表 ↓</a>
+      </div>
+      <div class="filters">
+        <label for="cluster">风格</label>
+        <select id="cluster"><option value="">全部风格</option></select>
+        <label for="search">搜索</label>
+        <input id="search" type="search" placeholder="编号、标题或平台">
+        <output id="result-count" aria-live="polite"></output>
+      </div>
+      <div class="ref-grid" id="ref-grid"></div>
+      <p class="muted" id="empty-library" hidden>没有符合条件的案例。</p>
+    </section>
+  </main>
+  <footer class="shell footer"><a href="#">回到顶部 ↑</a><a href="../efgh-demos/">既有样式图</a></footer>
+  <template id="concept-template">
+    <article class="concept">
+      <a class="art" target="_blank" rel="noopener"><img loading="lazy" decoding="async" width="1080" height="1920"></a>
+      <div class="concept-copy">
+        <div class="concept-top"><p class="code"></p><button type="button" class="toggle save" aria-pressed="false"></button></div>
+        <h3></h3>
+        <p class="title-meta"></p>
+        <p class="motion"></p>
+        <p class="audience muted"></p>
+        <div class="precedents"></div>
+        <p class="derivation"></p>
+      </div>
+    </article>
+  </template>
+  <template id="ref-template">
+    <article class="reference">
+      <a class="reference-thumb" target="_blank" rel="noopener noreferrer"><img loading="lazy" decoding="async" width="360" height="640"></a>
+      <div class="reference-copy">
+        <p class="code"></p>
+        <h3></h3>
+        <p class="muted summary"></p>
+        <p class="detail"></p>
+        <p class="reason"></p>
+      </div>
+    </article>
+  </template>
+</body>
+</html>
