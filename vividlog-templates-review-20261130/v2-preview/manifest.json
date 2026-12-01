@@ -1,0 +1,176 @@
+{
+  "schema": "vividlog.public-v2-preview/1",
+  "clips": [
+    {
+      "key": "g-dali",
+      "template": "color_folders",
+      "group": "dali",
+      "slots": 3,
+      "duration": 8.7,
+      "frame_count": 261,
+      "source_sha256": "05fac36a9c7c859f8c1c68ec654e5e72b4b840b66d61efbb06ecac685c5b9ff0",
+      "width": 1080,
+      "height": 1920,
+      "preview_sha256": "05fac36a9c7c859f8c1c68ec654e5e72b4b840b66d61efbb06ecac685c5b9ff0",
+      "preview_bytes": 6293363,
+      "contact_sha256": "299dc0783765ca97c13be70a87907dd3fc8532726be5f669628e67123158cd4a",
+      "score": "carefree",
+      "metrics": {
+        "privacy_hits": 0,
+        "back_view_slots": 0,
+        "same_subject_slots": 0,
+        "text_dominant_hero": 0,
+        "low_value_slots": 0,
+        "distinct_scenes": {
+          "selected": 2,
+          "available": 2
+        },
+        "hook_quality": true,
+        "face_or_text_cut": 0,
+        "headroom_violations": 0,
+        "font_fallback": 0,
+        "min_text_px": {
+          "title": 104,
+          "body": 40,
+          "metadata": "absent"
+        },
+        "safe_area_violations": 0,
+        "fabricated_metadata": 0,
+        "caption_lint": true,
+        "multi_window_ratio": 1.0,
+        "max_window_area": 0.38005208333333335,
+        "gray_area_ratio": 0.0,
+        "slot_color_spread": {
+          "lightness": 0.0356,
+          "temperature": 0.0481
+        },
+        "has_outro": true,
+        "fps": 30,
+        "duplicate_frame_ratio": 0.0,
+        "h3_calls": 0,
+        "blur_pad_pixels": 0,
+        "max_anchor_jump_px": 0
+      }
+    },
+    {
+      "key": "h-dali",
+      "template": "postage_portal",
+      "group": "dali",
+      "slots": 4,
+      "duration": 10.5,
+      "frame_count": 315,
+      "source_sha256": "4ec5241fa2a89ce1960774c419eec6af9a108e83d6e3ba5b9225f19c5e13990f",
+      "width": 1080,
+      "height": 1920,
+      "preview_sha256": "4ec5241fa2a89ce1960774c419eec6af9a108e83d6e3ba5b9225f19c5e13990f",
+      "preview_bytes": 9575942,
+      "contact_sha256": "ea3ca7d7158c9603fb65b21f36c15aee8bf693b2016d74c7f02ea9ea8282dad8",
+      "score": "guzheng-city",
+      "metrics": {
+        "privacy_hits": 0,
+        "back_view_slots": 0,
+        "same_subject_slots": 0,
+        "text_dominant_hero": 0,
+        "low_value_slots": 0,
+        "distinct_scenes": {
+          "selected": 2,
+          "available": 2
+        },
+        "hook_quality": true,
+        "face_or_text_cut": 0,
+        "headroom_violations": 0,
+        "font_fallback": 0,
+        "min_text_px": {
+          "title": 104,
+          "body": 48,
+          "metadata": "absent"
+        },
+        "safe_area_violations": 0,
+        "fabricated_metadata": 0,
+        "caption_lint": true,
+        "multi_window_ratio": 1.0,
+        "max_window_area": 0.4013888888888889,
+        "gray_area_ratio": 0.0,
+        "slot_color_spread": {
+          "lightness": 0.0116,
+          "temperature": 0.0269
+        },
+        "has_outro": true,
+        "fps": 30,
+        "duplicate_frame_ratio": 0.0,
+        "h3_calls": 0,
+        "blur_pad_pixels": 0,
+        "max_anchor_jump_px": 0,
+        "portal_slots": 1
+      }
+    },
+    {
+      "key": "b-dali",
+      "template": "scrapbook_wall",
+      "group": "dali",
+      "slots": 4,
+      "duration": 10.5,
+      "frame_count": 315,
+      "source_sha256": "cf682403798474d86cf45e04e6bc52e4023dad6e0c289e3d33fd18e9bbc1d93d",
+      "width": 1080,
+      "height": 1920,
+      "preview_sha256": "cf682403798474d86cf45e04e6bc52e4023dad6e0c289e3d33fd18e9bbc1d93d",
+      "preview_bytes": 9619601,
+      "contact_sha256": "c24c8d29f7e9d7c088be66d07662a94e408d91eb41cd8fc525822ea03f344ed1",
+      "score": "carefree",
+      "metrics": {
+        "privacy_hits": 0,
+        "back_view_slots": 0,
+        "same_subject_slots": 0,
+        "text_dominant_hero": 0,
+        "low_value_slots": 0,
+        "distinct_scenes": {
+          "selected": 2,
+          "available": 2
+        },
+        "hook_quality": true,
+        "face_or_text_cut": 0,
+        "headroom_violations": 0,
+        "font_fallback": 0,
+        "min_text_px": {
+          "title": 104,
+          "body": 48,
+          "metadata": "absent"
+        },
+        "safe_area_violations": 0,
+        "fabricated_metadata": 0,
+        "caption_lint": true,
+        "multi_window_ratio": 1.0,
+        "max_window_area": 0.466820987654321,
+        "gray_area_ratio": 0.0,
+        "slot_color_spread": {
+          "lightness": 0.0082,
+          "temperature": 0.0264
+        },
+        "has_outro": true,
+        "fps": 30,
+        "duplicate_frame_ratio": 0.0,
+        "h3_calls": 0,
+        "blur_pad_pixels": 0,
+        "max_anchor_jump_px": 0
+      }
+    }
+  ],
+  "withheld": {
+    "e-dali": "人审发现取景或画面质量问题。",
+    "e-zoo": "这一组合仍未取得可发布成片。",
+    "e-outing": "这一组合仍未取得可发布成片。",
+    "f-dali": "人审发现取景或画面质量问题。",
+    "f-zoo": "这一组合仍未取得可发布成片。",
+    "f-outing": "这一组合仍未取得可发布成片。",
+    "g-zoo": "这一组合仍未取得可发布成片。",
+    "g-outing": "这一组合仍未取得可发布成片。",
+    "h-zoo": "这一组合仍未取得可发布成片。",
+    "h-outing": "这一组合仍未取得可发布成片。",
+    "a-dali": "现有文案未通过事实与措辞核验。",
+    "a-zoo": "这一组合仍未取得可发布成片。",
+    "a-outing": "这一组合仍未取得可发布成片。",
+    "b-zoo": "这一组合仍未取得可发布成片。",
+    "b-outing": "这一组合仍未取得可发布成片。"
+  }
+}

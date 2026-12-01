@@ -1,0 +1,42 @@
+{
+  "schema": "vividlog.public-aesthetic-report/1",
+  "source_sha256": "4ec5241fa2a89ce1960774c419eec6af9a108e83d6e3ba5b9225f19c5e13990f",
+  "status": "passed",
+  "metrics": {
+    "privacy_hits": 0,
+    "back_view_slots": 0,
+    "same_subject_slots": 0,
+    "text_dominant_hero": 0,
+    "low_value_slots": 0,
+    "distinct_scenes": {
+      "selected": 2,
+      "available": 2
+    },
+    "hook_quality": true,
+    "face_or_text_cut": 0,
+    "headroom_violations": 0,
+    "font_fallback": 0,
+    "min_text_px": {
+      "title": 104,
+      "body": 48,
+      "metadata": "absent"
+    },
+    "safe_area_violations": 0,
+    "fabricated_metadata": 0,
+    "caption_lint": true,
+    "multi_window_ratio": 1.0,
+    "max_window_area": 0.4013888888888889,
+    "gray_area_ratio": 0.0,
+    "slot_color_spread": {
+      "lightness": 0.0116,
+      "temperature": 0.0269
+    },
+    "has_outro": true,
+    "fps": 30,
+    "duplicate_frame_ratio": 0.0,
+    "h3_calls": 0,
+    "blur_pad_pixels": 0,
+    "max_anchor_jump_px": 0,
+    "portal_slots": 1
+  }
+}
