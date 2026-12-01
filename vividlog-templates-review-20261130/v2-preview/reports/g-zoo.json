@@ -1,6 +1,6 @@
 {
   "schema": "vividlog.public-aesthetic-report/1",
-  "source_sha256": "4bd5c25273c162f6240a058b0baa1b033c7a0b74bc9ce65168d4ccc5da81f487",
+  "source_sha256": "55c6cbd249ca785546641a1eee4f8f52ce9f8284ad1cbf4cd591a117b7a09b28",
   "status": "passed",
   "metrics": {
     "privacy_hits": 0,
@@ -25,7 +25,7 @@
     "fabricated_metadata": 0,
     "caption_lint": true,
     "multi_window_ratio": 1.0,
-    "max_window_area": 0.3816030092592593,
+    "max_window_area": 0.3793475115740741,
     "gray_area_ratio": 0.0,
     "slot_color_spread": {
       "lightness": 0.0076,
@@ -36,6 +36,70 @@
     "duplicate_frame_ratio": 0.0,
     "h3_calls": 0,
     "blur_pad_pixels": 0,
-    "max_anchor_jump_px": 0
+    "max_anchor_jump_px": 0,
+    "template_identity": true
+  },
+  "template_identity": {
+    "schema": "vividlog.template-identity/1",
+    "template": "color_folders",
+    "native_baseline": "cae1c4c3",
+    "native_path": "color_folders.py",
+    "checks": {
+      "hook/macaron_folders": {
+        "frames": 45,
+        "phase_frames": 45,
+        "passed": true
+      },
+      "hook/torn_paper_windows": {
+        "frames": 45,
+        "phase_frames": 45,
+        "passed": true
+      },
+      "hook/layered_index_tabs": {
+        "frames": 45,
+        "phase_frames": 45,
+        "passed": true
+      },
+      "body/macaron_folders": {
+        "frames": 216,
+        "phase_frames": 216,
+        "passed": true
+      },
+      "body/torn_paper_windows": {
+        "frames": 216,
+        "phase_frames": 216,
+        "passed": true
+      },
+      "body/layered_index_tabs": {
+        "frames": 216,
+        "phase_frames": 216,
+        "passed": true
+      },
+      "body/live_previous_folder": {
+        "frames": 216,
+        "phase_frames": 216,
+        "passed": true
+      },
+      "body/folder_sticker": {
+        "frames": 216,
+        "phase_frames": 216,
+        "passed": true
+      },
+      "outro/folder_fan": {
+        "frames": 54,
+        "phase_frames": 54,
+        "passed": true
+      },
+      "outro/torn_paper_windows": {
+        "frames": 54,
+        "phase_frames": 54,
+        "passed": true
+      },
+      "decoded_signature": {
+        "passed": true,
+        "maximum_tinted_top_fraction": 1.0
+      }
+    },
+    "status": "passed"
   }
 }

@@ -1,0 +1,105 @@
+{
+  "schema": "vividlog.public-aesthetic-report/1",
+  "source_sha256": "1e5300460e2db08fec7ae86ecd9f9dba2e884e533c4ddbeff594bb5d5cfbb6d1",
+  "status": "passed",
+  "metrics": {
+    "privacy_hits": 0,
+    "back_view_slots": 0,
+    "same_subject_slots": 1,
+    "text_dominant_hero": 0,
+    "low_value_slots": 0,
+    "distinct_scenes": {
+      "selected": 3,
+      "available": 3
+    },
+    "hook_quality": true,
+    "face_or_text_cut": 0,
+    "headroom_violations": 0,
+    "font_fallback": 0,
+    "min_text_px": {
+      "title": 104,
+      "body": 48,
+      "metadata": "absent"
+    },
+    "safe_area_violations": 0,
+    "fabricated_metadata": 0,
+    "caption_lint": true,
+    "multi_window_ratio": 1.0,
+    "max_window_area": 0.3631838348765432,
+    "gray_area_ratio": 0.0,
+    "slot_color_spread": {
+      "lightness": 0.0156,
+      "temperature": 0.0313
+    },
+    "has_outro": true,
+    "fps": 30,
+    "duplicate_frame_ratio": 0.0,
+    "h3_calls": 0,
+    "blur_pad_pixels": 0,
+    "max_anchor_jump_px": 0,
+    "template_identity": true
+  },
+  "template_identity": {
+    "schema": "vividlog.template-identity/1",
+    "template": "chalk_live",
+    "native_baseline": "5151c141",
+    "native_path": "chalk_live.py",
+    "checks": {
+      "hook/dark_chalk_board": {
+        "frames": 45,
+        "phase_frames": 45,
+        "passed": true
+      },
+      "hook/white_chalk_frames": {
+        "frames": 45,
+        "phase_frames": 45,
+        "passed": true
+      },
+      "hook/chalk_camera": {
+        "frames": 45,
+        "phase_frames": 45,
+        "passed": true
+      },
+      "body/dark_chalk_board": {
+        "frames": 216,
+        "phase_frames": 216,
+        "passed": true
+      },
+      "body/white_chalk_frames": {
+        "frames": 216,
+        "phase_frames": 216,
+        "passed": true
+      },
+      "body/chalk_camera": {
+        "frames": 216,
+        "phase_frames": 216,
+        "passed": true
+      },
+      "body/chalk_sticker": {
+        "frames": 216,
+        "phase_frames": 216,
+        "passed": true
+      },
+      "outro/dark_chalk_board": {
+        "frames": 54,
+        "phase_frames": 54,
+        "passed": true
+      },
+      "outro/white_chalk_frames": {
+        "frames": 54,
+        "phase_frames": 54,
+        "passed": true
+      },
+      "outro/chalk_camera": {
+        "frames": 54,
+        "phase_frames": 54,
+        "passed": true
+      },
+      "decoded_signature": {
+        "passed": true,
+        "maximum_dark_top_fraction": 1.0
+      }
+    },
+    "status": "passed"
+  }
+}

@@ -11,7 +11,7 @@
     },
     {
       "slot": 2,
-      "shot": "S17",
+      "shot": "S02",
       "role": "body",
       "reasons": [
         "selected_by_maximum_score_under_all_constraints"
@@ -19,7 +19,15 @@
     },
     {
       "slot": 3,
-      "shot": "S02",
+      "shot": "S15",
+      "role": "body",
+      "reasons": [
+        "selected_by_maximum_score_under_all_constraints"
+      ]
+    },
+    {
+      "slot": 4,
+      "shot": "S17",
       "role": "body",
       "reasons": [
         "selected_by_maximum_score_under_all_constraints"
@@ -90,7 +98,7 @@
     {
       "shot": "S10",
       "reasons": [
-        "withheld_detail"
+        "no_locked_crop_preserves_face_text_and_headroom"
       ]
     },
     {
@@ -152,12 +160,6 @@
         "face_direction_unverified",
         "face_evidence_unverified",
         "source_or_box_geometry_unverified"
-      ]
-    },
-    {
-      "shot": "S15",
-      "reasons": [
-        "withheld_detail"
       ]
     },
     {
@@ -251,5 +253,5 @@
       ]
     }
   ],
-  "rejected_windows": 29
+  "rejected_windows": 28
 }

@@ -1,6 +1,6 @@
 {
   "schema": "vividlog.public-aesthetic-report/1",
-  "source_sha256": "a977865cb01d3b6076ac5c61bb5405b596ef31df4053d578b3f15a7b3ead2c56",
+  "source_sha256": "aa91b06e1cb385f84fd4e341f2953c3ad0423c859eec74ff75c44bde3bd97e31",
   "status": "passed",
   "metrics": {
     "privacy_hits": 0,
@@ -17,7 +17,7 @@
     "headroom_violations": 0,
     "font_fallback": 0,
     "min_text_px": {
-      "title": 104,
+      "title": 96,
       "body": 48,
       "metadata": 30
     },
@@ -25,8 +25,8 @@
     "fabricated_metadata": 0,
     "caption_lint": true,
     "multi_window_ratio": 1.0,
-    "max_window_area": 0.3912037037037037,
-    "gray_area_ratio": 0.1500312967876981,
+    "max_window_area": 0.36921537422839507,
+    "gray_area_ratio": 0.05883134786209015,
     "slot_color_spread": {
       "lightness": 0.0087,
       "temperature": 0.0133
@@ -39,6 +39,60 @@
     "max_anchor_jump_px": 0,
     "f_foreground_opaque": true,
     "f_foreground_full_focus": true,
+    "template_identity": true,
     "breakout_slots": 1
+  },
+  "template_identity": {
+    "schema": "vividlog.template-identity/1",
+    "template": "daily_comic",
+    "native_baseline": "5151c141",
+    "native_path": "daily_comic.py",
+    "checks": {
+      "hook/full_page_ink": {
+        "frames": 45,
+        "phase_frames": 45,
+        "passed": true
+      },
+      "hook/ink_panels": {
+        "frames": 45,
+        "phase_frames": 45,
+        "passed": true
+      },
+      "body/full_page_ink": {
+        "frames": 270,
+        "phase_frames": 270,
+        "passed": true
+      },
+      "body/ink_panels": {
+        "frames": 270,
+        "phase_frames": 270,
+        "passed": true
+      },
+      "body/speaker_bubble": {
+        "frames": 270,
+        "phase_frames": 270,
+        "passed": true
+      },
+      "outro/full_page_ink": {
+        "frames": 54,
+        "phase_frames": 54,
+        "passed": true
+      },
+      "outro/ink_panels": {
+        "frames": 54,
+        "phase_frames": 54,
+        "passed": true
+      },
+      "opaque_foreground": {
+        "frames": 54,
+        "required": true,
+        "passed": true
+      },
+      "decoded_signature": {
+        "passed": true,
+        "maximum_dark_ink_fraction": 0.36190414951989025
+      }
+    },
+    "status": "passed"
   }
 }

@@ -1,0 +1,91 @@
+{
+  "schema": "vividlog.public-aesthetic-report/1",
+  "source_sha256": "f820b4297f28fcfbe19eb71934875dece037ecc0f7052c6b49f8dc80bf0a5343",
+  "status": "passed",
+  "metrics": {
+    "privacy_hits": 0,
+    "back_view_slots": 1,
+    "same_subject_slots": 2,
+    "text_dominant_hero": 0,
+    "low_value_slots": 0,
+    "distinct_scenes": {
+      "selected": 3,
+      "available": 4
+    },
+    "hook_quality": true,
+    "face_or_text_cut": 0,
+    "headroom_violations": 0,
+    "font_fallback": 0,
+    "min_text_px": {
+      "title": 96,
+      "body": 48,
+      "metadata": 30
+    },
+    "safe_area_violations": 0,
+    "fabricated_metadata": 0,
+    "caption_lint": true,
+    "multi_window_ratio": 1.0,
+    "max_window_area": 0.3691415895061728,
+    "gray_area_ratio": 0.056967441027337265,
+    "slot_color_spread": {
+      "lightness": 0.0018,
+      "temperature": 0.0104
+    },
+    "has_outro": true,
+    "fps": 30,
+    "duplicate_frame_ratio": 0.0,
+    "h3_calls": 0,
+    "blur_pad_pixels": 0,
+    "max_anchor_jump_px": 0,
+    "template_identity": true,
+    "breakout_slots": 0
+  },
+  "template_identity": {
+    "schema": "vividlog.template-identity/1",
+    "template": "daily_comic",
+    "native_baseline": "5151c141",
+    "native_path": "daily_comic.py",
+    "checks": {
+      "hook/full_page_ink": {
+        "frames": 45,
+        "phase_frames": 45,
+        "passed": true
+      },
+      "hook/ink_panels": {
+        "frames": 45,
+        "phase_frames": 45,
+        "passed": true
+      },
+      "body/full_page_ink": {
+        "frames": 216,
+        "phase_frames": 216,
+        "passed": true
+      },
+      "body/ink_panels": {
+        "frames": 216,
+        "phase_frames": 216,
+        "passed": true
+      },
+      "body/speaker_bubble": {
+        "frames": 216,
+        "phase_frames": 216,
+        "passed": true
+      },
+      "outro/full_page_ink": {
+        "frames": 54,
+        "phase_frames": 54,
+        "passed": true
+      },
+      "outro/ink_panels": {
+        "frames": 54,
+        "phase_frames": 54,
+        "passed": true
+      },
+      "decoded_signature": {
+        "passed": true,
+        "maximum_dark_ink_fraction": 0.36878429355281206
+      }
+    },
+    "status": "passed"
+  }
+}

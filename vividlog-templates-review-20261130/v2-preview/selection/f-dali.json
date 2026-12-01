@@ -1,0 +1,261 @@
+{
+  "schema": "vividlog.public-selection/1",
+  "selected": [
+    {
+      "slot": 1,
+      "shot": "S06",
+      "role": "hook",
+      "reasons": [
+        "selected_by_maximum_score_under_all_constraints"
+      ]
+    },
+    {
+      "slot": 2,
+      "shot": "S17",
+      "role": "hero",
+      "reasons": [
+        "selected_by_maximum_score_under_all_constraints"
+      ]
+    },
+    {
+      "slot": 3,
+      "shot": "S15",
+      "role": "body",
+      "reasons": [
+        "selected_by_maximum_score_under_all_constraints"
+      ]
+    },
+    {
+      "slot": 4,
+      "shot": "S12",
+      "role": "body",
+      "reasons": [
+        "selected_by_maximum_score_under_all_constraints"
+      ]
+    },
+    {
+      "slot": 5,
+      "shot": "S07",
+      "role": "body",
+      "reasons": [
+        "selected_by_maximum_score_under_all_constraints"
+      ]
+    },
+    {
+      "slot": 6,
+      "shot": "S02",
+      "role": "body",
+      "reasons": [
+        "selected_by_maximum_score_under_all_constraints"
+      ]
+    }
+  ],
+  "rejected": [
+    {
+      "shot": "S01",
+      "reasons": [
+        "face_protection_region_unverified"
+      ]
+    },
+    {
+      "shot": "S03",
+      "reasons": [
+        "face_protection_region_unverified"
+      ]
+    },
+    {
+      "shot": "S03",
+      "reasons": [
+        "face_protection_region_unverified"
+      ]
+    },
+    {
+      "shot": "S04",
+      "reasons": [
+        "no_locked_crop_preserves_face_text_and_headroom"
+      ]
+    },
+    {
+      "shot": "S04",
+      "reasons": [
+        "no_locked_crop_preserves_face_text_and_headroom"
+      ]
+    },
+    {
+      "shot": "S05",
+      "reasons": [
+        "orientation_rejected_or_unverified",
+        "privacy_rejected_or_unverified",
+        "text_area_unverified",
+        "scene_unverified",
+        "face_direction_unverified",
+        "face_evidence_unverified",
+        "source_or_box_geometry_unverified"
+      ]
+    },
+    {
+      "shot": "S08",
+      "reasons": [
+        "face_protection_region_unverified"
+      ]
+    },
+    {
+      "shot": "S09",
+      "reasons": [
+        "face_protection_region_unverified"
+      ]
+    },
+    {
+      "shot": "S10",
+      "reasons": [
+        "not_in_maximum_score_legal_assignment"
+      ]
+    },
+    {
+      "shot": "S10",
+      "reasons": [
+        "no_locked_crop_preserves_face_text_and_headroom"
+      ]
+    },
+    {
+      "shot": "S11",
+      "reasons": [
+        "face_protection_region_unverified"
+      ]
+    },
+    {
+      "shot": "S11",
+      "reasons": [
+        "privacy_rejected_or_unverified",
+        "face_protection_region_unverified"
+      ]
+    },
+    {
+      "shot": "S13",
+      "reasons": [
+        "orientation_rejected_or_unverified",
+        "privacy_rejected_or_unverified",
+        "text_area_unverified",
+        "scene_unverified",
+        "face_direction_unverified",
+        "face_evidence_unverified",
+        "source_or_box_geometry_unverified"
+      ]
+    },
+    {
+      "shot": "S14",
+      "reasons": [
+        "orientation_rejected_or_unverified",
+        "privacy_rejected_or_unverified",
+        "text_area_unverified",
+        "scene_unverified",
+        "face_direction_unverified",
+        "face_evidence_unverified",
+        "source_or_box_geometry_unverified"
+      ]
+    },
+    {
+      "shot": "S14",
+      "reasons": [
+        "orientation_rejected_or_unverified",
+        "privacy_rejected_or_unverified",
+        "text_area_unverified",
+        "scene_unverified",
+        "face_direction_unverified",
+        "face_evidence_unverified",
+        "source_or_box_geometry_unverified"
+      ]
+    },
+    {
+      "shot": "S16",
+      "reasons": [
+        "orientation_rejected_or_unverified",
+        "privacy_rejected_or_unverified",
+        "text_area_unverified",
+        "scene_unverified",
+        "face_direction_unverified",
+        "face_evidence_unverified",
+        "source_or_box_geometry_unverified"
+      ]
+    },
+    {
+      "shot": "S16",
+      "reasons": [
+        "orientation_rejected_or_unverified",
+        "privacy_rejected_or_unverified",
+        "text_area_unverified",
+        "scene_unverified",
+        "face_direction_unverified",
+        "face_evidence_unverified",
+        "source_or_box_geometry_unverified"
+      ]
+    },
+    {
+      "shot": "S18",
+      "reasons": [
+        "privacy_rejected_or_unverified"
+      ]
+    },
+    {
+      "shot": "S18",
+      "reasons": [
+        "orientation_rejected_or_unverified",
+        "privacy_rejected_or_unverified",
+        "text_area_unverified",
+        "scene_unverified",
+        "face_direction_unverified",
+        "face_evidence_unverified",
+        "source_or_box_geometry_unverified"
+      ]
+    },
+    {
+      "shot": "S19",
+      "reasons": [
+        "no_locked_crop_preserves_face_text_and_headroom"
+      ]
+    },
+    {
+      "shot": "S20",
+      "reasons": [
+        "no_locked_crop_preserves_face_text_and_headroom"
+      ]
+    },
+    {
+      "shot": "S20",
+      "reasons": [
+        "orientation_rejected_or_unverified",
+        "privacy_rejected_or_unverified",
+        "text_area_unverified",
+        "scene_unverified",
+        "face_direction_unverified",
+        "face_evidence_unverified",
+        "source_or_box_geometry_unverified"
+      ]
+    },
+    {
+      "shot": "S21",
+      "reasons": [
+        "no_locked_crop_preserves_face_text_and_headroom"
+      ]
+    },
+    {
+      "shot": "S22",
+      "reasons": [
+        "face_protection_region_unverified"
+      ]
+    },
+    {
+      "shot": "S23",
+      "reasons": [
+        "privacy_rejected_or_unverified"
+      ]
+    },
+    {
+      "shot": "S23",
+      "reasons": [
+        "privacy_rejected_or_unverified"
+      ]
+    }
+  ],
+  "rejected_windows": 26
+}

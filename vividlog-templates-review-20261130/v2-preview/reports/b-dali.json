@@ -1,16 +1,16 @@
 {
   "schema": "vividlog.public-aesthetic-report/1",
-  "source_sha256": "cf682403798474d86cf45e04e6bc52e4023dad6e0c289e3d33fd18e9bbc1d93d",
+  "source_sha256": "4e026f811e07d878fb4f96310f40ad06ccf061aa4774e9cc069f8b2310bf5446",
   "status": "passed",
   "metrics": {
     "privacy_hits": 0,
     "back_view_slots": 0,
-    "same_subject_slots": 0,
+    "same_subject_slots": 1,
     "text_dominant_hero": 0,
     "low_value_slots": 0,
     "distinct_scenes": {
-      "selected": 2,
-      "available": 2
+      "selected": 3,
+      "available": 3
     },
     "hook_quality": true,
     "face_or_text_cut": 0,
@@ -25,17 +25,76 @@
     "fabricated_metadata": 0,
     "caption_lint": true,
     "multi_window_ratio": 1.0,
-    "max_window_area": 0.466820987654321,
+    "max_window_area": 0.4092978395061728,
     "gray_area_ratio": 0.0,
     "slot_color_spread": {
-      "lightness": 0.0082,
-      "temperature": 0.0264
+      "lightness": 0.0045,
+      "temperature": 0.0407
     },
     "has_outro": true,
     "fps": 30,
     "duplicate_frame_ratio": 0.0,
     "h3_calls": 0,
     "blur_pad_pixels": 0,
-    "max_anchor_jump_px": 0
+    "max_anchor_jump_px": 0,
+    "template_identity": true
+  },
+  "template_identity": {
+    "schema": "vividlog.template-identity/1",
+    "template": "scrapbook_wall",
+    "native_baseline": "abcab874",
+    "native_path": "paper_wall.py",
+    "checks": {
+      "hook/cotton_paper": {
+        "frames": 45,
+        "phase_frames": 45,
+        "passed": true
+      },
+      "hook/polaroid_white_chin": {
+        "frames": 45,
+        "phase_frames": 45,
+        "passed": true
+      },
+      "hook/chibi_mascot": {
+        "frames": 45,
+        "phase_frames": 45,
+        "passed": true
+      },
+      "body/polaroid_white_chin": {
+        "frames": 216,
+        "phase_frames": 216,
+        "passed": true
+      },
+      "body/chibi_mascot": {
+        "frames": 216,
+        "phase_frames": 216,
+        "passed": true
+      },
+      "body/caption_on_chin": {
+        "frames": 216,
+        "phase_frames": 216,
+        "passed": true
+      },
+      "body/live_polaroids": {
+        "frames": 216,
+        "phase_frames": 216,
+        "passed": true
+      },
+      "outro/polaroid_wall": {
+        "frames": 54,
+        "phase_frames": 54,
+        "passed": true
+      },
+      "outro/chibi_mascot": {
+        "frames": 54,
+        "phase_frames": 54,
+        "passed": true
+      },
+      "decoded_signature": {
+        "passed": true,
+        "portraits_decoded": 22
+      }
+    },
+    "status": "passed"
   }
 }

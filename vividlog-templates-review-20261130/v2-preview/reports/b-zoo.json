@@ -1,6 +1,6 @@
 {
   "schema": "vividlog.public-aesthetic-report/1",
-  "source_sha256": "8d4e3c6d3012d5fd7ef20869d927db7dc42b6d6148f3101647d6d725cf2483ce",
+  "source_sha256": "8cbfdf769d98414b4988478bbf17302fd74f8552e82595e15ebec505b12c1753",
   "status": "passed",
   "metrics": {
     "privacy_hits": 0,
@@ -25,7 +25,7 @@
     "fabricated_metadata": 0,
     "caption_lint": true,
     "multi_window_ratio": 1.0,
-    "max_window_area": 0.466820987654321,
+    "max_window_area": 0.4092978395061728,
     "gray_area_ratio": 0.0,
     "slot_color_spread": {
       "lightness": 0.0129,
@@ -36,6 +36,65 @@
     "duplicate_frame_ratio": 0.0,
     "h3_calls": 0,
     "blur_pad_pixels": 0,
-    "max_anchor_jump_px": 0
+    "max_anchor_jump_px": 0,
+    "template_identity": true
+  },
+  "template_identity": {
+    "schema": "vividlog.template-identity/1",
+    "template": "scrapbook_wall",
+    "native_baseline": "abcab874",
+    "native_path": "paper_wall.py",
+    "checks": {
+      "hook/cotton_paper": {
+        "frames": 45,
+        "phase_frames": 45,
+        "passed": true
+      },
+      "hook/polaroid_white_chin": {
+        "frames": 45,
+        "phase_frames": 45,
+        "passed": true
+      },
+      "hook/chibi_mascot": {
+        "frames": 45,
+        "phase_frames": 45,
+        "passed": true
+      },
+      "body/polaroid_white_chin": {
+        "frames": 216,
+        "phase_frames": 216,
+        "passed": true
+      },
+      "body/chibi_mascot": {
+        "frames": 216,
+        "phase_frames": 216,
+        "passed": true
+      },
+      "body/caption_on_chin": {
+        "frames": 216,
+        "phase_frames": 216,
+        "passed": true
+      },
+      "body/live_polaroids": {
+        "frames": 216,
+        "phase_frames": 216,
+        "passed": true
+      },
+      "outro/polaroid_wall": {
+        "frames": 54,
+        "phase_frames": 54,
+        "passed": true
+      },
+      "outro/chibi_mascot": {
+        "frames": 54,
+        "phase_frames": 54,
+        "passed": true
+      },
+      "decoded_signature": {
+        "passed": true,
+        "maximum_photo_paper_white_fraction": 0.09053497942386832
+      }
+    },
+    "status": "passed"
   }
 }

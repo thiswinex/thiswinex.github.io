@@ -19,7 +19,7 @@
     },
     {
       "slot": 3,
-      "shot": "S02",
+      "shot": "S15",
       "role": "body",
       "reasons": [
         "selected_by_maximum_score_under_all_constraints"
@@ -39,6 +39,12 @@
       "shot": "S01",
       "reasons": [
         "face_protection_region_unverified"
+      ]
+    },
+    {
+      "shot": "S02",
+      "reasons": [
+        "not_in_maximum_score_legal_assignment"
       ]
     },
     {
@@ -98,7 +104,7 @@
     {
       "shot": "S10",
       "reasons": [
-        "withheld_detail"
+        "no_locked_crop_preserves_face_text_and_headroom"
       ]
     },
     {
@@ -154,12 +160,6 @@
         "face_direction_unverified",
         "face_evidence_unverified",
         "source_or_box_geometry_unverified"
-      ]
-    },
-    {
-      "shot": "S15",
-      "reasons": [
-        "withheld_detail"
       ]
     },
     {

@@ -8,12 +8,12 @@
       "slots": 4,
       "duration": 8.7,
       "frame_count": 261,
-      "source_sha256": "c43539ffb22eb1c6ac753190d735a0d91efb85f96aa4abd97ab7ea3af359b099",
+      "source_sha256": "c79a94f579cdd3b85d8e21eaff02af2b28fcd2efd4557e88fdce561595339a16",
       "width": 1080,
       "height": 1920,
-      "preview_sha256": "c43539ffb22eb1c6ac753190d735a0d91efb85f96aa4abd97ab7ea3af359b099",
-      "preview_bytes": 7352148,
-      "contact_sha256": "2e352dda4349f81c39efbfa8a2bd4b96a566e115ca4efcf052b3a0485443a3a3",
+      "preview_sha256": "c79a94f579cdd3b85d8e21eaff02af2b28fcd2efd4557e88fdce561595339a16",
+      "preview_bytes": 7820438,
+      "contact_sha256": "8bb23a24cceb560f9ea1e5c480d3af263f252abe8022c72bbce9cdd6b4b0a452",
       "score": "carefree",
       "metrics": {
         "privacy_hits": 0,
@@ -38,7 +38,7 @@
         "fabricated_metadata": 0,
         "caption_lint": true,
         "multi_window_ratio": 1.0,
-        "max_window_area": 0.49375,
+        "max_window_area": 0.4269642168209877,
         "gray_area_ratio": 0.0,
         "slot_color_spread": {
           "lightness": 0.008,
@@ -49,7 +49,8 @@
         "duplicate_frame_ratio": 0.0,
         "h3_calls": 0,
         "blur_pad_pixels": 0,
-        "max_anchor_jump_px": 0
+        "max_anchor_jump_px": 0,
+        "template_identity": true
       },
       "selected_roles": [
         [
@@ -71,18 +72,167 @@
       ]
     },
     {
+      "key": "e-zoo",
+      "template": "chalk_live",
+      "group": "liu1",
+      "slots": 4,
+      "duration": 10.5,
+      "frame_count": 315,
+      "source_sha256": "1e5300460e2db08fec7ae86ecd9f9dba2e884e533c4ddbeff594bb5d5cfbb6d1",
+      "width": 1080,
+      "height": 1920,
+      "preview_sha256": "1e5300460e2db08fec7ae86ecd9f9dba2e884e533c4ddbeff594bb5d5cfbb6d1",
+      "preview_bytes": 10796568,
+      "contact_sha256": "496f65bbf1408a505936108d57fad9f17153c756f819dcc66aae9a0d0299877c",
+      "score": "carefree",
+      "metrics": {
+        "privacy_hits": 0,
+        "back_view_slots": 0,
+        "same_subject_slots": 1,
+        "text_dominant_hero": 0,
+        "low_value_slots": 0,
+        "distinct_scenes": {
+          "selected": 3,
+          "available": 3
+        },
+        "hook_quality": true,
+        "face_or_text_cut": 0,
+        "headroom_violations": 0,
+        "font_fallback": 0,
+        "min_text_px": {
+          "title": 104,
+          "body": 48,
+          "metadata": "absent"
+        },
+        "safe_area_violations": 0,
+        "fabricated_metadata": 0,
+        "caption_lint": true,
+        "multi_window_ratio": 1.0,
+        "max_window_area": 0.3631838348765432,
+        "gray_area_ratio": 0.0,
+        "slot_color_spread": {
+          "lightness": 0.0156,
+          "temperature": 0.0313
+        },
+        "has_outro": true,
+        "fps": 30,
+        "duplicate_frame_ratio": 0.0,
+        "h3_calls": 0,
+        "blur_pad_pixels": 0,
+        "max_anchor_jump_px": 0,
+        "template_identity": true
+      },
+      "selected_roles": [
+        [
+          "S04",
+          "开场"
+        ],
+        [
+          "S07",
+          "正文"
+        ],
+        [
+          "S01",
+          "正文"
+        ],
+        [
+          "S06",
+          "正文"
+        ]
+      ]
+    },
+    {
+      "key": "f-dali",
+      "template": "daily_comic",
+      "group": "dali",
+      "slots": 6,
+      "duration": 14.1,
+      "frame_count": 423,
+      "source_sha256": "2c09574a8145851089eb83dc8705b6b7e71afe01971b8d464402e02a61a23c53",
+      "width": 1080,
+      "height": 1920,
+      "preview_sha256": "2c09574a8145851089eb83dc8705b6b7e71afe01971b8d464402e02a61a23c53",
+      "preview_bytes": 16603154,
+      "contact_sha256": "313db9336ebf6121ba97cb67a8268bcda74324f0c1cc867a8393983c3c443649",
+      "score": "vibing-over-venus",
+      "metrics": {
+        "privacy_hits": 0,
+        "back_view_slots": 0,
+        "same_subject_slots": 1,
+        "text_dominant_hero": 0,
+        "low_value_slots": 0,
+        "distinct_scenes": {
+          "selected": 4,
+          "available": 4
+        },
+        "hook_quality": true,
+        "face_or_text_cut": 0,
+        "headroom_violations": 0,
+        "font_fallback": 0,
+        "min_text_px": {
+          "title": 84,
+          "body": 48,
+          "metadata": "absent"
+        },
+        "safe_area_violations": 0,
+        "fabricated_metadata": 0,
+        "caption_lint": true,
+        "multi_window_ratio": 1.0,
+        "max_window_area": 0.3709871720679012,
+        "gray_area_ratio": 0.05987052017664874,
+        "slot_color_spread": {
+          "lightness": 0.2177,
+          "temperature": 0.0112
+        },
+        "has_outro": true,
+        "fps": 30,
+        "duplicate_frame_ratio": 0.0,
+        "h3_calls": 0,
+        "blur_pad_pixels": 0,
+        "max_anchor_jump_px": 0,
+        "template_identity": true,
+        "breakout_slots": 0
+      },
+      "selected_roles": [
+        [
+          "S06",
+          "开场"
+        ],
+        [
+          "S17",
+          "主画面"
+        ],
+        [
+          "S15",
+          "正文"
+        ],
+        [
+          "S12",
+          "正文"
+        ],
+        [
+          "S07",
+          "正文"
+        ],
+        [
+          "S02",
+          "正文"
+        ]
+      ]
+    },
+    {
       "key": "f-zoo",
       "template": "daily_comic",
       "group": "liu1",
       "slots": 5,
       "duration": 12.3,
       "frame_count": 369,
-      "source_sha256": "a977865cb01d3b6076ac5c61bb5405b596ef31df4053d578b3f15a7b3ead2c56",
+      "source_sha256": "aa91b06e1cb385f84fd4e341f2953c3ad0423c859eec74ff75c44bde3bd97e31",
       "width": 1080,
       "height": 1920,
-      "preview_sha256": "a977865cb01d3b6076ac5c61bb5405b596ef31df4053d578b3f15a7b3ead2c56",
-      "preview_bytes": 18802106,
-      "contact_sha256": "17d5b6112b42fb20b3eb241be5482ae10b3de8bd1e258fa703d01c519ebcbdb5",
+      "preview_sha256": "aa91b06e1cb385f84fd4e341f2953c3ad0423c859eec74ff75c44bde3bd97e31",
+      "preview_bytes": 22250720,
+      "contact_sha256": "8f1d4b7ca7dc126ae4d0bb782d9553d9642c8c6821c9eda33596efc841121eb6",
       "score": "vibing-over-venus",
       "metrics": {
         "privacy_hits": 0,
@@ -99,7 +249,7 @@
         "headroom_violations": 0,
         "font_fallback": 0,
         "min_text_px": {
-          "title": 104,
+          "title": 96,
           "body": 48,
           "metadata": 30
         },
@@ -107,8 +257,8 @@
         "fabricated_metadata": 0,
         "caption_lint": true,
         "multi_window_ratio": 1.0,
-        "max_window_area": 0.3912037037037037,
-        "gray_area_ratio": 0.1500312967876981,
+        "max_window_area": 0.36921537422839507,
+        "gray_area_ratio": 0.05883134786209015,
         "slot_color_spread": {
           "lightness": 0.0087,
           "temperature": 0.0133
@@ -121,6 +271,7 @@
         "max_anchor_jump_px": 0,
         "f_foreground_opaque": true,
         "f_foreground_full_focus": true,
+        "template_identity": true,
         "breakout_slots": 1
       },
       "selected_roles": [
@@ -147,83 +298,89 @@
       ]
     },
     {
-      "key": "g-dali",
-      "template": "color_folders",
-      "group": "dali",
-      "slots": 3,
-      "duration": 8.7,
-      "frame_count": 261,
-      "source_sha256": "05fac36a9c7c859f8c1c68ec654e5e72b4b840b66d61efbb06ecac685c5b9ff0",
+      "key": "f-outing",
+      "template": "daily_comic",
+      "group": "liu5",
+      "slots": 4,
+      "duration": 10.5,
+      "frame_count": 315,
+      "source_sha256": "f820b4297f28fcfbe19eb71934875dece037ecc0f7052c6b49f8dc80bf0a5343",
       "width": 1080,
       "height": 1920,
-      "preview_sha256": "05fac36a9c7c859f8c1c68ec654e5e72b4b840b66d61efbb06ecac685c5b9ff0",
-      "preview_bytes": 6293363,
-      "contact_sha256": "299dc0783765ca97c13be70a87907dd3fc8532726be5f669628e67123158cd4a",
-      "score": "carefree",
+      "preview_sha256": "f820b4297f28fcfbe19eb71934875dece037ecc0f7052c6b49f8dc80bf0a5343",
+      "preview_bytes": 15413429,
+      "contact_sha256": "6af253628793f171d6d1dd984fa8b56c453c1e91159435047c8d3dbbc32909cf",
+      "score": "vibing-over-venus",
       "metrics": {
         "privacy_hits": 0,
-        "back_view_slots": 0,
-        "same_subject_slots": 0,
+        "back_view_slots": 1,
+        "same_subject_slots": 2,
         "text_dominant_hero": 0,
         "low_value_slots": 0,
         "distinct_scenes": {
-          "selected": 2,
-          "available": 2
+          "selected": 3,
+          "available": 4
         },
         "hook_quality": true,
         "face_or_text_cut": 0,
         "headroom_violations": 0,
         "font_fallback": 0,
         "min_text_px": {
-          "title": 104,
-          "body": 40,
-          "metadata": "absent"
+          "title": 96,
+          "body": 48,
+          "metadata": 30
         },
         "safe_area_violations": 0,
         "fabricated_metadata": 0,
         "caption_lint": true,
         "multi_window_ratio": 1.0,
-        "max_window_area": 0.38005208333333335,
-        "gray_area_ratio": 0.0,
+        "max_window_area": 0.3691415895061728,
+        "gray_area_ratio": 0.056967441027337265,
         "slot_color_spread": {
-          "lightness": 0.0356,
-          "temperature": 0.0481
+          "lightness": 0.0018,
+          "temperature": 0.0104
         },
         "has_outro": true,
         "fps": 30,
         "duplicate_frame_ratio": 0.0,
         "h3_calls": 0,
         "blur_pad_pixels": 0,
-        "max_anchor_jump_px": 0
+        "max_anchor_jump_px": 0,
+        "template_identity": true,
+        "breakout_slots": 0
       },
       "selected_roles": [
         [
-          "S07",
+          "S50",
           "开场"
         ],
         [
-          "S17",
+          "S60",
+          "主画面"
+        ],
+        [
+          "S61",
           "正文"
         ],
         [
-          "S02",
+          "S18",
           "正文"
         ]
       ]
     },
     {
-      "key": "g-zoo",
+      "key": "g-dali",
       "template": "color_folders",
-      "group": "liu1",
+      "group": "dali",
       "slots": 4,
       "duration": 10.5,
       "frame_count": 315,
-      "source_sha256": "4bd5c25273c162f6240a058b0baa1b033c7a0b74bc9ce65168d4ccc5da81f487",
+      "source_sha256": "d920c00147bb25b797ba13239ee0d4c1d361fc4e5f7cc2812bce503a5b6418ba",
       "width": 1080,
       "height": 1920,
-      "preview_sha256": "4bd5c25273c162f6240a058b0baa1b033c7a0b74bc9ce65168d4ccc5da81f487",
-      "preview_bytes": 11607981,
-      "contact_sha256": "3c7705215c946717965f9a8e33ba1b165e13f2350e63206cfcbf6fc113e078fb",
+      "preview_sha256": "d920c00147bb25b797ba13239ee0d4c1d361fc4e5f7cc2812bce503a5b6418ba",
+      "preview_bytes": 7797431,
+      "contact_sha256": "811a79cd242d9db5a69d9797d4344171cc37bf030b52f3de862988cd1f162132",
       "score": "carefree",
       "metrics": {
         "privacy_hits": 0,
@@ -248,7 +405,77 @@
         "fabricated_metadata": 0,
         "caption_lint": true,
         "multi_window_ratio": 1.0,
-        "max_window_area": 0.3816030092592593,
+        "max_window_area": 0.3793475115740741,
+        "gray_area_ratio": 0.0,
+        "slot_color_spread": {
+          "lightness": 0.0085,
+          "temperature": 0.007
+        },
+        "has_outro": true,
+        "fps": 30,
+        "duplicate_frame_ratio": 0.0,
+        "h3_calls": 0,
+        "blur_pad_pixels": 0,
+        "max_anchor_jump_px": 0,
+        "template_identity": true
+      },
+      "selected_roles": [
+        [
+          "S07",
+          "开场"
+        ],
+        [
+          "S02",
+          "正文"
+        ],
+        [
+          "S15",
+          "正文"
+        ],
+        [
+          "S17",
+          "正文"
+        ]
+      ]
+    },
+    {
+      "key": "g-zoo",
+      "template": "color_folders",
+      "group": "liu1",
+      "slots": 4,
+      "duration": 10.5,
+      "frame_count": 315,
+      "source_sha256": "55c6cbd249ca785546641a1eee4f8f52ce9f8284ad1cbf4cd591a117b7a09b28",
+      "width": 1080,
+      "height": 1920,
+      "preview_sha256": "55c6cbd249ca785546641a1eee4f8f52ce9f8284ad1cbf4cd591a117b7a09b28",
+      "preview_bytes": 11756123,
+      "contact_sha256": "d13f24af1dcc47119b6382147c956f5bd519ca87677b7f51cd9e074133baf54a",
+      "score": "carefree",
+      "metrics": {
+        "privacy_hits": 0,
+        "back_view_slots": 0,
+        "same_subject_slots": 1,
+        "text_dominant_hero": 0,
+        "low_value_slots": 0,
+        "distinct_scenes": {
+          "selected": 3,
+          "available": 3
+        },
+        "hook_quality": true,
+        "face_or_text_cut": 0,
+        "headroom_violations": 0,
+        "font_fallback": 0,
+        "min_text_px": {
+          "title": 104,
+          "body": 40,
+          "metadata": "absent"
+        },
+        "safe_area_violations": 0,
+        "fabricated_metadata": 0,
+        "caption_lint": true,
+        "multi_window_ratio": 1.0,
+        "max_window_area": 0.3793475115740741,
         "gray_area_ratio": 0.0,
         "slot_color_spread": {
           "lightness": 0.0076,
@@ -259,7 +486,8 @@
         "duplicate_frame_ratio": 0.0,
         "h3_calls": 0,
         "blur_pad_pixels": 0,
-        "max_anchor_jump_px": 0
+        "max_anchor_jump_px": 0,
+        "template_identity": true
       },
       "selected_roles": [
         [
@@ -281,28 +509,94 @@
       ]
     },
     {
+      "key": "g-outing",
+      "template": "color_folders",
+      "group": "liu5",
+      "slots": 3,
+      "duration": 8.7,
+      "frame_count": 261,
+      "source_sha256": "6a2c8892858a9da7b45c2ec8237b286d715f20b844729c9cc88743048f3a58e9",
+      "width": 1080,
+      "height": 1920,
+      "preview_sha256": "6a2c8892858a9da7b45c2ec8237b286d715f20b844729c9cc88743048f3a58e9",
+      "preview_bytes": 8712314,
+      "contact_sha256": "38b760b96dc7372a3369e85478f03ed3a360b127de09eb999ea159c51d9be58b",
+      "score": "carefree",
+      "metrics": {
+        "privacy_hits": 0,
+        "back_view_slots": 1,
+        "same_subject_slots": 2,
+        "text_dominant_hero": 0,
+        "low_value_slots": 0,
+        "distinct_scenes": {
+          "selected": 3,
+          "available": 4
+        },
+        "hook_quality": true,
+        "face_or_text_cut": 0,
+        "headroom_violations": 0,
+        "font_fallback": 0,
+        "min_text_px": {
+          "title": 104,
+          "body": 40,
+          "metadata": "absent"
+        },
+        "safe_area_violations": 0,
+        "fabricated_metadata": 0,
+        "caption_lint": true,
+        "multi_window_ratio": 1.0,
+        "max_window_area": 0.3793475115740741,
+        "gray_area_ratio": 0.0,
+        "slot_color_spread": {
+          "lightness": 0.0174,
+          "temperature": 0.0247
+        },
+        "has_outro": true,
+        "fps": 30,
+        "duplicate_frame_ratio": 0.0,
+        "h3_calls": 0,
+        "blur_pad_pixels": 0,
+        "max_anchor_jump_px": 0,
+        "template_identity": true
+      },
+      "selected_roles": [
+        [
+          "S50",
+          "开场"
+        ],
+        [
+          "S60",
+          "正文"
+        ],
+        [
+          "S18",
+          "正文"
+        ]
+      ]
+    },
+    {
       "key": "h-dali",
       "template": "postage_portal",
       "group": "dali",
-      "slots": 4,
-      "duration": 10.5,
-      "frame_count": 315,
-      "source_sha256": "4ec5241fa2a89ce1960774c419eec6af9a108e83d6e3ba5b9225f19c5e13990f",
+      "slots": 5,
+      "duration": 12.3,
+      "frame_count": 369,
+      "source_sha256": "2a1946261155063c7879cbb04267126f33c5deea13558601dffcd6a790dbf6ef",
       "width": 1080,
       "height": 1920,
-      "preview_sha256": "4ec5241fa2a89ce1960774c419eec6af9a108e83d6e3ba5b9225f19c5e13990f",
-      "preview_bytes": 9575942,
-      "contact_sha256": "ea3ca7d7158c9603fb65b21f36c15aee8bf693b2016d74c7f02ea9ea8282dad8",
+      "preview_sha256": "2a1946261155063c7879cbb04267126f33c5deea13558601dffcd6a790dbf6ef",
+      "preview_bytes": 12716070,
+      "contact_sha256": "1604665e16d16c6687a0ddcad464f7e68282a825c010e019a3d7d257a081462f",
       "score": "guzheng-city",
       "metrics": {
         "privacy_hits": 0,
         "back_view_slots": 0,
-        "same_subject_slots": 0,
+        "same_subject_slots": 1,
         "text_dominant_hero": 0,
         "low_value_slots": 0,
         "distinct_scenes": {
-          "selected": 2,
-          "available": 2
+          "selected": 3,
+          "available": 3
         },
         "hook_quality": true,
         "face_or_text_cut": 0,
@@ -317,11 +611,11 @@
         "fabricated_metadata": 0,
         "caption_lint": true,
         "multi_window_ratio": 1.0,
-        "max_window_area": 0.4013888888888889,
+        "max_window_area": 0.41328125,
         "gray_area_ratio": 0.0,
         "slot_color_spread": {
-          "lightness": 0.0116,
-          "temperature": 0.0269
+          "lightness": 0.0137,
+          "temperature": 0.0236
         },
         "has_outro": true,
         "fps": 30,
@@ -329,6 +623,7 @@
         "h3_calls": 0,
         "blur_pad_pixels": 0,
         "max_anchor_jump_px": 0,
+        "template_identity": true,
         "portal_slots": 1
       },
       "selected_roles": [
@@ -341,11 +636,15 @@
           "插画"
         ],
         [
-          "S12",
+          "S15",
           "正文"
         ],
         [
           "S02",
+          "正文"
+        ],
+        [
+          "S12",
           "正文"
         ]
       ]
@@ -357,12 +656,12 @@
       "slots": 5,
       "duration": 12.3,
       "frame_count": 369,
-      "source_sha256": "18ee7ef65be8a9ef0bcc4190296e3a94ec196f8e512b6119162a0d9d01d111bf",
+      "source_sha256": "e518c5ff8a30689516d42471399fa0243a8bd47278df291d9366142c344aa4e8",
       "width": 1080,
       "height": 1920,
-      "preview_sha256": "18ee7ef65be8a9ef0bcc4190296e3a94ec196f8e512b6119162a0d9d01d111bf",
-      "preview_bytes": 16082422,
-      "contact_sha256": "b04bc3e8a7cdaf6e137df6d883c53a081610ad5d9efb2239baef6252d09669a7",
+      "preview_sha256": "e518c5ff8a30689516d42471399fa0243a8bd47278df291d9366142c344aa4e8",
+      "preview_bytes": 17867633,
+      "contact_sha256": "0ec0ab177c7d5e4104fc6fe19bd58d363de50719db644118bbb77a4f1dae5706",
       "score": "vibing-over-venus",
       "metrics": {
         "privacy_hits": 0,
@@ -387,7 +686,7 @@
         "fabricated_metadata": 0,
         "caption_lint": true,
         "multi_window_ratio": 1.0,
-        "max_window_area": 0.4013888888888889,
+        "max_window_area": 0.41328125,
         "gray_area_ratio": 0.0,
         "slot_color_spread": {
           "lightness": 0.0128,
@@ -399,6 +698,7 @@
         "h3_calls": 0,
         "blur_pad_pixels": 0,
         "max_anchor_jump_px": 0,
+        "template_identity": true,
         "portal_slots": 0
       },
       "selected_roles": [
@@ -425,18 +725,85 @@
       ]
     },
     {
+      "key": "h-outing",
+      "template": "postage_portal",
+      "group": "liu5",
+      "slots": 3,
+      "duration": 8.7,
+      "frame_count": 261,
+      "source_sha256": "bd063d5460497cef38e1a1c8e36615d8ecd66387b73e6c255d390b853f1cba32",
+      "width": 1080,
+      "height": 1920,
+      "preview_sha256": "bd063d5460497cef38e1a1c8e36615d8ecd66387b73e6c255d390b853f1cba32",
+      "preview_bytes": 10438745,
+      "contact_sha256": "b17ca4808b2dfd640628dbe5d56b33591e72e8d983571e38857d0a6958c0aef0",
+      "score": "vibing-over-venus",
+      "metrics": {
+        "privacy_hits": 0,
+        "back_view_slots": 1,
+        "same_subject_slots": 2,
+        "text_dominant_hero": 0,
+        "low_value_slots": 0,
+        "distinct_scenes": {
+          "selected": 3,
+          "available": 4
+        },
+        "hook_quality": true,
+        "face_or_text_cut": 0,
+        "headroom_violations": 0,
+        "font_fallback": 0,
+        "min_text_px": {
+          "title": 104,
+          "body": 48,
+          "metadata": 30
+        },
+        "safe_area_violations": 0,
+        "fabricated_metadata": 0,
+        "caption_lint": true,
+        "multi_window_ratio": 1.0,
+        "max_window_area": 0.41328125,
+        "gray_area_ratio": 0.0,
+        "slot_color_spread": {
+          "lightness": 0.0207,
+          "temperature": 0.0334
+        },
+        "has_outro": true,
+        "fps": 30,
+        "duplicate_frame_ratio": 0.0,
+        "h3_calls": 0,
+        "blur_pad_pixels": 0,
+        "max_anchor_jump_px": 0,
+        "template_identity": true,
+        "portal_slots": 0
+      },
+      "selected_roles": [
+        [
+          "S50",
+          "开场"
+        ],
+        [
+          "S60",
+          "正文"
+        ],
+        [
+          "S18",
+          "正文"
+        ]
+      ]
+    },
+    {
       "key": "a-dali",
       "template": "depth_layers",
       "group": "dali",
       "slots": 3,
       "duration": 8.7,
       "frame_count": 261,
-      "source_sha256": "44a25c6a6c9e1cf3e8a2e3dbada68a89466fab3bd763e78604e78e0052270224",
+      "source_sha256": "db0156018af67a732585dbc3408dec074c5c7cae2c22f9296a265899ed6d9192",
       "width": 1080,
       "height": 1920,
-      "preview_sha256": "44a25c6a6c9e1cf3e8a2e3dbada68a89466fab3bd763e78604e78e0052270224",
-      "preview_bytes": 7350123,
-      "contact_sha256": "d8f37758ff7e4b3dbeeaa019a5f3800260ebeafd3c1cfb77015bf580e2201087",
+      "preview_sha256": "db0156018af67a732585dbc3408dec074c5c7cae2c22f9296a265899ed6d9192",
+      "preview_bytes": 14236298,
+      "contact_sha256": "963eb6916e49351d79c12c94eb9d0d77c45dd8b584de1ea173217a7df1dc0d87",
       "score": "guzheng-city",
       "metrics": {
         "privacy_hits": 0,
@@ -461,7 +828,7 @@
         "fabricated_metadata": 0,
         "caption_lint": true,
         "multi_window_ratio": 1.0,
-        "max_window_area": 0.41728395061728396,
+        "max_window_area": 0.4223485725308642,
         "gray_area_ratio": 0.0,
         "slot_color_spread": {
           "lightness": 0.0103,
@@ -473,8 +840,9 @@
         "h3_calls": 0,
         "blur_pad_pixels": 0,
         "max_anchor_jump_px": 0,
+        "template_identity": true,
         "ghost_hits": 0,
-        "portal_slots": 1
+        "portal_slots": 0
       },
       "selected_roles": [
         [
@@ -498,12 +866,12 @@
       "slots": 3,
       "duration": 8.7,
       "frame_count": 261,
-      "source_sha256": "62e18e44eee397619782ad58f43fdf8d4eeac7f3e00fb9a6cc00645b6500eb86",
+      "source_sha256": "0d72bb2b5f55524c5e2219f5ea162fb37bc0a86d89a080cbbf7589f5f0c5d28a",
       "width": 1080,
       "height": 1920,
-      "preview_sha256": "62e18e44eee397619782ad58f43fdf8d4eeac7f3e00fb9a6cc00645b6500eb86",
-      "preview_bytes": 10425729,
-      "contact_sha256": "7bff9c767852ea44c951a203d99d085dcd5735762a7ffc7be18b4f852e9fe4c3",
+      "preview_sha256": "0d72bb2b5f55524c5e2219f5ea162fb37bc0a86d89a080cbbf7589f5f0c5d28a",
+      "preview_bytes": 22466681,
+      "contact_sha256": "967fb4de8a2e51e6dd95bbeab980579eb34886f0ebd394eea5b1cc8fc2772c8e",
       "score": "carefree",
       "metrics": {
         "privacy_hits": 0,
@@ -528,7 +896,7 @@
         "fabricated_metadata": 0,
         "caption_lint": true,
         "multi_window_ratio": 1.0,
-        "max_window_area": 0.41728395061728396,
+        "max_window_area": 0.42581404320987654,
         "gray_area_ratio": 0.0,
         "slot_color_spread": {
           "lightness": 0.003,
@@ -540,6 +908,7 @@
         "h3_calls": 0,
         "blur_pad_pixels": 0,
         "max_anchor_jump_px": 0,
+        "template_identity": true,
         "ghost_hits": 0,
         "portal_slots": 0
       },
@@ -559,28 +928,28 @@
       ]
     },
     {
-      "key": "b-dali",
-      "template": "scrapbook_wall",
-      "group": "dali",
-      "slots": 4,
-      "duration": 10.5,
-      "frame_count": 315,
-      "source_sha256": "cf682403798474d86cf45e04e6bc52e4023dad6e0c289e3d33fd18e9bbc1d93d",
+      "key": "a-outing",
+      "template": "depth_layers",
+      "group": "liu5",
+      "slots": 3,
+      "duration": 8.7,
+      "frame_count": 261,
+      "source_sha256": "1497e912d6406f5a411a305c183d60c208d942e3b14cbd2401891b85b56e9100",
       "width": 1080,
       "height": 1920,
-      "preview_sha256": "cf682403798474d86cf45e04e6bc52e4023dad6e0c289e3d33fd18e9bbc1d93d",
-      "preview_bytes": 9619601,
-      "contact_sha256": "c24c8d29f7e9d7c088be66d07662a94e408d91eb41cd8fc525822ea03f344ed1",
+      "preview_sha256": "1497e912d6406f5a411a305c183d60c208d942e3b14cbd2401891b85b56e9100",
+      "preview_bytes": 21968163,
+      "contact_sha256": "2a2a3fc74d386f9569c5a03f281670d16a3a810d8ea594f3ed4b92d74c1bb67a",
       "score": "carefree",
       "metrics": {
         "privacy_hits": 0,
-        "back_view_slots": 0,
-        "same_subject_slots": 0,
+        "back_view_slots": 1,
+        "same_subject_slots": 2,
         "text_dominant_hero": 0,
         "low_value_slots": 0,
         "distinct_scenes": {
-          "selected": 2,
-          "available": 2
+          "selected": 3,
+          "available": 4
         },
         "hook_quality": true,
         "face_or_text_cut": 0,
@@ -595,51 +964,50 @@
         "fabricated_metadata": 0,
         "caption_lint": true,
         "multi_window_ratio": 1.0,
-        "max_window_area": 0.466820987654321,
+        "max_window_area": 0.42226658950617285,
         "gray_area_ratio": 0.0,
         "slot_color_spread": {
-          "lightness": 0.0082,
-          "temperature": 0.0264
+          "lightness": 0.0216,
+          "temperature": 0.03
         },
         "has_outro": true,
         "fps": 30,
         "duplicate_frame_ratio": 0.0,
         "h3_calls": 0,
         "blur_pad_pixels": 0,
-        "max_anchor_jump_px": 0
+        "max_anchor_jump_px": 0,
+        "template_identity": true,
+        "ghost_hits": 0,
+        "portal_slots": 0
       },
       "selected_roles": [
         [
-          "S07",
+          "S50",
           "开场"
         ],
         [
-          "S17",
-          "主画面"
-        ],
-        [
-          "S02",
+          "S60",
           "正文"
         ],
         [
-          "S12",
+          "S18",
           "正文"
         ]
       ]
     },
     {
-      "key": "b-zoo",
+      "key": "b-dali",
       "template": "scrapbook_wall",
-      "group": "liu1",
+      "group": "dali",
       "slots": 4,
       "duration": 10.5,
       "frame_count": 315,
-      "source_sha256": "8d4e3c6d3012d5fd7ef20869d927db7dc42b6d6148f3101647d6d725cf2483ce",
+      "source_sha256": "4e026f811e07d878fb4f96310f40ad06ccf061aa4774e9cc069f8b2310bf5446",
       "width": 1080,
       "height": 1920,
-      "preview_sha256": "8d4e3c6d3012d5fd7ef20869d927db7dc42b6d6148f3101647d6d725cf2483ce",
-      "preview_bytes": 12949070,
-      "contact_sha256": "03250231ed5f61bf9dbb80cc6d1089950bd40a31551208490de198eb8c588ea3",
+      "preview_sha256": "4e026f811e07d878fb4f96310f40ad06ccf061aa4774e9cc069f8b2310bf5446",
+      "preview_bytes": 8014203,
+      "contact_sha256": "619c3a21493262fbbbd9e3d6d965b16e39caddaa2ce74f9ea6eb79a42dba13f4",
       "score": "carefree",
       "metrics": {
         "privacy_hits": 0,
@@ -664,7 +1032,77 @@
         "fabricated_metadata": 0,
         "caption_lint": true,
         "multi_window_ratio": 1.0,
-        "max_window_area": 0.466820987654321,
+        "max_window_area": 0.4092978395061728,
+        "gray_area_ratio": 0.0,
+        "slot_color_spread": {
+          "lightness": 0.0045,
+          "temperature": 0.0407
+        },
+        "has_outro": true,
+        "fps": 30,
+        "duplicate_frame_ratio": 0.0,
+        "h3_calls": 0,
+        "blur_pad_pixels": 0,
+        "max_anchor_jump_px": 0,
+        "template_identity": true
+      },
+      "selected_roles": [
+        [
+          "S07",
+          "开场"
+        ],
+        [
+          "S17",
+          "主画面"
+        ],
+        [
+          "S15",
+          "正文"
+        ],
+        [
+          "S12",
+          "正文"
+        ]
+      ]
+    },
+    {
+      "key": "b-zoo",
+      "template": "scrapbook_wall",
+      "group": "liu1",
+      "slots": 4,
+      "duration": 10.5,
+      "frame_count": 315,
+      "source_sha256": "8cbfdf769d98414b4988478bbf17302fd74f8552e82595e15ebec505b12c1753",
+      "width": 1080,
+      "height": 1920,
+      "preview_sha256": "8cbfdf769d98414b4988478bbf17302fd74f8552e82595e15ebec505b12c1753",
+      "preview_bytes": 12361693,
+      "contact_sha256": "5d770e56a6166d99537f2e085e2d2831554520c1b245141e0a7310ff8f954a71",
+      "score": "carefree",
+      "metrics": {
+        "privacy_hits": 0,
+        "back_view_slots": 0,
+        "same_subject_slots": 1,
+        "text_dominant_hero": 0,
+        "low_value_slots": 0,
+        "distinct_scenes": {
+          "selected": 3,
+          "available": 3
+        },
+        "hook_quality": true,
+        "face_or_text_cut": 0,
+        "headroom_violations": 0,
+        "font_fallback": 0,
+        "min_text_px": {
+          "title": 104,
+          "body": 48,
+          "metadata": "absent"
+        },
+        "safe_area_violations": 0,
+        "fabricated_metadata": 0,
+        "caption_lint": true,
+        "multi_window_ratio": 1.0,
+        "max_window_area": 0.4092978395061728,
         "gray_area_ratio": 0.0,
         "slot_color_spread": {
           "lightness": 0.0129,
@@ -675,7 +1113,8 @@
         "duplicate_frame_ratio": 0.0,
         "h3_calls": 0,
         "blur_pad_pixels": 0,
-        "max_anchor_jump_px": 0
+        "max_anchor_jump_px": 0,
+        "template_identity": true
       },
       "selected_roles": [
         [
@@ -695,16 +1134,75 @@
           "正文"
         ]
       ]
+    },
+    {
+      "key": "b-outing",
+      "template": "scrapbook_wall",
+      "group": "liu5",
+      "slots": 3,
+      "duration": 8.7,
+      "frame_count": 261,
+      "source_sha256": "1210a7844978357e04174a507582933b98f9a644db4da36f5880174fc09a0578",
+      "width": 1080,
+      "height": 1920,
+      "preview_sha256": "1210a7844978357e04174a507582933b98f9a644db4da36f5880174fc09a0578",
+      "preview_bytes": 10034872,
+      "contact_sha256": "42b57490bea9c3753f2a0425a893cdedbfca75854f459bcb028f5bb2b81f5e3d",
+      "score": "carefree",
+      "metrics": {
+        "privacy_hits": 0,
+        "back_view_slots": 1,
+        "same_subject_slots": 2,
+        "text_dominant_hero": 0,
+        "low_value_slots": 0,
+        "distinct_scenes": {
+          "selected": 3,
+          "available": 4
+        },
+        "hook_quality": true,
+        "face_or_text_cut": 0,
+        "headroom_violations": 0,
+        "font_fallback": 0,
+        "min_text_px": {
+          "title": 104,
+          "body": 48,
+          "metadata": "absent"
+        },
+        "safe_area_violations": 0,
+        "fabricated_metadata": 0,
+        "caption_lint": true,
+        "multi_window_ratio": 1.0,
+        "max_window_area": 0.40922984182098765,
+        "gray_area_ratio": 0.0,
+        "slot_color_spread": {
+          "lightness": 0.0052,
+          "temperature": 0.0472
+        },
+        "has_outro": true,
+        "fps": 30,
+        "duplicate_frame_ratio": 0.0,
+        "h3_calls": 0,
+        "blur_pad_pixels": 0,
+        "max_anchor_jump_px": 0,
+        "template_identity": true
+      },
+      "selected_roles": [
+        [
+          "S50",
+          "开场"
+        ],
+        [
+          "S60",
+          "主画面"
+        ],
+        [
+          "S18",
+          "正文"
+        ]
+      ]
     }
   ],
   "withheld": {
-    "e-zoo": "合格且比例适配的素材不足以安排三个独立画窗。",
-    "e-outing": "生成的粉笔图未通过线条和透明底检查。",
-    "f-dali": "换格时大片空纸打断了多格接力。",
-    "f-outing": "同一主体或背影跨格重复。",
-    "g-outing": "同一主体或背影跨格重复。",
-    "h-outing": "同一主体或背影跨格重复。",
-    "a-outing": "同一主体或背影跨格重复。",
-    "b-outing": "同一主体或背影跨格重复。"
+    "e-outing": "替换独立背景后的主窗缺少完整取景复检证据。"
   }
 }

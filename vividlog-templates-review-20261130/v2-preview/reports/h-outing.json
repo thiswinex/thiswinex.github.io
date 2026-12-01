@@ -1,0 +1,91 @@
+{
+  "schema": "vividlog.public-aesthetic-report/1",
+  "source_sha256": "bd063d5460497cef38e1a1c8e36615d8ecd66387b73e6c255d390b853f1cba32",
+  "status": "passed",
+  "metrics": {
+    "privacy_hits": 0,
+    "back_view_slots": 1,
+    "same_subject_slots": 2,
+    "text_dominant_hero": 0,
+    "low_value_slots": 0,
+    "distinct_scenes": {
+      "selected": 3,
+      "available": 4
+    },
+    "hook_quality": true,
+    "face_or_text_cut": 0,
+    "headroom_violations": 0,
+    "font_fallback": 0,
+    "min_text_px": {
+      "title": 104,
+      "body": 48,
+      "metadata": 30
+    },
+    "safe_area_violations": 0,
+    "fabricated_metadata": 0,
+    "caption_lint": true,
+    "multi_window_ratio": 1.0,
+    "max_window_area": 0.41328125,
+    "gray_area_ratio": 0.0,
+    "slot_color_spread": {
+      "lightness": 0.0207,
+      "temperature": 0.0334
+    },
+    "has_outro": true,
+    "fps": 30,
+    "duplicate_frame_ratio": 0.0,
+    "h3_calls": 0,
+    "blur_pad_pixels": 0,
+    "max_anchor_jump_px": 0,
+    "template_identity": true,
+    "portal_slots": 0
+  },
+  "template_identity": {
+    "schema": "vividlog.template-identity/1",
+    "template": "postage_portal",
+    "native_baseline": "5151c141",
+    "native_path": "postage_portal.py",
+    "checks": {
+      "hook/perforated_stamps": {
+        "frames": 45,
+        "phase_frames": 45,
+        "passed": true
+      },
+      "body/perforated_stamps": {
+        "frames": 162,
+        "phase_frames": 162,
+        "passed": true
+      },
+      "body/live_companion_stamps": {
+        "frames": 162,
+        "phase_frames": 162,
+        "passed": true
+      },
+      "outro/perforated_stamps": {
+        "frames": 54,
+        "phase_frames": 54,
+        "passed": true
+      },
+      "outro/stamp_album": {
+        "frames": 54,
+        "phase_frames": 54,
+        "passed": true
+      },
+      "real_date_postmark": {
+        "frames": 162,
+        "required": true,
+        "passed": true
+      },
+      "registered_portal": {
+        "frames": 0,
+        "required": false,
+        "passed": true
+      },
+      "decoded_signature": {
+        "passed": true,
+        "portraits_decoded": 19
+      }
+    },
+    "status": "passed"
+  }
+}
