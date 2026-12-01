@@ -1,0 +1,1072 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>选片与故事编排评测台 · VividLog</title><link rel="stylesheet" href="bench.css">
+<script src="bench.js" defer></script></head>
+<body><a class="skip" href="#bench">跳到评测</a>
+<header class="mast"><div class="wrap mast-inner"><b>VividLog</b><a href="../">返回模板评审</a></div></header>
+<main class="wrap" id="bench">
+    <div class="page-head"><h1>选片与故事编排评测台</h1></div>
+    <section class="timings" aria-labelledby="latency-title">
+        <div class="section-head"><h2 id="latency-title">冷启动耗时</h2><span>端到端 · 秒</span></div>
+        <table class="timing-table"><thead>
+            <tr><th scope="col">输入组</th><th scope="col">旧链路</th><th scope="col">新链路</th><th scope="col">加速</th></tr>
+        </thead><tbody><tr data-run="zoo"><th scope="row">动物园<small>8 段</small></th><td class="time-cell old"><strong data-total="old">1,233.631</strong><small>旧链路 · 已核对冷启动 · 15 次 VLM</small></td><td class="time-cell new"><strong data-total="new">243.202</strong><small>新链路 · 已核对冷启动 · 3 次 VLM</small></td><td class="ratio">5.07×<span class="target target-miss">超出 · 8 秒线</span></td></tr><tr data-run="dali"><th scope="row">大理<small>23 段</small></th><td class="time-cell old"><strong data-total="old">—</strong><small>旧链路 · 未完成</small></td><td class="time-cell new"><strong data-total="new">468.840</strong><small>新链路 · 已核对冷启动 · 5 次 VLM</small></td><td class="ratio">—<span class="target target-miss">超出 · 8 秒线</span></td></tr><tr data-run="outing-30"><th scope="row">日常逛街 30 段子集<small>30 段</small></th><td class="time-cell old"><strong data-total="old">—</strong><small>旧链路 · 未完成</small></td><td class="time-cell new"><strong data-total="new">476.932</strong><small>新链路 · 已核对冷启动 · 5 次 VLM</small></td><td class="ratio">—<span class="target target-miss">超出 · 8 秒线</span></td></tr><tr data-run="outing-66"><th scope="row">日常逛街全量<small>66 段</small></th><td class="time-cell old"><strong data-total="old">—</strong><small>旧链路 · 未完成</small></td><td class="time-cell new"><strong data-total="new">336.900</strong><small>新链路 · 已核对冷启动 · 5 次 VLM</small></td><td class="ratio">—</td></tr></tbody></table>
+    </section>
+    <div class="case-navigation"><div class="case-tabs" role="tablist" aria-label="选择素材组"><button type="button" role="tab" id="tab-zoo" aria-controls="case-zoo"
+                  data-case-tab="zoo" aria-selected="false">动物园</button><button type="button" role="tab" id="tab-dali" aria-controls="case-dali"
+                  data-case-tab="dali" aria-selected="false">大理</button><button type="button" role="tab" id="tab-outing-30" aria-controls="case-outing-30"
+                  data-case-tab="outing-30" aria-selected="false">日常逛街 30 段子集</button><button type="button" role="tab" id="tab-outing-66" aria-controls="case-outing-66"
+                  data-case-tab="outing-66" aria-selected="false">日常逛街全量</button></div></div>
+    <section class="case" id="case-zoo" data-case="zoo" aria-labelledby="tab-zoo" role="tabpanel" hidden>
+        <div class="case-head">
+            <div><h2>动物园</h2>
+            <p>8 段原片 · 旧筛选保留 5 段 · 新筛选保留 8 段</p></div>
+
+        </div>
+        <details class="bill" data-case-bill="zoo">
+        <summary>动物园的阶段账单</summary>
+        <table class="breakdown"><thead><tr><th>阶段</th><th>旧链路</th><th>新链路</th></tr></thead>
+        <tbody><tr><th scope="row">粗筛·聚类·找高光</th><td>43,052 ms</td><td>1,612 ms</td></tr><tr><th scope="row">语义打标</th><td>574,271 ms</td><td>94,699 ms</td></tr><tr><th scope="row">故事编排</th><td>338 ms</td><td>8 ms</td></tr><tr><th scope="row">入选片复检</th><td>615,350 ms</td><td>146,828 ms</td></tr><tr><th scope="row">VLM 调用次数</th><td>15</td><td>3</td></tr></tbody></table></details><ul class="case-notes"><li>旧筛选保留数取自历史选片范围。大理和动物园对应 V3.1 漫画，逛街全量对应 V2.2 严格粉笔。</li><li>新筛选保留数含画质合格的备选与同簇折叠窗口。</li><li>人审确认 S04 是桌边吃葡萄，15.496–17.496 秒。S02 右上角仍有指尖，S05 是园区斜坡，末段肩背占屏，模型仍误标市集。</li></ul>
+        <div class="section-head"><h2>故事线对照</h2><a href="#pool-zoo">跳到素材池</a></div>
+        <div class="timelines"><section class="lane" data-lane="legacy"><h3>V3.1 旧选片<small>5 段</small></h3><ol class="shot-strip" tabindex="0" aria-label="V3.1 旧选片的片段"><li class="shot timeline-shot" data-shot="S04">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/0a5c58e0644fa3f44b82f5b2e80822191d30fa227553612b37aaf6f36427a57b.mp4" aria-label="动物园 S04"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">01</span><b>S04</b><span class="role">开场</span><span class="scene">交通工具</span></header>
+            <div class="shot-time">06.40s–08.40s · 时间待核实</div><p>孩童坐桌前吃葡萄</p>
+        </div></li><li class="shot timeline-shot" data-shot="S06">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/1a02ccfdc57c1d515330af1e3da7cdff2abceaaed1535a70db9010883db245bd.mp4" aria-label="动物园 S06"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">02</span><b>S06</b><span class="role">正文</span><span class="scene">动物互动</span></header>
+            <div class="shot-time">00.00s–02.00s · 时间待核实</div><p>大象在泥地中低头觅食</p>
+        </div></li><li class="shot timeline-shot" data-shot="S03">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/bfa7f041f6e50d80855f7ee4e10916352beddb301e532504141363a7cb48db59.mp4" aria-label="动物园 S03"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">03</span><b>S03</b><span class="role">正文</span><span class="scene">公园或园区</span></header>
+            <div class="shot-time">01.60s–03.60s · 时间待核实</div><p>女子抱幼童背对镜头</p>
+        </div></li><li class="shot timeline-shot" data-shot="S01">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/d591218a0e28b778502166e1bba1b0a3d8ba1f30b0ab32c5e7d40d229edfec21.mp4" aria-label="动物园 S01"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">04</span><b>S01</b><span class="role">正文</span><span class="scene">公园或园区</span></header>
+            <div class="shot-time">00.00s–02.00s · 时间待核实</div><p>岩洞内游客行走</p>
+        </div></li><li class="shot timeline-shot" data-shot="S07">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/af67fe4cf5a17db5baaaa3d0c3c21b76a1fecd50dc1c7327dd0c52b6d3b93eb2.mp4" aria-label="动物园 S07"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">05</span><b>S07</b><span class="role">正文</span><span class="scene">动物互动</span></header>
+            <div class="shot-time">00.00s–02.00s · 时间待核实</div><p>儿童隔着栏杆观看大象</p>
+        </div></li></ol></section><section class="lane" data-lane="story4"><h3>新编排 · 4 格<small>4 段</small></h3><ol class="shot-strip" tabindex="0" aria-label="新编排 · 4 格的片段"><li class="shot timeline-shot" data-shot="S04">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/b33ccc602b2e49cefcf783be1b1a8132a56929f84f1aab5b504908178dac60f1.mp4" poster="media/441bf4341c8eefb0435c643432d222d39b9e4e2eb9c396ec6ce735ec440280c4.jpg" aria-label="动物园 S04"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">01</span><b>S04</b><span class="role">开场</span><span class="scene">饮食或食物</span></header>
+            <div class="shot-time">15.50s–17.50s · 白天</div><p>第一眼能看清人物和动作</p>
+        </div></li><li class="shot timeline-shot" data-shot="S03">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/0bf2b20246b8234f000f332dd684d45b72f0302178d9adc6bdfc3a6cc38b795a.mp4" poster="media/0e71b4724704bffe4bfe05ac647b6c9fc8c020bf5174fceeec035369138dcfef.jpg" aria-label="动物园 S03"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">02</span><b>S03</b><span class="role">铺垫</span><span class="scene">看动物</span></header>
+            <div class="shot-time">06.62s–08.62s · 白天</div><p>拉开景别，交代周围的环境</p>
+        </div></li><li class="shot timeline-shot" data-shot="S05">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/2bb535e914755460324cb244e2c1adbcc805318dc7429d5ce58b15ac6875cef0.mp4" poster="media/f0cde246a84f457fd41281f848709672d3e571b0c7bcac362042672501421e2c.jpg" aria-label="动物园 S05"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">03</span><b>S05</b><span class="role">高光</span><span class="scene">超市或市集</span></header>
+            <div class="shot-time">00.00s–02.00s · 白天</div><p>展示场景里最有辨识度的活动或细节</p>
+        </div></li><li class="shot timeline-shot" data-shot="S02">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/52dd33b73529d61e1e113478076bfb0652cba5c789fa1120e1adac59935656a3.mp4" poster="media/7fc4bb47e54507be13e3aea621f92f52769f31046926cd5d830ea9db14889188.jpg" aria-label="动物园 S02"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">04</span><b>S02</b><span class="role">收尾</span><span class="scene">公园或园区</span></header>
+            <div class="shot-time">03.55s–05.55s · 白天</div><p>把人物的表情或互动留作最后一眼</p>
+        </div></li></ol></section><section class="lane" data-lane="story6"><h3>新编排 · 6 格<small>6 段</small></h3><ol class="shot-strip" tabindex="0" aria-label="新编排 · 6 格的片段"><li class="shot timeline-shot" data-shot="S04">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/b33ccc602b2e49cefcf783be1b1a8132a56929f84f1aab5b504908178dac60f1.mp4" poster="media/441bf4341c8eefb0435c643432d222d39b9e4e2eb9c396ec6ce735ec440280c4.jpg" aria-label="动物园 S04"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">01</span><b>S04</b><span class="role">开场</span><span class="scene">饮食或食物</span></header>
+            <div class="shot-time">15.50s–17.50s · 白天</div><p>第一眼能看清人物和动作</p>
+        </div></li><li class="shot timeline-shot" data-shot="S03">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/0bf2b20246b8234f000f332dd684d45b72f0302178d9adc6bdfc3a6cc38b795a.mp4" poster="media/0e71b4724704bffe4bfe05ac647b6c9fc8c020bf5174fceeec035369138dcfef.jpg" aria-label="动物园 S03"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">02</span><b>S03</b><span class="role">铺垫</span><span class="scene">看动物</span></header>
+            <div class="shot-time">06.62s–08.62s · 白天</div><p>拉开景别，交代周围的环境</p>
+        </div></li><li class="shot timeline-shot" data-shot="S02">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/52dd33b73529d61e1e113478076bfb0652cba5c789fa1120e1adac59935656a3.mp4" poster="media/7fc4bb47e54507be13e3aea621f92f52769f31046926cd5d830ea9db14889188.jpg" aria-label="动物园 S02"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">03</span><b>S02</b><span class="role">铺垫</span><span class="scene">公园或园区</span></header>
+            <div class="shot-time">03.55s–05.55s · 白天</div><p>拉开景别，交代周围的环境</p>
+        </div></li><li class="shot timeline-shot" data-shot="S05">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/2bb535e914755460324cb244e2c1adbcc805318dc7429d5ce58b15ac6875cef0.mp4" poster="media/f0cde246a84f457fd41281f848709672d3e571b0c7bcac362042672501421e2c.jpg" aria-label="动物园 S05"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">04</span><b>S05</b><span class="role">高光</span><span class="scene">超市或市集</span></header>
+            <div class="shot-time">00.00s–02.00s · 白天</div><p>展示场景里最有辨识度的活动或细节</p>
+        </div></li><li class="shot timeline-shot" data-shot="S06">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/bc950f1357395ed93a269c83d64e3aea723d9ba84a105f465022cb97750edf52.mp4" poster="media/eb8704ca095395bdc15a1d2fe2a0e63521026f141b903a1cca416ddbb1050b48.jpg" aria-label="动物园 S06"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">05</span><b>S06</b><span class="role">高光</span><span class="scene">看动物</span></header>
+            <div class="shot-time">02.45s–04.45s · 白天</div><p>展示场景里最有辨识度的活动或细节</p>
+        </div></li><li class="shot timeline-shot" data-shot="S01">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/7cdd04301c42fb1956e28502b515bcd75dde40dfe053f97fcb38ca0958c577bd.mp4" poster="media/ae6543bea04ff25ae6eec988cfd1637a36a0dbe9e411f6e91a25355ba1a71a5b.jpg" aria-label="动物园 S01"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">06</span><b>S01</b><span class="role">收尾</span><span class="scene">公园或园区</span></header>
+            <div class="shot-time">05.53s–07.53s · 室内光线</div><p>把人物的表情或互动留作最后一眼</p>
+        </div></li></ol></section></div>
+        <section class="pool" id="pool-zoo">
+            <div class="section-head pool-head"><div><h2>全量素材池</h2>
+                <p aria-live="polite" data-visible-count>当前显示 8 段</p></div>
+                <label class="search"><span>筛选素材池</span>
+                    <input type="search" data-search-input placeholder="按源 ID、场景或原因查找"></label>
+            </div>
+            <div class="pool-filters" role="group" aria-label="素材状态">
+                <button type="button" data-filter="all" aria-pressed="true">全部</button>
+                <button type="button" data-filter="selected" aria-pressed="false">入选</button>
+                <button type="button" data-filter="alternate" aria-pressed="false">备选</button>
+                <button type="button" data-filter="rejected" aria-pressed="false">淘汰</button>
+            </div>
+            <div class="pool-columns"><section class="pool-column selected" data-pool-column="selected">
+             <h3>入选<span data-pool-count>6</span></h3>
+             <div class="pool-grid"><article class="shot pool-shot" data-candidate="S01" data-search="S01 公园或园区 室内光线 入选6 格收尾">
+        <div class="picture"><img src="media/ae6543bea04ff25ae6eec988cfd1637a36a0dbe9e411f6e91a25355ba1a71a5b.jpg" loading="lazy" decoding="async" alt="动物园 S01画面"></div>
+        <div class="shot-body">
+            <header><b>S01</b><span class="scene">公园或园区</span></header>
+            <div class="shot-time">05.53s–07.53s · 室内光线</div><p>入选6 格收尾</p>
+        </div></article><article class="shot pool-shot" data-candidate="S02" data-search="S02 公园或园区 白天 入选4 格收尾、6 格铺垫">
+        <div class="picture"><img src="media/7fc4bb47e54507be13e3aea621f92f52769f31046926cd5d830ea9db14889188.jpg" loading="lazy" decoding="async" alt="动物园 S02画面"></div>
+        <div class="shot-body">
+            <header><b>S02</b><span class="scene">公园或园区</span></header>
+            <div class="shot-time">03.55s–05.55s · 白天</div><p>入选4 格收尾、6 格铺垫</p>
+        </div></article><article class="shot pool-shot" data-candidate="S03" data-search="S03 看动物 白天 入选4 格铺垫、6 格铺垫">
+        <div class="picture"><img src="media/0e71b4724704bffe4bfe05ac647b6c9fc8c020bf5174fceeec035369138dcfef.jpg" loading="lazy" decoding="async" alt="动物园 S03画面"></div>
+        <div class="shot-body">
+            <header><b>S03</b><span class="scene">看动物</span></header>
+            <div class="shot-time">06.62s–08.62s · 白天</div><p>入选4 格铺垫、6 格铺垫</p>
+        </div></article><article class="shot pool-shot" data-candidate="S04" data-search="S04 饮食或食物 白天 入选4 格开场、6 格开场">
+        <div class="picture"><img src="media/441bf4341c8eefb0435c643432d222d39b9e4e2eb9c396ec6ce735ec440280c4.jpg" loading="lazy" decoding="async" alt="动物园 S04画面"></div>
+        <div class="shot-body">
+            <header><b>S04</b><span class="scene">饮食或食物</span></header>
+            <div class="shot-time">15.50s–17.50s · 白天</div><p>入选4 格开场、6 格开场</p>
+        </div></article><article class="shot pool-shot" data-candidate="S05" data-search="S05 超市或市集 白天 入选4 格高光、6 格高光">
+        <div class="picture"><img src="media/f0cde246a84f457fd41281f848709672d3e571b0c7bcac362042672501421e2c.jpg" loading="lazy" decoding="async" alt="动物园 S05画面"></div>
+        <div class="shot-body">
+            <header><b>S05</b><span class="scene">超市或市集</span></header>
+            <div class="shot-time">00.00s–02.00s · 白天</div><p>入选4 格高光、6 格高光</p>
+        </div></article><article class="shot pool-shot" data-candidate="S06" data-search="S06 看动物 白天 入选6 格高光">
+        <div class="picture"><img src="media/eb8704ca095395bdc15a1d2fe2a0e63521026f141b903a1cca416ddbb1050b48.jpg" loading="lazy" decoding="async" alt="动物园 S06画面"></div>
+        <div class="shot-body">
+            <header><b>S06</b><span class="scene">看动物</span></header>
+            <div class="shot-time">02.45s–04.45s · 白天</div><p>入选6 格高光</p>
+        </div></article></div></section><section class="pool-column alternate" data-pool-column="alternate">
+             <h3>合格备选或同簇折叠<span data-pool-count>2</span></h3>
+             <div class="pool-grid"><article class="shot pool-shot" data-candidate="S07" data-search="S07 看动物 白天 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/b5a339b13ba0863589743a671e74b86525c6bf9224c98018a1a37a86b02b8806.jpg" loading="lazy" decoding="async" alt="动物园 S07画面"></div>
+        <div class="shot-body">
+            <header><b>S07</b><span class="scene">看动物</span></header>
+            <div class="shot-time">03.45s–05.45s · 白天</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S08" data-search="S08 公园或园区 白天 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/8b6046701f7e0c5d90eeecf3431dfb078425bcb0fa287a98558d7d9a2a3f90e3.jpg" loading="lazy" decoding="async" alt="动物园 S08画面"></div>
+        <div class="shot-body">
+            <header><b>S08</b><span class="scene">公园或园区</span></header>
+            <div class="shot-time">03.49s–05.49s · 白天</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article></div></section><section class="pool-column rejected" data-pool-column="rejected">
+             <h3>质量或隐私淘汰<span data-pool-count>0</span></h3>
+             <div class="pool-grid"></div></section></div>
+        </section></section><section class="case" id="case-dali" data-case="dali" aria-labelledby="tab-dali" role="tabpanel" hidden>
+        <div class="case-head">
+            <div><h2>大理</h2>
+            <p>23 段原片 · 旧筛选保留 7 段 · 新筛选保留 23 段</p></div>
+
+        </div>
+        <details class="bill" data-case-bill="dali">
+        <summary>大理的阶段账单</summary>
+        <table class="breakdown"><thead><tr><th>阶段</th><th>旧链路</th><th>新链路</th></tr></thead>
+        <tbody><tr><th scope="row">粗筛·聚类·找高光</th><td>66,291 ms</td><td>2,191 ms</td></tr><tr><th scope="row">语义打标</th><td>2,227,765 ms</td><td>202,684 ms</td></tr><tr><th scope="row">故事编排</th><td>—</td><td>12 ms</td></tr><tr><th scope="row">入选片复检</th><td>—</td><td>263,865 ms</td></tr><tr><th scope="row">VLM 调用次数</th><td>—</td><td>5</td></tr></tbody></table><p>旧链路冷启动尚无终态收据，账单中仅列已回传阶段小计。 最后一次收据的已运行时长为 2296.418 秒。</p></details><ul class="case-notes"><li>旧筛选保留数取自历史选片范围。大理和动物园对应 V3.1 漫画，逛街全量对应 V2.2 严格粉笔。</li><li>新筛选保留数含画质合格的备选与同簇折叠窗口。</li><li>人审确认 S04 洱海人物笑脸、S16 扎染操作、S18 小吃制作进入故事。S13 纯招牌留在候选墙，旧序列的夜景开头后接白天已消失。S08 栏杆前的牌面仍较突出。</li></ul>
+        <div class="section-head"><h2>故事线对照</h2><a href="#pool-dali">跳到素材池</a></div>
+        <div class="timelines"><section class="lane" data-lane="legacy"><h3>V3.1 旧选片<small>6 段</small></h3><ol class="shot-strip" tabindex="0" aria-label="V3.1 旧选片的片段"><li class="shot timeline-shot" data-shot="S06">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/6923607f606e5b0d9f49c90d3c92ed003fcb0197c9aeb2f7eeb2c0d9c5a25b8e.mp4" aria-label="大理 S06"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">01</span><b>S06</b><span class="role">开场</span><span class="scene">商铺</span></header>
+            <div class="shot-time">00.00s–02.00s · 夜晚</div><p>夜间红灯笼装饰的弧形建筑</p>
+        </div></li><li class="shot timeline-shot" data-shot="S17">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/8a09bd40c77f5bcd2233511567b64678ab6808f2d5fd619b41cd8a9b3f3bb6ff.mp4" aria-label="大理 S17"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">02</span><b>S17</b><span class="role">正文</span><span class="scene">街景</span></header>
+            <div class="shot-time">00.00s–02.00s · 时间待核实</div><p>远山云雾缭绕</p>
+        </div></li><li class="shot timeline-shot" data-shot="S15">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/5adb876e4fb2e9633ed26bb8dc2924cca7325fe91ce0c613a8d06f3f210b2ec7.mp4" aria-label="大理 S15"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">03</span><b>S15</b><span class="role">正文</span><span class="scene">染布手工</span></header>
+            <div class="shot-time">00.00s–02.00s · 时间待核实</div><p>手持蓝绿色蝴蝶形染布</p>
+        </div></li><li class="shot timeline-shot" data-shot="S12">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/f9ca0fc71d49a6c7bb93d60d0bb4d4a3bb97895b0b377e3573280045b7581eb6.mp4" aria-label="大理 S12"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">04</span><b>S12</b><span class="role">正文</span><span class="scene">建筑</span></header>
+            <div class="shot-time">02.67s–04.67s · 时间待核实</div><p>蓝印花布悬挂于古建庭院</p>
+        </div></li><li class="shot timeline-shot" data-shot="S07">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/119d299ff20aa40162a21efd01e5427a954f7132457e59c21ec223e1e4d38e5e.mp4" aria-label="大理 S07"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">05</span><b>S07</b><span class="role">正文</span><span class="scene">建筑</span></header>
+            <div class="shot-time">00.00s–02.00s · 时间待核实</div><p>古朴木质圆楼建筑</p>
+        </div></li><li class="shot timeline-shot" data-shot="S02">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/dbb9d20fc28a7e6a963ca4ed2d12fd9ce988b3e5fdd6b699e0a4f82801db1469.mp4" aria-label="大理 S02"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">06</span><b>S02</b><span class="role">正文</span><span class="scene">建筑</span></header>
+            <div class="shot-time">02.67s–04.67s · 时间待核实</div><p>庭院绿植与石墙</p>
+        </div></li></ol></section><section class="lane" data-lane="story4"><h3>新编排 · 4 格<small>4 段</small></h3><ol class="shot-strip" tabindex="0" aria-label="新编排 · 4 格的片段"><li class="shot timeline-shot" data-shot="S16">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/9af212aaef6007faf8cb0cdb7693ccd4b8b211a9a34708dfdf4b25cfa4f3207a.mp4" poster="media/f948264eac5088bd377fe94da0130f0e404b7652899acdda5f53365895ff65c6.jpg" aria-label="大理 S16"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">01</span><b>S16</b><span class="role">开场</span><span class="scene">手工体验</span></header>
+            <div class="shot-time">01.50s–03.50s · 白天</div><p>第一眼能看清人物和动作</p>
+        </div></li><li class="shot timeline-shot" data-shot="S07">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/93622c9c8b30cb4f5882dc7e01c63367e39f09ffd14cba08c048d0446f0300cf.mp4" poster="media/faf6cb3da73406c3f1a9d51d5c4d5f335b027a1a1214b9ac80b1ae92c821fdb7.jpg" aria-label="大理 S07"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">02</span><b>S07</b><span class="role">铺垫</span><span class="scene">建筑</span></header>
+            <div class="shot-time">00.83s–02.83s · 白天</div><p>拉开景别，交代周围的环境</p>
+        </div></li><li class="shot timeline-shot" data-shot="S18">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/63745f42263044a530b03a8db8bf062e59ab73f52c4657486e905b4925b77782.mp4" poster="media/cf590583b00449a698e7aa400f831be36495fa32295d610742ef084245e585eb.jpg" aria-label="大理 S18"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">03</span><b>S18</b><span class="role">高光</span><span class="scene">饮食或食物</span></header>
+            <div class="shot-time">05.37s–07.37s · 室内光线</div><p>把清楚的互动留给故事高潮</p>
+        </div></li><li class="shot timeline-shot" data-shot="S04">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/c7448d94d22745922ad2832e35b2ad7ac86fa816e77c414a646e10e9c1aceb05.mp4" poster="media/117aa6b37e87533568bcb7764e1a3e749149a974e58f13c531ab3ef0a3316708.jpg" aria-label="大理 S04"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">04</span><b>S04</b><span class="role">收尾</span><span class="scene">水岸</span></header>
+            <div class="shot-time">03.77s–05.77s · 白天</div><p>把人物的表情或互动留作最后一眼</p>
+        </div></li></ol></section><section class="lane" data-lane="story6"><h3>新编排 · 6 格<small>6 段</small></h3><ol class="shot-strip" tabindex="0" aria-label="新编排 · 6 格的片段"><li class="shot timeline-shot" data-shot="S16">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/9af212aaef6007faf8cb0cdb7693ccd4b8b211a9a34708dfdf4b25cfa4f3207a.mp4" poster="media/f948264eac5088bd377fe94da0130f0e404b7652899acdda5f53365895ff65c6.jpg" aria-label="大理 S16"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">01</span><b>S16</b><span class="role">开场</span><span class="scene">手工体验</span></header>
+            <div class="shot-time">01.50s–03.50s · 白天</div><p>第一眼能看清人物和动作</p>
+        </div></li><li class="shot timeline-shot" data-shot="S07">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/93622c9c8b30cb4f5882dc7e01c63367e39f09ffd14cba08c048d0446f0300cf.mp4" poster="media/faf6cb3da73406c3f1a9d51d5c4d5f335b027a1a1214b9ac80b1ae92c821fdb7.jpg" aria-label="大理 S07"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">02</span><b>S07</b><span class="role">铺垫</span><span class="scene">建筑</span></header>
+            <div class="shot-time">00.83s–02.83s · 白天</div><p>拉开景别，交代周围的环境</p>
+        </div></li><li class="shot timeline-shot" data-shot="S08">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/7c45199780f340287d1fa986028043b1cd4a80609b92e1aae6412cc8fd79da40.mp4" poster="media/49a170bcf8dc885225755b4995343c492f6db27aa48fb20ac30731d665180df5.jpg" aria-label="大理 S08"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">03</span><b>S08</b><span class="role">铺垫</span><span class="scene">自然风景</span></header>
+            <div class="shot-time">03.53s–05.53s · 白天</div><p>拉开景别，交代周围的环境</p>
+        </div></li><li class="shot timeline-shot" data-shot="S10">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/d7e74e86e581424702f9b252da87ad6f45735d61d12779ffafc926bf8f782ed7.mp4" poster="media/8482fd89015a5cba60805701c0d1ef25972eba79109dc6cfc388cf0583a10f72.jpg" aria-label="大理 S10"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">04</span><b>S10</b><span class="role">高光</span><span class="scene">超市或市集</span></header>
+            <div class="shot-time">06.97s–08.97s · 室内光线</div><p>展示场景里最有辨识度的活动或细节</p>
+        </div></li><li class="shot timeline-shot" data-shot="S18">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/63745f42263044a530b03a8db8bf062e59ab73f52c4657486e905b4925b77782.mp4" poster="media/cf590583b00449a698e7aa400f831be36495fa32295d610742ef084245e585eb.jpg" aria-label="大理 S18"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">05</span><b>S18</b><span class="role">高光</span><span class="scene">饮食或食物</span></header>
+            <div class="shot-time">05.37s–07.37s · 室内光线</div><p>把清楚的互动留给故事高潮</p>
+        </div></li><li class="shot timeline-shot" data-shot="S04">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/c7448d94d22745922ad2832e35b2ad7ac86fa816e77c414a646e10e9c1aceb05.mp4" poster="media/117aa6b37e87533568bcb7764e1a3e749149a974e58f13c531ab3ef0a3316708.jpg" aria-label="大理 S04"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">06</span><b>S04</b><span class="role">收尾</span><span class="scene">水岸</span></header>
+            <div class="shot-time">03.77s–05.77s · 白天</div><p>把人物的表情或互动留作最后一眼</p>
+        </div></li></ol></section></div>
+        <section class="pool" id="pool-dali">
+            <div class="section-head pool-head"><div><h2>全量素材池</h2>
+                <p aria-live="polite" data-visible-count>当前显示 23 段</p></div>
+                <label class="search"><span>筛选素材池</span>
+                    <input type="search" data-search-input placeholder="按源 ID、场景或原因查找"></label>
+            </div>
+            <div class="pool-filters" role="group" aria-label="素材状态">
+                <button type="button" data-filter="all" aria-pressed="true">全部</button>
+                <button type="button" data-filter="selected" aria-pressed="false">入选</button>
+                <button type="button" data-filter="alternate" aria-pressed="false">备选</button>
+                <button type="button" data-filter="rejected" aria-pressed="false">淘汰</button>
+            </div>
+            <div class="pool-columns"><section class="pool-column selected" data-pool-column="selected">
+             <h3>入选<span data-pool-count>6</span></h3>
+             <div class="pool-grid"><article class="shot pool-shot" data-candidate="S04" data-search="S04 水岸 白天 入选4 格收尾、6 格收尾">
+        <div class="picture"><img src="media/117aa6b37e87533568bcb7764e1a3e749149a974e58f13c531ab3ef0a3316708.jpg" loading="lazy" decoding="async" alt="大理 S04画面"></div>
+        <div class="shot-body">
+            <header><b>S04</b><span class="scene">水岸</span></header>
+            <div class="shot-time">03.77s–05.77s · 白天</div><p>入选4 格收尾、6 格收尾</p>
+        </div></article><article class="shot pool-shot" data-candidate="S07" data-search="S07 建筑 白天 入选4 格铺垫、6 格铺垫">
+        <div class="picture"><img src="media/faf6cb3da73406c3f1a9d51d5c4d5f335b027a1a1214b9ac80b1ae92c821fdb7.jpg" loading="lazy" decoding="async" alt="大理 S07画面"></div>
+        <div class="shot-body">
+            <header><b>S07</b><span class="scene">建筑</span></header>
+            <div class="shot-time">00.83s–02.83s · 白天</div><p>入选4 格铺垫、6 格铺垫</p>
+        </div></article><article class="shot pool-shot" data-candidate="S08" data-search="S08 自然风景 白天 入选6 格铺垫">
+        <div class="picture"><img src="media/49a170bcf8dc885225755b4995343c492f6db27aa48fb20ac30731d665180df5.jpg" loading="lazy" decoding="async" alt="大理 S08画面"></div>
+        <div class="shot-body">
+            <header><b>S08</b><span class="scene">自然风景</span></header>
+            <div class="shot-time">03.53s–05.53s · 白天</div><p>入选6 格铺垫</p>
+        </div></article><article class="shot pool-shot" data-candidate="S10" data-search="S10 超市或市集 室内光线 入选6 格高光">
+        <div class="picture"><img src="media/8482fd89015a5cba60805701c0d1ef25972eba79109dc6cfc388cf0583a10f72.jpg" loading="lazy" decoding="async" alt="大理 S10画面"></div>
+        <div class="shot-body">
+            <header><b>S10</b><span class="scene">超市或市集</span></header>
+            <div class="shot-time">06.97s–08.97s · 室内光线</div><p>入选6 格高光</p>
+        </div></article><article class="shot pool-shot" data-candidate="S16" data-search="S16 手工体验 白天 入选4 格开场、6 格开场">
+        <div class="picture"><img src="media/f948264eac5088bd377fe94da0130f0e404b7652899acdda5f53365895ff65c6.jpg" loading="lazy" decoding="async" alt="大理 S16画面"></div>
+        <div class="shot-body">
+            <header><b>S16</b><span class="scene">手工体验</span></header>
+            <div class="shot-time">01.50s–03.50s · 白天</div><p>入选4 格开场、6 格开场</p>
+        </div></article><article class="shot pool-shot" data-candidate="S18" data-search="S18 饮食或食物 室内光线 入选4 格高光、6 格高光">
+        <div class="picture"><img src="media/cf590583b00449a698e7aa400f831be36495fa32295d610742ef084245e585eb.jpg" loading="lazy" decoding="async" alt="大理 S18画面"></div>
+        <div class="shot-body">
+            <header><b>S18</b><span class="scene">饮食或食物</span></header>
+            <div class="shot-time">05.37s–07.37s · 室内光线</div><p>入选4 格高光、6 格高光</p>
+        </div></article></div></section><section class="pool-column alternate" data-pool-column="alternate">
+             <h3>合格备选或同簇折叠<span data-pool-count>17</span></h3>
+             <div class="pool-grid"><article class="shot pool-shot" data-candidate="S01" data-search="S01 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/448382ca9275199d0747d1f802b77fb6a629eb9c4e9f2646326a8e48af5e29ed.jpg" loading="lazy" decoding="async" alt="大理 S01画面"></div>
+        <div class="shot-body">
+            <header><b>S01</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">04.87s–06.87s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S02" data-search="S02 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/3967d625f6264ad9c695d1dfd7b9ece4a8831dfb4a7782c1170a1f0d68ad74e1.jpg" loading="lazy" decoding="async" alt="大理 S02画面"></div>
+        <div class="shot-body">
+            <header><b>S02</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">04.80s–06.80s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S03" data-search="S03 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/b47933e8b398714e34ff98b2d1c105228e27eed5668b25cea90629dabe0d9480.jpg" loading="lazy" decoding="async" alt="大理 S03画面"></div>
+        <div class="shot-body">
+            <header><b>S03</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">06.50s–08.50s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S05" data-search="S05 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/e23bf77836dec8a6f2afad47fd5a01c04b49d0b587dde7d80a3147d98d7d6e14.jpg" loading="lazy" decoding="async" alt="大理 S05画面"></div>
+        <div class="shot-body">
+            <header><b>S05</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">05.50s–07.50s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S06" data-search="S06 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/a7ee704abb2ac634cb5f6d95708ca5394101858110c638e2ba6afd99efb05400.jpg" loading="lazy" decoding="async" alt="大理 S06画面"></div>
+        <div class="shot-body">
+            <header><b>S06</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">04.80s–06.80s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S09" data-search="S09 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/831995abb2d97c95ba31ba25a41a78b26792b15fb2751bcb37ffe55aebfb460b.jpg" loading="lazy" decoding="async" alt="大理 S09画面"></div>
+        <div class="shot-body">
+            <header><b>S09</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">03.53s–05.53s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S11" data-search="S11 饮食或食物 白天 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/5e169a6358b650ac4724ea4413ecda80ea4b8a7f72990990e8817bbdab5b93e8.jpg" loading="lazy" decoding="async" alt="大理 S11画面"></div>
+        <div class="shot-body">
+            <header><b>S11</b><span class="scene">饮食或食物</span></header>
+            <div class="shot-time">01.07s–03.07s · 白天</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S12" data-search="S12 建筑 时间待核实 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/2586c4a28d1b58cbdb1e0296e4ecce05a1bcaf37de4da6ce984e304ac002c0dc.jpg" loading="lazy" decoding="async" alt="大理 S12画面"></div>
+        <div class="shot-body">
+            <header><b>S12</b><span class="scene">建筑</span></header>
+            <div class="shot-time">04.27s–06.27s · 时间待核实</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S13" data-search="S13 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/b5d5363c72f8177d07c3f4fb7c36c49e996305bbc04c8731b9b8ade4b06c1eb2.jpg" loading="lazy" decoding="async" alt="大理 S13画面"></div>
+        <div class="shot-body">
+            <header><b>S13</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">00.00s–02.00s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S14" data-search="S14 超市或市集 黄昏 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/8ebbed0ba4794a4cfc590353dc99cbe732bc0e2e717bc3af770ac2d83b373df8.jpg" loading="lazy" decoding="async" alt="大理 S14画面"></div>
+        <div class="shot-body">
+            <header><b>S14</b><span class="scene">超市或市集</span></header>
+            <div class="shot-time">02.00s–04.00s · 黄昏</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S15" data-search="S15 手工体验 白天 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/0f53c88c8c2625f82da7c8afda79d7c140a3c993944e33ef2e25e251f60f4222.jpg" loading="lazy" decoding="async" alt="大理 S15画面"></div>
+        <div class="shot-body">
+            <header><b>S15</b><span class="scene">手工体验</span></header>
+            <div class="shot-time">05.50s–07.50s · 白天</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S17" data-search="S17 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/d853de6445bb1ddf75b9bf005b0695b3b71114a529c39dc06f0c620cdd4e02aa.jpg" loading="lazy" decoding="async" alt="大理 S17画面"></div>
+        <div class="shot-body">
+            <header><b>S17</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">04.27s–06.27s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S19" data-search="S19 街景 时间待核实 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/939c608ee0178b20811fa52e988b9eda433bc04d3acbdb1e283c2b37adaf2ff5.jpg" loading="lazy" decoding="async" alt="大理 S19画面"></div>
+        <div class="shot-body">
+            <header><b>S19</b><span class="scene">街景</span></header>
+            <div class="shot-time">00.53s–02.53s · 时间待核实</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S20" data-search="S20 超市或市集 夜晚 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/a3e589f310708aed8e4b99fe9f156fa4594f18dd806e4c508dce8815cc891dbf.jpg" loading="lazy" decoding="async" alt="大理 S20画面"></div>
+        <div class="shot-body">
+            <header><b>S20</b><span class="scene">超市或市集</span></header>
+            <div class="shot-time">03.87s–05.87s · 夜晚</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S21" data-search="S21 超市或市集 夜晚 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/686c9c25399760e636eb6b21d7930383b7013393d49f2f6fe521c1b442ba44ff.jpg" loading="lazy" decoding="async" alt="大理 S21画面"></div>
+        <div class="shot-body">
+            <header><b>S21</b><span class="scene">超市或市集</span></header>
+            <div class="shot-time">07.00s–09.00s · 夜晚</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S22" data-search="S22 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/38982edcccf09a6527c5e09240f5ff3a25c3e20281abe07fb528045150eb790f.jpg" loading="lazy" decoding="async" alt="大理 S22画面"></div>
+        <div class="shot-body">
+            <header><b>S22</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">03.03s–05.03s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S23" data-search="S23 建筑 时间待核实 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/d11f61300e4213c6d77faf25fb340324d218e5e829a641f36a312b26dd2455ed.jpg" loading="lazy" decoding="async" alt="大理 S23画面"></div>
+        <div class="shot-body">
+            <header><b>S23</b><span class="scene">建筑</span></header>
+            <div class="shot-time">06.53s–08.53s · 时间待核实</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article></div></section><section class="pool-column rejected" data-pool-column="rejected">
+             <h3>质量或隐私淘汰<span data-pool-count>0</span></h3>
+             <div class="pool-grid"></div></section></div>
+        </section></section><section class="case" id="case-outing-30" data-case="outing-30" aria-labelledby="tab-outing-30" role="tabpanel" hidden>
+        <div class="case-head">
+            <div><h2>日常逛街 30 段子集</h2>
+            <p>30 段原片 · 旧筛选保留 — 段 · 新筛选保留 24 段</p></div>
+            <span class="exclusion">隐藏 2 段画面</span>
+        </div>
+        <details class="bill" data-case-bill="outing-30">
+        <summary>日常逛街 30 段子集的阶段账单</summary>
+        <table class="breakdown"><thead><tr><th>阶段</th><th>旧链路</th><th>新链路</th></tr></thead>
+        <tbody><tr><th scope="row">粗筛·聚类·找高光</th><td>110,591 ms</td><td>4,931 ms</td></tr><tr><th scope="row">语义打标</th><td>1,094,157 ms</td><td>206,272 ms</td></tr><tr><th scope="row">故事编排</th><td>—</td><td>15 ms</td></tr><tr><th scope="row">入选片复检</th><td>—</td><td>265,628 ms</td></tr><tr><th scope="row">VLM 调用次数</th><td>—</td><td>5</td></tr></tbody></table><p>旧链路冷启动尚无终态收据，账单中仅列已回传阶段小计。 最后一次收据的已运行时长为 1205.777 秒。</p></details><ul class="case-notes"><li>从同一组 66 段原片固定等距取 30 段。历史故事线展示此清单内曾用过的镜头。</li><li>新筛选保留数含画质合格的备选与同簇折叠窗口。</li><li>人审确认 S45 是推车亲子画面，已入 6 格 Setup，S30 超市推车进入高潮。S09 医疗文书按既有人工证据隐去。6 格 S61 收镜人物距离偏远。</li></ul>
+        <div class="section-head"><h2>故事线对照</h2><a href="#pool-outing-30">跳到素材池</a></div>
+        <div class="timelines"><section class="lane" data-lane="legacy"><h3>V3.1 旧选片<small>3 段</small></h3><ol class="shot-strip" tabindex="0" aria-label="V3.1 旧选片的片段"><li class="shot timeline-shot" data-shot="S50">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/1c1390809ae636ab345fef12b0fe628ad15108882fe79181c7056481236211b6.mp4" aria-label="日常逛街 30 段子集 S50"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">01</span><b>S50</b><span class="role">开场</span><span class="scene">阅读或书写</span></header>
+            <div class="shot-time">00.80s–02.80s · 时间待核实</div><p>怀抱幼童面对镜头</p>
+        </div></li><li class="shot timeline-shot" data-shot="S61">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/5481559803ebfea21328773c38323dc08fbb0c850301c1f3ceedca659794712d.mp4" aria-label="日常逛街 30 段子集 S61"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">02</span><b>S61</b><span class="role">正文</span><span class="scene">阅读或书写</span></header>
+            <div class="shot-time">00.00s–02.00s · 时间待核实</div><p>室内长桌旁多人伏案</p>
+        </div></li><li class="shot timeline-shot" data-shot="S18">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/c0a77684c5a1f09845a866ea886d51e9d7a8ba05ab2986debc8ef387ecb82c49.mp4" aria-label="日常逛街 30 段子集 S18"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">03</span><b>S18</b><span class="role">正文</span><span class="scene">医疗场景</span></header>
+            <div class="shot-time">01.33s–03.33s · 时间待核实</div><p>医院走廊空镜</p>
+        </div></li></ol></section><section class="lane" data-lane="story4"><h3>新编排 · 4 格<small>4 段</small></h3><ol class="shot-strip" tabindex="0" aria-label="新编排 · 4 格的片段"><li class="shot timeline-shot" data-shot="S16">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/0e7b0894acb40da8b767fb0b8d878e158951ab8b785e399a43dea5391477ba08.mp4" poster="media/adb04f74f8863f3eced50ab6a912db444eb457fc64e250b6abfeb4fe3eede632.jpg" aria-label="日常逛街 30 段子集 S16"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">01</span><b>S16</b><span class="role">开场</span><span class="scene">超市或市集</span></header>
+            <div class="shot-time">03.55s–05.55s · 室内光线</div><p>第一眼能看清人物和动作</p>
+        </div></li><li class="shot timeline-shot" data-shot="S41">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/c24983c5f8aec77b98e5b6792e0c3bd39e36ea91db65e5b1e6723015810ebb96.mp4" poster="media/728937d32bc08a603ad6e8c96124be5aaef4be57b54894dc8e1c7cb13298496d.jpg" aria-label="日常逛街 30 段子集 S41"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">02</span><b>S41</b><span class="role">铺垫</span><span class="scene">建筑</span></header>
+            <div class="shot-time">00.00s–02.00s · 白天</div><p>拉开景别，交代周围的环境</p>
+        </div></li><li class="shot timeline-shot" data-shot="S30">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/93df33384f7a7801b8d331604ba035874db2cef651004fb60e2785a72fc1364b.mp4" poster="media/44608ec03d37d8b2269bbcc3a6bbab64e3c85700706e203a24853022ad4e42ce.jpg" aria-label="日常逛街 30 段子集 S30"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">03</span><b>S30</b><span class="role">高光</span><span class="scene">超市或市集</span></header>
+            <div class="shot-time">04.27s–06.27s · 室内光线</div><p>展示场景里最有辨识度的活动或细节</p>
+        </div></li><li class="shot timeline-shot" data-shot="S14">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/d728d546e78670dbc1a7bc0fdd4772b2a7a769e349eb933624f70cc85c3d040f.mp4" poster="media/9e39454fa3219a818891d9201a870e98925560cb58ef51339666812fb0ebbd37.jpg" aria-label="日常逛街 30 段子集 S14"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">04</span><b>S14</b><span class="role">收尾</span><span class="scene">室内公区</span></header>
+            <div class="shot-time">03.50s–05.50s · 室内光线</div><p>把人物的表情或互动留作最后一眼</p>
+        </div></li></ol></section><section class="lane" data-lane="story6"><h3>新编排 · 6 格<small>6 段</small></h3><ol class="shot-strip" tabindex="0" aria-label="新编排 · 6 格的片段"><li class="shot timeline-shot" data-shot="S14">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/d728d546e78670dbc1a7bc0fdd4772b2a7a769e349eb933624f70cc85c3d040f.mp4" poster="media/9e39454fa3219a818891d9201a870e98925560cb58ef51339666812fb0ebbd37.jpg" aria-label="日常逛街 30 段子集 S14"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">01</span><b>S14</b><span class="role">开场</span><span class="scene">室内公区</span></header>
+            <div class="shot-time">03.50s–05.50s · 室内光线</div><p>第一眼能看清人物和动作</p>
+        </div></li><li class="shot timeline-shot" data-shot="S45">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/8fafdf44a3d3fefa8d1e9f007b23d596bf415995f2fb1bf4eca151aff45d3026.mp4" poster="media/7ee00c85e94cddc7aa26906cbfa44b3843bdd1d5dbf68e482320abdd8e6832d3.jpg" aria-label="日常逛街 30 段子集 S45"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">02</span><b>S45</b><span class="role">铺垫</span><span class="scene">超市或市集</span></header>
+            <div class="shot-time">04.55s–06.55s · 室内光线</div><p>补足活动过程，接到下一段</p>
+        </div></li><li class="shot timeline-shot" data-shot="S41">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/c24983c5f8aec77b98e5b6792e0c3bd39e36ea91db65e5b1e6723015810ebb96.mp4" poster="media/728937d32bc08a603ad6e8c96124be5aaef4be57b54894dc8e1c7cb13298496d.jpg" aria-label="日常逛街 30 段子集 S41"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">03</span><b>S41</b><span class="role">铺垫</span><span class="scene">建筑</span></header>
+            <div class="shot-time">00.00s–02.00s · 白天</div><p>拉开景别，交代周围的环境</p>
+        </div></li><li class="shot timeline-shot" data-shot="S30">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/93df33384f7a7801b8d331604ba035874db2cef651004fb60e2785a72fc1364b.mp4" poster="media/44608ec03d37d8b2269bbcc3a6bbab64e3c85700706e203a24853022ad4e42ce.jpg" aria-label="日常逛街 30 段子集 S30"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">04</span><b>S30</b><span class="role">高光</span><span class="scene">超市或市集</span></header>
+            <div class="shot-time">04.27s–06.27s · 室内光线</div><p>展示场景里最有辨识度的活动或细节</p>
+        </div></li><li class="shot timeline-shot" data-shot="S16">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/0e7b0894acb40da8b767fb0b8d878e158951ab8b785e399a43dea5391477ba08.mp4" poster="media/adb04f74f8863f3eced50ab6a912db444eb457fc64e250b6abfeb4fe3eede632.jpg" aria-label="日常逛街 30 段子集 S16"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">05</span><b>S16</b><span class="role">高光</span><span class="scene">超市或市集</span></header>
+            <div class="shot-time">03.55s–05.55s · 室内光线</div><p>展示场景里最有辨识度的活动或细节</p>
+        </div></li><li class="shot timeline-shot" data-shot="S61">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/c6bb185fa4c4f7fb1d7bf7586e7dcad6eeb12c2a487ae842e10828c0a5ce3868.mp4" poster="media/25e6388f44a274fb9fa6c3f38bce64e6f5a5e09359c23136e514c635106f4218.jpg" aria-label="日常逛街 30 段子集 S61"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">06</span><b>S61</b><span class="role">收尾</span><span class="scene">室内公区</span></header>
+            <div class="shot-time">05.00s–07.00s · 室内光线</div><p>把人物的表情或互动留作最后一眼</p>
+        </div></li></ol></section></div>
+        <section class="pool" id="pool-outing-30">
+            <div class="section-head pool-head"><div><h2>全量素材池</h2>
+                <p aria-live="polite" data-visible-count>当前显示 30 段</p></div>
+                <label class="search"><span>筛选素材池</span>
+                    <input type="search" data-search-input placeholder="按源 ID、场景或原因查找"></label>
+            </div>
+            <div class="pool-filters" role="group" aria-label="素材状态">
+                <button type="button" data-filter="all" aria-pressed="true">全部</button>
+                <button type="button" data-filter="selected" aria-pressed="false">入选</button>
+                <button type="button" data-filter="alternate" aria-pressed="false">备选</button>
+                <button type="button" data-filter="rejected" aria-pressed="false">淘汰</button>
+            </div>
+            <div class="pool-columns"><section class="pool-column selected" data-pool-column="selected">
+             <h3>入选<span data-pool-count>6</span></h3>
+             <div class="pool-grid"><article class="shot pool-shot" data-candidate="S14" data-search="S14 室内公区 室内光线 入选4 格收尾、6 格开场">
+        <div class="picture"><img src="media/9e39454fa3219a818891d9201a870e98925560cb58ef51339666812fb0ebbd37.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S14画面"></div>
+        <div class="shot-body">
+            <header><b>S14</b><span class="scene">室内公区</span></header>
+            <div class="shot-time">03.50s–05.50s · 室内光线</div><p>入选4 格收尾、6 格开场</p>
+        </div></article><article class="shot pool-shot" data-candidate="S16" data-search="S16 超市或市集 室内光线 入选4 格开场、6 格高光">
+        <div class="picture"><img src="media/adb04f74f8863f3eced50ab6a912db444eb457fc64e250b6abfeb4fe3eede632.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S16画面"></div>
+        <div class="shot-body">
+            <header><b>S16</b><span class="scene">超市或市集</span></header>
+            <div class="shot-time">03.55s–05.55s · 室内光线</div><p>入选4 格开场、6 格高光</p>
+        </div></article><article class="shot pool-shot" data-candidate="S30" data-search="S30 超市或市集 室内光线 入选4 格高光、6 格高光">
+        <div class="picture"><img src="media/44608ec03d37d8b2269bbcc3a6bbab64e3c85700706e203a24853022ad4e42ce.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S30画面"></div>
+        <div class="shot-body">
+            <header><b>S30</b><span class="scene">超市或市集</span></header>
+            <div class="shot-time">04.27s–06.27s · 室内光线</div><p>入选4 格高光、6 格高光</p>
+        </div></article><article class="shot pool-shot" data-candidate="S41" data-search="S41 建筑 白天 入选4 格铺垫、6 格铺垫">
+        <div class="picture"><img src="media/728937d32bc08a603ad6e8c96124be5aaef4be57b54894dc8e1c7cb13298496d.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S41画面"></div>
+        <div class="shot-body">
+            <header><b>S41</b><span class="scene">建筑</span></header>
+            <div class="shot-time">00.00s–02.00s · 白天</div><p>入选4 格铺垫、6 格铺垫</p>
+        </div></article><article class="shot pool-shot" data-candidate="S45" data-search="S45 超市或市集 室内光线 入选6 格铺垫">
+        <div class="picture"><img src="media/7ee00c85e94cddc7aa26906cbfa44b3843bdd1d5dbf68e482320abdd8e6832d3.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S45画面"></div>
+        <div class="shot-body">
+            <header><b>S45</b><span class="scene">超市或市集</span></header>
+            <div class="shot-time">04.55s–06.55s · 室内光线</div><p>入选6 格铺垫</p>
+        </div></article><article class="shot pool-shot" data-candidate="S61" data-search="S61 室内公区 室内光线 入选6 格收尾">
+        <div class="picture"><img src="media/25e6388f44a274fb9fa6c3f38bce64e6f5a5e09359c23136e514c635106f4218.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S61画面"></div>
+        <div class="shot-body">
+            <header><b>S61</b><span class="scene">室内公区</span></header>
+            <div class="shot-time">05.00s–07.00s · 室内光线</div><p>入选6 格收尾</p>
+        </div></article></div></section><section class="pool-column alternate" data-pool-column="alternate">
+             <h3>合格备选或同簇折叠<span data-pool-count>18</span></h3>
+             <div class="pool-grid"><article class="shot pool-shot" data-candidate="S01" data-search="S01 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/cf3fd4bb964909c860d96157f8adf8eb826acf27c5094bae63f6c4e7336700de.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S01画面"></div>
+        <div class="shot-body">
+            <header><b>S01</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">04.45s–06.45s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S03" data-search="S03 医疗场景 室内光线 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/2c48926ed5fd90f0dd2f00ff09820a61ca89b101eaebbb66e7a070b660c7fa5b.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S03画面"></div>
+        <div class="shot-body">
+            <header><b>S03</b><span class="scene">医疗场景</span></header>
+            <div class="shot-time">03.45s–05.45s · 室内光线</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S05" data-search="S05 建筑 时间待核实 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/67098096012d64e33758d6be87f172d8499598d1c69c1eb8037f236676eb75db.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S05画面"></div>
+        <div class="shot-body">
+            <header><b>S05</b><span class="scene">建筑</span></header>
+            <div class="shot-time">00.50s–02.50s · 时间待核实</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S07" data-search="S07   隐私或公开复核待定，画面已隐去。">
+        <div class="picture"><div class="neutral" aria-label="待公开复核"><span>待公开复核</span></div></div>
+        <div class="shot-body">
+            <header><b>S07</b></header>
+            <div class="shot-time">00.00s–02.00s</div><p>隐私或公开复核待定，画面已隐去。</p>
+        </div></article><article class="shot pool-shot" data-candidate="S12" data-search="S12 题材待核实 时间待核实 同簇已有画质更优的窗口（代表素材 S16）">
+        <div class="picture"><img src="media/99ebbcaf792418c2e8cf527e79e4971fbcb7112f6a1d8d967cf5f7ba4f790945.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S12画面"></div>
+        <div class="shot-body">
+            <header><b>S12</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">00.55s–02.55s · 时间待核实</div><p>同簇已有画质更优的窗口（代表素材 S16）</p>
+        </div></article><article class="shot pool-shot" data-candidate="S18" data-search="S18 医疗场景 室内光线 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/20c23e446018e306affa30efd76471688810bffedba7f358e78156d06d822a77.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S18画面"></div>
+        <div class="shot-body">
+            <header><b>S18</b><span class="scene">医疗场景</span></header>
+            <div class="shot-time">00.55s–02.55s · 室内光线</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S21" data-search="S21 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/1a331383f8032d273199d7d0646124bc803ef3b69bc80bb257b2f9eab1267d77.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S21画面"></div>
+        <div class="shot-body">
+            <header><b>S21</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">02.77s–04.77s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S23" data-search="S23 超市或市集 室内光线 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/04c2bc7ff0752c38886cc341c41d445499c8f1567ad12a68c71fbe325f8f46af.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S23画面"></div>
+        <div class="shot-body">
+            <header><b>S23</b><span class="scene">超市或市集</span></header>
+            <div class="shot-time">00.00s–02.00s · 室内光线</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S25" data-search="S25 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/aeb49259b6cd48a6ed1c2b1cd39d38d002b032a6e18997cd9004581cd5a09124.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S25画面"></div>
+        <div class="shot-body">
+            <header><b>S25</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">04.00s–06.00s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S27" data-search="S27 医疗场景 室内光线 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/d654a9f83468cfb5759f31c88f9eab9520514d16e32d205e86671dd46a99f8f4.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S27画面"></div>
+        <div class="shot-body">
+            <header><b>S27</b><span class="scene">医疗场景</span></header>
+            <div class="shot-time">03.00s–05.00s · 室内光线</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S43" data-search="S43 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/a91ac7bdfe986fc06f2940e961037547a9cae2c1985beb4859163961fe29d939.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S43画面"></div>
+        <div class="shot-body">
+            <header><b>S43</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">00.00s–02.00s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S48" data-search="S48 室内公区 室内光线 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/41234dd6dc3301ce23fa55b7217880722c1f2ac4be1cecd9480f2b793f671d39.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S48画面"></div>
+        <div class="shot-body">
+            <header><b>S48</b><span class="scene">室内公区</span></header>
+            <div class="shot-time">05.03s–07.03s · 室内光线</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S50" data-search="S50 超市或市集 室内光线 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/db98bb42247040bdeb76dfef175c5e8d752db477c34eafbdaf9711ca22630ed4.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S50画面"></div>
+        <div class="shot-body">
+            <header><b>S50</b><span class="scene">超市或市集</span></header>
+            <div class="shot-time">02.27s–04.27s · 室内光线</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S52" data-search="S52 超市或市集 时间待核实 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/abe1034aab5fe34ac9e923b8f483ab5e0e1d7d881492c85d8f394b4238859e1d.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S52画面"></div>
+        <div class="shot-body">
+            <header><b>S52</b><span class="scene">超市或市集</span></header>
+            <div class="shot-time">05.03s–07.03s · 时间待核实</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S54" data-search="S54 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/c4506f394876e0c1f9c2c04123ae4d8fa9bc96ec99d71b24f146460705b7140c.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S54画面"></div>
+        <div class="shot-body">
+            <header><b>S54</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">03.48s–05.48s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S57" data-search="S57 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/ec908222c8f2195d602336f63ecee6b6e9c9db08558a745d6ca6ba7e56abb028.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S57画面"></div>
+        <div class="shot-body">
+            <header><b>S57</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">00.50s–02.50s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S63" data-search="S63 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/d4c5e45637d13ea134d0ba08f1759395a66290dbb71db3930952a3034083ee83.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S63画面"></div>
+        <div class="shot-body">
+            <header><b>S63</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">02.45s–04.45s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S66" data-search="S66 题材待核实 时间待核实 同簇已有画质更优的窗口（代表素材 S16）">
+        <div class="picture"><img src="media/c5ac4dbce6ed9f22c682ac5124b81ea74301d297f48c7b40eea98f164ff8de05.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S66画面"></div>
+        <div class="shot-body">
+            <header><b>S66</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">04.45s–06.45s · 时间待核实</div><p>同簇已有画质更优的窗口（代表素材 S16）</p>
+        </div></article></div></section><section class="pool-column rejected" data-pool-column="rejected">
+             <h3>质量或隐私淘汰<span data-pool-count>6</span></h3>
+             <div class="pool-grid"><article class="shot pool-shot" data-candidate="S09" data-search="S09   隐私或公开复核待定，画面已隐去。">
+        <div class="picture"><div class="neutral" aria-label="隐去敏感画面"><span>隐去敏感画面</span></div></div>
+        <div class="shot-body">
+            <header><b>S09</b></header>
+            <div class="shot-time">01.00s–03.00s</div><p>隐私或公开复核待定，画面已隐去。</p>
+        </div></article><article class="shot pool-shot" data-candidate="S32" data-search="S32 题材待核实 时间待核实 已确认原片倒置，永久排除">
+        <div class="picture"><div class="neutral" aria-label="暂无公开画面"><span>暂无公开画面</span></div></div>
+        <div class="shot-body">
+            <header><b>S32</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">时间窗待核实 · 时间待核实</div><p>已确认原片倒置，永久排除</p>
+        </div></article><article class="shot pool-shot" data-candidate="S34" data-search="S34 题材待核实 时间待核实 遮镜持续，找不到干净短窗">
+        <div class="picture"><img src="media/fed2d911f99b5653dabecf271c9e46d658bbf49ad7a0c79dd72fbc32cf691fbc.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S34画面"></div>
+        <div class="shot-body">
+            <header><b>S34</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">时间窗待核实 · 时间待核实</div><p>遮镜持续，找不到干净短窗</p>
+        </div></article><article class="shot pool-shot" data-candidate="S36" data-search="S36 题材待核实 时间待核实 已确认原片倒置，永久排除">
+        <div class="picture"><div class="neutral" aria-label="暂无公开画面"><span>暂无公开画面</span></div></div>
+        <div class="shot-body">
+            <header><b>S36</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">时间窗待核实 · 时间待核实</div><p>已确认原片倒置，永久排除</p>
+        </div></article><article class="shot pool-shot" data-candidate="S39" data-search="S39 题材待核实 时间待核实 已确认原片倒置，永久排除">
+        <div class="picture"><div class="neutral" aria-label="暂无公开画面"><span>暂无公开画面</span></div></div>
+        <div class="shot-body">
+            <header><b>S39</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">时间窗待核实 · 时间待核实</div><p>已确认原片倒置，永久排除</p>
+        </div></article><article class="shot pool-shot" data-candidate="S59" data-search="S59 题材待核实 时间待核实 遮镜持续，找不到干净短窗">
+        <div class="picture"><img src="media/5df520527a3deee69d398f3355909c6ed4d27a8ff93a250186a89a685e01a7db.jpg" loading="lazy" decoding="async" alt="日常逛街 30 段子集 S59画面"></div>
+        <div class="shot-body">
+            <header><b>S59</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">时间窗待核实 · 时间待核实</div><p>遮镜持续，找不到干净短窗</p>
+        </div></article></div></section></div>
+        </section></section><section class="case" id="case-outing-66" data-case="outing-66" aria-labelledby="tab-outing-66" role="tabpanel" hidden>
+        <div class="case-head">
+            <div><h2>日常逛街全量</h2>
+            <p>66 段原片 · 旧筛选保留 4 段 · 新筛选保留 52 段</p></div>
+            <span class="exclusion">隐藏 2 段画面</span>
+        </div>
+        <details class="bill" data-case-bill="outing-66">
+        <summary>日常逛街全量的阶段账单</summary>
+        <table class="breakdown"><thead><tr><th>阶段</th><th>旧链路</th><th>新链路</th></tr></thead>
+        <tbody><tr><th scope="row">粗筛·聚类·找高光</th><td>—</td><td>7,393 ms</td></tr><tr><th scope="row">语义打标</th><td>—</td><td>266,599 ms</td></tr><tr><th scope="row">故事编排</th><td>—</td><td>19 ms</td></tr><tr><th scope="row">入选片复检</th><td>—</td><td>62,810 ms</td></tr><tr><th scope="row">VLM 调用次数</th><td>—</td><td>5</td></tr></tbody></table><p>旧链路冷启动尚无终态收据。</p></details><ul class="case-notes"><li>旧筛选保留数取自历史选片范围。大理和动物园对应 V3.1 漫画，逛街全量对应 V2.2 严格粉笔。</li><li>新筛选保留数含画质合格的备选与同簇折叠窗口。</li><li>S45 推车亲子保留在备选，S16 与 S30 超市场景已入选。S18 只出现在铺垫，6 格的 S48 结尾仍偏远景。人审还确认 S02/S32/S36/S53 是原片内倒置，已按原片哈希排除。S44 虽略过极差帧，剩余窗口仍偏抖。</li></ul>
+        <div class="section-head"><h2>故事线对照</h2><a href="#pool-outing-66">跳到素材池</a></div>
+        <div class="timelines"><section class="lane" data-lane="legacy"><h3>V3.1 旧选片<small>4 段</small></h3><ol class="shot-strip" tabindex="0" aria-label="V3.1 旧选片的片段"><li class="shot timeline-shot" data-shot="S50">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/1c1390809ae636ab345fef12b0fe628ad15108882fe79181c7056481236211b6.mp4" aria-label="日常逛街全量 S50"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">01</span><b>S50</b><span class="role">开场</span><span class="scene">阅读或书写</span></header>
+            <div class="shot-time">00.80s–02.80s · 时间待核实</div><p>怀抱幼童面对镜头</p>
+        </div></li><li class="shot timeline-shot" data-shot="S60">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/5806530f0ec850c761a6d92c9cae17786ebeb6522f49a3cffd9f1b229b239a9a.mp4" aria-label="日常逛街全量 S60"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">02</span><b>S60</b><span class="role">正文</span><span class="scene">街景</span></header>
+            <div class="shot-time">00.00s–02.00s · 时间待核实</div><p>街道树木与护栏</p>
+        </div></li><li class="shot timeline-shot" data-shot="S61">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/5481559803ebfea21328773c38323dc08fbb0c850301c1f3ceedca659794712d.mp4" aria-label="日常逛街全量 S61"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">03</span><b>S61</b><span class="role">正文</span><span class="scene">阅读或书写</span></header>
+            <div class="shot-time">00.00s–02.00s · 时间待核实</div><p>室内长桌旁多人伏案</p>
+        </div></li><li class="shot timeline-shot" data-shot="S18">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/c0a77684c5a1f09845a866ea886d51e9d7a8ba05ab2986debc8ef387ecb82c49.mp4" aria-label="日常逛街全量 S18"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">04</span><b>S18</b><span class="role">正文</span><span class="scene">医疗场景</span></header>
+            <div class="shot-time">01.33s–03.33s · 时间待核实</div><p>医院走廊空镜</p>
+        </div></li></ol></section><section class="lane" data-lane="story4"><h3>新编排 · 4 格<small>4 段</small></h3><ol class="shot-strip" tabindex="0" aria-label="新编排 · 4 格的片段"><li class="shot timeline-shot" data-shot="S14">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/d728d546e78670dbc1a7bc0fdd4772b2a7a769e349eb933624f70cc85c3d040f.mp4" poster="media/9e39454fa3219a818891d9201a870e98925560cb58ef51339666812fb0ebbd37.jpg" aria-label="日常逛街全量 S14"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">01</span><b>S14</b><span class="role">开场</span><span class="scene">室内公区</span></header>
+            <div class="shot-time">03.50s–05.50s · 室内光线</div><p>第一眼能看清人物和动作</p>
+        </div></li><li class="shot timeline-shot" data-shot="S18">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/c55bae6ab49c9cac92353d61c37f980ce7908b5dfd361cdd4e64120130449912.mp4" poster="media/20c23e446018e306affa30efd76471688810bffedba7f358e78156d06d822a77.jpg" aria-label="日常逛街全量 S18"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">02</span><b>S18</b><span class="role">铺垫</span><span class="scene">医疗场景</span></header>
+            <div class="shot-time">00.55s–02.55s · 室内光线</div><p>补足活动过程，接到下一段</p>
+        </div></li><li class="shot timeline-shot" data-shot="S50">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/d0a8e0fd21d8935238aed7b31a48726845dc5d85c7e739697e410e7a76808d4c.mp4" poster="media/db98bb42247040bdeb76dfef175c5e8d752db477c34eafbdaf9711ca22630ed4.jpg" aria-label="日常逛街全量 S50"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">03</span><b>S50</b><span class="role">高光</span><span class="scene">日常人物</span></header>
+            <div class="shot-time">02.27s–04.27s · 时间待核实</div><p>展示场景里最有辨识度的活动或细节</p>
+        </div></li><li class="shot timeline-shot" data-shot="S30">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/93df33384f7a7801b8d331604ba035874db2cef651004fb60e2785a72fc1364b.mp4" poster="media/44608ec03d37d8b2269bbcc3a6bbab64e3c85700706e203a24853022ad4e42ce.jpg" aria-label="日常逛街全量 S30"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">04</span><b>S30</b><span class="role">收尾</span><span class="scene">超市或市集</span></header>
+            <div class="shot-time">04.27s–06.27s · 室内光线</div><p>把人物的表情或互动留作最后一眼</p>
+        </div></li></ol></section><section class="lane" data-lane="story6"><h3>新编排 · 6 格<small>6 段</small></h3><ol class="shot-strip" tabindex="0" aria-label="新编排 · 6 格的片段"><li class="shot timeline-shot" data-shot="S16">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/0e7b0894acb40da8b767fb0b8d878e158951ab8b785e399a43dea5391477ba08.mp4" poster="media/adb04f74f8863f3eced50ab6a912db444eb457fc64e250b6abfeb4fe3eede632.jpg" aria-label="日常逛街全量 S16"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">01</span><b>S16</b><span class="role">开场</span><span class="scene">超市或市集</span></header>
+            <div class="shot-time">03.55s–05.55s · 室内光线</div><p>第一眼能看清人物和动作</p>
+        </div></li><li class="shot timeline-shot" data-shot="S18">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/c55bae6ab49c9cac92353d61c37f980ce7908b5dfd361cdd4e64120130449912.mp4" poster="media/20c23e446018e306affa30efd76471688810bffedba7f358e78156d06d822a77.jpg" aria-label="日常逛街全量 S18"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">02</span><b>S18</b><span class="role">铺垫</span><span class="scene">医疗场景</span></header>
+            <div class="shot-time">00.55s–02.55s · 室内光线</div><p>补足活动过程，接到下一段</p>
+        </div></li><li class="shot timeline-shot" data-shot="S14">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/d728d546e78670dbc1a7bc0fdd4772b2a7a769e349eb933624f70cc85c3d040f.mp4" poster="media/9e39454fa3219a818891d9201a870e98925560cb58ef51339666812fb0ebbd37.jpg" aria-label="日常逛街全量 S14"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">03</span><b>S14</b><span class="role">铺垫</span><span class="scene">室内公区</span></header>
+            <div class="shot-time">03.50s–05.50s · 室内光线</div><p>补足活动过程，接到下一段</p>
+        </div></li><li class="shot timeline-shot" data-shot="S30">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/93df33384f7a7801b8d331604ba035874db2cef651004fb60e2785a72fc1364b.mp4" poster="media/44608ec03d37d8b2269bbcc3a6bbab64e3c85700706e203a24853022ad4e42ce.jpg" aria-label="日常逛街全量 S30"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">04</span><b>S30</b><span class="role">高光</span><span class="scene">超市或市集</span></header>
+            <div class="shot-time">04.27s–06.27s · 室内光线</div><p>展示场景里最有辨识度的活动或细节</p>
+        </div></li><li class="shot timeline-shot" data-shot="S50">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/d0a8e0fd21d8935238aed7b31a48726845dc5d85c7e739697e410e7a76808d4c.mp4" poster="media/db98bb42247040bdeb76dfef175c5e8d752db477c34eafbdaf9711ca22630ed4.jpg" aria-label="日常逛街全量 S50"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">05</span><b>S50</b><span class="role">高光</span><span class="scene">日常人物</span></header>
+            <div class="shot-time">02.27s–04.27s · 时间待核实</div><p>展示场景里最有辨识度的活动或细节</p>
+        </div></li><li class="shot timeline-shot" data-shot="S48">
+        <div class="picture"><video controls playsinline muted preload="none" src="media/51acacc9022a4d5348c17eb5e7c8874f94a05397bf62efb32ff73aa359ff7c33.mp4" poster="media/41234dd6dc3301ce23fa55b7217880722c1f2ac4be1cecd9480f2b793f671d39.jpg" aria-label="日常逛街全量 S48"></video></div>
+        <div class="shot-body">
+            <header><span class="order" aria-hidden="true">06</span><b>S48</b><span class="role">收尾</span><span class="scene">室内公区</span></header>
+            <div class="shot-time">05.03s–07.03s · 室内光线</div><p>把人物的表情或互动留作最后一眼</p>
+        </div></li></ol></section></div>
+        <section class="pool" id="pool-outing-66">
+            <div class="section-head pool-head"><div><h2>全量素材池</h2>
+                <p aria-live="polite" data-visible-count>当前显示 66 段</p></div>
+                <label class="search"><span>筛选素材池</span>
+                    <input type="search" data-search-input placeholder="按源 ID、场景或原因查找"></label>
+            </div>
+            <div class="pool-filters" role="group" aria-label="素材状态">
+                <button type="button" data-filter="all" aria-pressed="true">全部</button>
+                <button type="button" data-filter="selected" aria-pressed="false">入选</button>
+                <button type="button" data-filter="alternate" aria-pressed="false">备选</button>
+                <button type="button" data-filter="rejected" aria-pressed="false">淘汰</button>
+            </div>
+            <div class="pool-columns"><section class="pool-column selected" data-pool-column="selected">
+             <h3>入选<span data-pool-count>6</span></h3>
+             <div class="pool-grid"><article class="shot pool-shot" data-candidate="S14" data-search="S14 室内公区 室内光线 入选4 格开场、6 格铺垫">
+        <div class="picture"><img src="media/9e39454fa3219a818891d9201a870e98925560cb58ef51339666812fb0ebbd37.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S14画面"></div>
+        <div class="shot-body">
+            <header><b>S14</b><span class="scene">室内公区</span></header>
+            <div class="shot-time">03.50s–05.50s · 室内光线</div><p>入选4 格开场、6 格铺垫</p>
+        </div></article><article class="shot pool-shot" data-candidate="S16" data-search="S16 超市或市集 室内光线 入选6 格开场">
+        <div class="picture"><img src="media/adb04f74f8863f3eced50ab6a912db444eb457fc64e250b6abfeb4fe3eede632.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S16画面"></div>
+        <div class="shot-body">
+            <header><b>S16</b><span class="scene">超市或市集</span></header>
+            <div class="shot-time">03.55s–05.55s · 室内光线</div><p>入选6 格开场</p>
+        </div></article><article class="shot pool-shot" data-candidate="S18" data-search="S18 医疗场景 室内光线 入选4 格铺垫、6 格铺垫">
+        <div class="picture"><img src="media/20c23e446018e306affa30efd76471688810bffedba7f358e78156d06d822a77.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S18画面"></div>
+        <div class="shot-body">
+            <header><b>S18</b><span class="scene">医疗场景</span></header>
+            <div class="shot-time">00.55s–02.55s · 室内光线</div><p>入选4 格铺垫、6 格铺垫</p>
+        </div></article><article class="shot pool-shot" data-candidate="S30" data-search="S30 超市或市集 室内光线 入选4 格收尾、6 格高光">
+        <div class="picture"><img src="media/44608ec03d37d8b2269bbcc3a6bbab64e3c85700706e203a24853022ad4e42ce.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S30画面"></div>
+        <div class="shot-body">
+            <header><b>S30</b><span class="scene">超市或市集</span></header>
+            <div class="shot-time">04.27s–06.27s · 室内光线</div><p>入选4 格收尾、6 格高光</p>
+        </div></article><article class="shot pool-shot" data-candidate="S48" data-search="S48 室内公区 室内光线 入选6 格收尾">
+        <div class="picture"><img src="media/41234dd6dc3301ce23fa55b7217880722c1f2ac4be1cecd9480f2b793f671d39.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S48画面"></div>
+        <div class="shot-body">
+            <header><b>S48</b><span class="scene">室内公区</span></header>
+            <div class="shot-time">05.03s–07.03s · 室内光线</div><p>入选6 格收尾</p>
+        </div></article><article class="shot pool-shot" data-candidate="S50" data-search="S50 日常人物 时间待核实 入选4 格高光、6 格高光">
+        <div class="picture"><img src="media/db98bb42247040bdeb76dfef175c5e8d752db477c34eafbdaf9711ca22630ed4.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S50画面"></div>
+        <div class="shot-body">
+            <header><b>S50</b><span class="scene">日常人物</span></header>
+            <div class="shot-time">02.27s–04.27s · 时间待核实</div><p>入选4 格高光、6 格高光</p>
+        </div></article></div></section><section class="pool-column alternate" data-pool-column="alternate">
+             <h3>合格备选或同簇折叠<span data-pool-count>46</span></h3>
+             <div class="pool-grid"><article class="shot pool-shot" data-candidate="S01" data-search="S01 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/cf3fd4bb964909c860d96157f8adf8eb826acf27c5094bae63f6c4e7336700de.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S01画面"></div>
+        <div class="shot-body">
+            <header><b>S01</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">04.45s–06.45s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S03" data-search="S03 超市或市集 室内光线 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/2c48926ed5fd90f0dd2f00ff09820a61ca89b101eaebbb66e7a070b660c7fa5b.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S03画面"></div>
+        <div class="shot-body">
+            <header><b>S03</b><span class="scene">超市或市集</span></header>
+            <div class="shot-time">03.45s–05.45s · 室内光线</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S04" data-search="S04 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/d6f63813651f36e0f98d03590e80495f631388e6d0d840499f59d38b44ccbbef.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S04画面"></div>
+        <div class="shot-body">
+            <header><b>S04</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">00.62s–02.62s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S05" data-search="S05 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/67098096012d64e33758d6be87f172d8499598d1c69c1eb8037f236676eb75db.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S05画面"></div>
+        <div class="shot-body">
+            <header><b>S05</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">00.50s–02.50s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S06" data-search="S06 题材待核实 时间待核实 同簇已有画质更优的窗口（代表素材 S46）">
+        <div class="picture"><img src="media/dd29a256907d05771562b26747c133ba8717ec467b5790f6b254c86b0eaaf905.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S06画面"></div>
+        <div class="shot-body">
+            <header><b>S06</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">00.00s–02.00s · 时间待核实</div><p>同簇已有画质更优的窗口（代表素材 S46）</p>
+        </div></article><article class="shot pool-shot" data-candidate="S07" data-search="S07   隐私或公开复核待定，画面已隐去。">
+        <div class="picture"><div class="neutral" aria-label="待公开复核"><span>待公开复核</span></div></div>
+        <div class="shot-body">
+            <header><b>S07</b></header>
+            <div class="shot-time">00.00s–02.00s</div><p>隐私或公开复核待定，画面已隐去。</p>
+        </div></article><article class="shot pool-shot" data-candidate="S08" data-search="S08 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/c1ca3f930f618bfb95cbf7386eb7784ffc2b49a7c2891d9a262f44f707ef6239.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S08画面"></div>
+        <div class="shot-body">
+            <header><b>S08</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">00.55s–02.55s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S10" data-search="S10 超市或市集 室内光线 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/1fb10cfae3f2d7dcde672e2fae6aa59d7ec6bc8c3c159b8053452bf579184775.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S10画面"></div>
+        <div class="shot-body">
+            <header><b>S10</b><span class="scene">超市或市集</span></header>
+            <div class="shot-time">00.27s–02.27s · 室内光线</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S12" data-search="S12 题材待核实 时间待核实 同簇已有画质更优的窗口（代表素材 S16）">
+        <div class="picture"><img src="media/99ebbcaf792418c2e8cf527e79e4971fbcb7112f6a1d8d967cf5f7ba4f790945.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S12画面"></div>
+        <div class="shot-body">
+            <header><b>S12</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">00.55s–02.55s · 时间待核实</div><p>同簇已有画质更优的窗口（代表素材 S16）</p>
+        </div></article><article class="shot pool-shot" data-candidate="S13" data-search="S13 超市或市集 室内光线 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/fad7dcbfcd9ce6dcd3c6dc9059c718616e7391e491a3bebed57f49668a9b9142.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S13画面"></div>
+        <div class="shot-body">
+            <header><b>S13</b><span class="scene">超市或市集</span></header>
+            <div class="shot-time">00.00s–02.00s · 室内光线</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S15" data-search="S15 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/d7653c4299a43c6dbca60b33e5215e5b013a6046b089f636caf65f5c8f94ddbd.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S15画面"></div>
+        <div class="shot-body">
+            <header><b>S15</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">01.46s–03.46s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S17" data-search="S17 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/5e43f5f384654d5dd522ce0f9ee6cb2111fb4eb0faf6183c836f8edd70580741.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S17画面"></div>
+        <div class="shot-body">
+            <header><b>S17</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">03.27s–05.27s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S20" data-search="S20 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/9039b73417336fab6d2e640afe9dd99338bd9fa4f9a7ec870cf0c28a9e538259.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S20画面"></div>
+        <div class="shot-body">
+            <header><b>S20</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">00.55s–02.55s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S21" data-search="S21 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/1a331383f8032d273199d7d0646124bc803ef3b69bc80bb257b2f9eab1267d77.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S21画面"></div>
+        <div class="shot-body">
+            <header><b>S21</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">02.77s–04.77s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S22" data-search="S22 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/cde73bc73644342e23552d7c7b720e1fbf6ba3cf6b0ffcc3f18975a3b22b5476.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S22画面"></div>
+        <div class="shot-body">
+            <header><b>S22</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">00.00s–02.00s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S23" data-search="S23 超市或市集 室内光线 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/04c2bc7ff0752c38886cc341c41d445499c8f1567ad12a68c71fbe325f8f46af.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S23画面"></div>
+        <div class="shot-body">
+            <header><b>S23</b><span class="scene">超市或市集</span></header>
+            <div class="shot-time">00.00s–02.00s · 室内光线</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S24" data-search="S24 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/5b32461bfa9466066887548cade42199e9a4fc47367048d973fbd425c9bc5246.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S24画面"></div>
+        <div class="shot-body">
+            <header><b>S24</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">01.00s–03.00s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S25" data-search="S25 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/aeb49259b6cd48a6ed1c2b1cd39d38d002b032a6e18997cd9004581cd5a09124.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S25画面"></div>
+        <div class="shot-body">
+            <header><b>S25</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">04.00s–06.00s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S26" data-search="S26 题材待核实 时间待核实 同簇已有画质更优的窗口（代表素材 S57）">
+        <div class="picture"><img src="media/d88f347d9838e32cf047255b58667afb782e33562777291b8702c55c2250f7bb.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S26画面"></div>
+        <div class="shot-body">
+            <header><b>S26</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">00.52s–02.52s · 时间待核实</div><p>同簇已有画质更优的窗口（代表素材 S57）</p>
+        </div></article><article class="shot pool-shot" data-candidate="S27" data-search="S27 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/d654a9f83468cfb5759f31c88f9eab9520514d16e32d205e86671dd46a99f8f4.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S27画面"></div>
+        <div class="shot-body">
+            <header><b>S27</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">03.00s–05.00s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S29" data-search="S29 题材待核实 时间待核实 同簇已有画质更优的窗口（代表素材 S16）">
+        <div class="picture"><img src="media/3d242a956d7f11f1eeed550eee7a0884fdb70078a5590d6553dbce0bacfa1a1d.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S29画面"></div>
+        <div class="shot-body">
+            <header><b>S29</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">00.00s–02.00s · 时间待核实</div><p>同簇已有画质更优的窗口（代表素材 S16）</p>
+        </div></article><article class="shot pool-shot" data-candidate="S33" data-search="S33 室内公区 室内光线 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/aaba2275418396a4bf50225aa31ba30515ad190149da3c079498ecbcb07cd67d.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S33画面"></div>
+        <div class="shot-body">
+            <header><b>S33</b><span class="scene">室内公区</span></header>
+            <div class="shot-time">01.50s–03.50s · 室内光线</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S35" data-search="S35 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/1d5709d9c8036aab9b7f08dc74a6ea6bbb0737696a01228e7e402eda270b9ca8.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S35画面"></div>
+        <div class="shot-body">
+            <header><b>S35</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">01.58s–03.58s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S37" data-search="S37 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/485e5e54e8bfe227b2e992757900a0ef6e114301007fe256862e4f0d45acce3a.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S37画面"></div>
+        <div class="shot-body">
+            <header><b>S37</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">00.00s–02.00s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S40" data-search="S40 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/0421598b37163a6aec63a8650c034ce469e222331a208266b0cff14f3d9112de.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S40画面"></div>
+        <div class="shot-body">
+            <header><b>S40</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">00.00s–02.00s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S41" data-search="S41 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/728937d32bc08a603ad6e8c96124be5aaef4be57b54894dc8e1c7cb13298496d.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S41画面"></div>
+        <div class="shot-body">
+            <header><b>S41</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">00.00s–02.00s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S43" data-search="S43 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/a91ac7bdfe986fc06f2940e961037547a9cae2c1985beb4859163961fe29d939.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S43画面"></div>
+        <div class="shot-body">
+            <header><b>S43</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">00.00s–02.00s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S44" data-search="S44 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/8da3c9e65952326d3f1bbc4fd49b68569e3b41e6613deeeeec444af90192b1a5.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S44画面"></div>
+        <div class="shot-body">
+            <header><b>S44</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">04.45s–06.45s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S45" data-search="S45 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/7ee00c85e94cddc7aa26906cbfa44b3843bdd1d5dbf68e482320abdd8e6832d3.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S45画面"></div>
+        <div class="shot-body">
+            <header><b>S45</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">04.55s–06.55s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S46" data-search="S46 室内公区 室内光线 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/a3c3164710cf8528f805e9cca047ac96f3763c2b3148f95bba758c4582abe127.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S46画面"></div>
+        <div class="shot-body">
+            <header><b>S46</b><span class="scene">室内公区</span></header>
+            <div class="shot-time">03.55s–05.55s · 室内光线</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S47" data-search="S47 室内公区 室内光线 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/a5c4e11d5b6d726d09e13829a8d3398f188e5ea8d51dcdbda1ebe906a5233c3a.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S47画面"></div>
+        <div class="shot-body">
+            <header><b>S47</b><span class="scene">室内公区</span></header>
+            <div class="shot-time">00.00s–02.00s · 室内光线</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S49" data-search="S49 日常人物 白天 清晰度、稳定度和画面动作通过粗筛，已送语义打标">
+        <div class="picture"><img src="media/62c99c34b4c58c667447b3efd907260e4625682aac1749d6c8146c25aef92d8d.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S49画面"></div>
+        <div class="shot-body">
+            <header><b>S49</b><span class="scene">日常人物</span></header>
+            <div class="shot-time">00.61s–02.61s · 白天</div><p>清晰度、稳定度和画面动作通过粗筛，已送语义打标</p>
+        </div></article><article class="shot pool-shot" data-candidate="S51" data-search="S51 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/354800243213386a910587fb4edf6e7c2c8a8e51952c5b358b0811c690b0de94.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S51画面"></div>
+        <div class="shot-body">
+            <header><b>S51</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">02.50s–04.50s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S52" data-search="S52 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/abe1034aab5fe34ac9e923b8f483ab5e0e1d7d881492c85d8f394b4238859e1d.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S52画面"></div>
+        <div class="shot-body">
+            <header><b>S52</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">05.03s–07.03s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S54" data-search="S54 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/c4506f394876e0c1f9c2c04123ae4d8fa9bc96ec99d71b24f146460705b7140c.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S54画面"></div>
+        <div class="shot-body">
+            <header><b>S54</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">03.48s–05.48s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S55" data-search="S55 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/5b95570ec0f3e5ed86d87af6cdf35c6e46d198423271cc0306bc0e93f451adca.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S55画面"></div>
+        <div class="shot-body">
+            <header><b>S55</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">04.45s–06.45s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S56" data-search="S56 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/683a239aa651a07d11fe6f5dc16246550cc40e01abdbd37b517c20179d1cae47.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S56画面"></div>
+        <div class="shot-body">
+            <header><b>S56</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">02.00s–04.00s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S57" data-search="S57 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/ec908222c8f2195d602336f63ecee6b6e9c9db08558a745d6ca6ba7e56abb028.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S57画面"></div>
+        <div class="shot-body">
+            <header><b>S57</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">00.50s–02.50s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S58" data-search="S58 题材待核实 时间待核实 同簇已有画质更优的窗口（代表素材 S22）">
+        <div class="picture"><img src="media/600860c9f96c0aeb47a94d807cd55c488ab21b0a71ccd4b148813c85bcd57665.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S58画面"></div>
+        <div class="shot-body">
+            <header><b>S58</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">04.62s–06.62s · 时间待核实</div><p>同簇已有画质更优的窗口（代表素材 S22）</p>
+        </div></article><article class="shot pool-shot" data-candidate="S60" data-search="S60 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/40c8200b6004afd425e9b5836b0313e9192b28936a8cf6b71cb3c53db7bea025.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S60画面"></div>
+        <div class="shot-body">
+            <header><b>S60</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">00.00s–02.00s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S61" data-search="S61 题材待核实 时间待核实 同簇已有画质更优的窗口（代表素材 S46）">
+        <div class="picture"><img src="media/25e6388f44a274fb9fa6c3f38bce64e6f5a5e09359c23136e514c635106f4218.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S61画面"></div>
+        <div class="shot-body">
+            <header><b>S61</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">05.00s–07.00s · 时间待核实</div><p>同簇已有画质更优的窗口（代表素材 S46）</p>
+        </div></article><article class="shot pool-shot" data-candidate="S62" data-search="S62 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/9b8b84a95af14406039e9859eb7cdbfb56a3916095b86f810df7530fd1d3a089.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S62画面"></div>
+        <div class="shot-body">
+            <header><b>S62</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">00.00s–02.00s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S63" data-search="S63 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/d4c5e45637d13ea134d0ba08f1759395a66290dbb71db3930952a3034083ee83.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S63画面"></div>
+        <div class="shot-body">
+            <header><b>S63</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">02.45s–04.45s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S64" data-search="S64 题材待核实 时间待核实 同簇已有画质更优的窗口（代表素材 S51）">
+        <div class="picture"><img src="media/bd30086c2c877f6021c5cc884465057884cb5c445da9ad9ddadf8adb1688a29e.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S64画面"></div>
+        <div class="shot-body">
+            <header><b>S64</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">02.00s–04.00s · 时间待核实</div><p>同簇已有画质更优的窗口（代表素材 S51）</p>
+        </div></article><article class="shot pool-shot" data-candidate="S65" data-search="S65 题材待核实 时间待核实 质量筛通过，暂列语义打标候补">
+        <div class="picture"><img src="media/d04f53f3e075a1409e0b870ebf23b06c59c1bdc372190cfa9dfc1d5747685aec.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S65画面"></div>
+        <div class="shot-body">
+            <header><b>S65</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">05.03s–07.03s · 时间待核实</div><p>质量筛通过，暂列语义打标候补</p>
+        </div></article><article class="shot pool-shot" data-candidate="S66" data-search="S66 题材待核实 时间待核实 同簇已有画质更优的窗口（代表素材 S16）">
+        <div class="picture"><img src="media/c5ac4dbce6ed9f22c682ac5124b81ea74301d297f48c7b40eea98f164ff8de05.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S66画面"></div>
+        <div class="shot-body">
+            <header><b>S66</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">04.45s–06.45s · 时间待核实</div><p>同簇已有画质更优的窗口（代表素材 S16）</p>
+        </div></article></div></section><section class="pool-column rejected" data-pool-column="rejected">
+             <h3>质量或隐私淘汰<span data-pool-count>14</span></h3>
+             <div class="pool-grid"><article class="shot pool-shot" data-candidate="S02" data-search="S02 题材待核实 时间待核实 已确认原片倒置，永久排除">
+        <div class="picture"><div class="neutral" aria-label="暂无公开画面"><span>暂无公开画面</span></div></div>
+        <div class="shot-body">
+            <header><b>S02</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">时间窗待核实 · 时间待核实</div><p>已确认原片倒置，永久排除</p>
+        </div></article><article class="shot pool-shot" data-candidate="S09" data-search="S09   隐私或公开复核待定，画面已隐去。">
+        <div class="picture"><div class="neutral" aria-label="隐去敏感画面"><span>隐去敏感画面</span></div></div>
+        <div class="shot-body">
+            <header><b>S09</b></header>
+            <div class="shot-time">01.00s–03.00s</div><p>隐私或公开复核待定，画面已隐去。</p>
+        </div></article><article class="shot pool-shot" data-candidate="S11" data-search="S11 题材待核实 时间待核实 已确认原片倒置，永久排除">
+        <div class="picture"><div class="neutral" aria-label="暂无公开画面"><span>暂无公开画面</span></div></div>
+        <div class="shot-body">
+            <header><b>S11</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">时间窗待核实 · 时间待核实</div><p>已确认原片倒置，永久排除</p>
+        </div></article><article class="shot pool-shot" data-candidate="S19" data-search="S19 题材待核实 时间待核实 遮镜持续，找不到干净短窗">
+        <div class="picture"><img src="media/b5f27a1ca0fc420fc472d0c2c3a88ece3ba9baa05452170e5702da213393d961.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S19画面"></div>
+        <div class="shot-body">
+            <header><b>S19</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">时间窗待核实 · 时间待核实</div><p>遮镜持续，找不到干净短窗</p>
+        </div></article><article class="shot pool-shot" data-candidate="S28" data-search="S28 题材待核实 时间待核实 已确认原片倒置，永久排除">
+        <div class="picture"><div class="neutral" aria-label="暂无公开画面"><span>暂无公开画面</span></div></div>
+        <div class="shot-body">
+            <header><b>S28</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">时间窗待核实 · 时间待核实</div><p>已确认原片倒置，永久排除</p>
+        </div></article><article class="shot pool-shot" data-candidate="S31" data-search="S31 题材待核实 时间待核实 遮镜持续，找不到干净短窗">
+        <div class="picture"><img src="media/7e90a4f119ae9eba495ecf0cc1a734ff3d2de57658dc3c875f6d043df2dc73ee.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S31画面"></div>
+        <div class="shot-body">
+            <header><b>S31</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">时间窗待核实 · 时间待核实</div><p>遮镜持续，找不到干净短窗</p>
+        </div></article><article class="shot pool-shot" data-candidate="S32" data-search="S32 题材待核实 时间待核实 已确认原片倒置，永久排除">
+        <div class="picture"><div class="neutral" aria-label="暂无公开画面"><span>暂无公开画面</span></div></div>
+        <div class="shot-body">
+            <header><b>S32</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">时间窗待核实 · 时间待核实</div><p>已确认原片倒置，永久排除</p>
+        </div></article><article class="shot pool-shot" data-candidate="S34" data-search="S34 题材待核实 时间待核实 遮镜持续，找不到干净短窗">
+        <div class="picture"><img src="media/fed2d911f99b5653dabecf271c9e46d658bbf49ad7a0c79dd72fbc32cf691fbc.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S34画面"></div>
+        <div class="shot-body">
+            <header><b>S34</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">时间窗待核实 · 时间待核实</div><p>遮镜持续，找不到干净短窗</p>
+        </div></article><article class="shot pool-shot" data-candidate="S36" data-search="S36 题材待核实 时间待核实 已确认原片倒置，永久排除">
+        <div class="picture"><div class="neutral" aria-label="暂无公开画面"><span>暂无公开画面</span></div></div>
+        <div class="shot-body">
+            <header><b>S36</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">时间窗待核实 · 时间待核实</div><p>已确认原片倒置，永久排除</p>
+        </div></article><article class="shot pool-shot" data-candidate="S38" data-search="S38 题材待核实 时间待核实 遮镜持续，找不到干净短窗">
+        <div class="picture"><img src="media/ae104cb847a6caa99ed1b9978dc9c37f8f3996ac86b5ea5efca898ea64445c00.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S38画面"></div>
+        <div class="shot-body">
+            <header><b>S38</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">时间窗待核实 · 时间待核实</div><p>遮镜持续，找不到干净短窗</p>
+        </div></article><article class="shot pool-shot" data-candidate="S39" data-search="S39 题材待核实 时间待核实 已确认原片倒置，永久排除">
+        <div class="picture"><div class="neutral" aria-label="暂无公开画面"><span>暂无公开画面</span></div></div>
+        <div class="shot-body">
+            <header><b>S39</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">时间窗待核实 · 时间待核实</div><p>已确认原片倒置，永久排除</p>
+        </div></article><article class="shot pool-shot" data-candidate="S42" data-search="S42 题材待核实 时间待核实 已确认原片倒置，永久排除">
+        <div class="picture"><div class="neutral" aria-label="暂无公开画面"><span>暂无公开画面</span></div></div>
+        <div class="shot-body">
+            <header><b>S42</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">时间窗待核实 · 时间待核实</div><p>已确认原片倒置，永久排除</p>
+        </div></article><article class="shot pool-shot" data-candidate="S53" data-search="S53 题材待核实 时间待核实 已确认原片倒置，永久排除">
+        <div class="picture"><div class="neutral" aria-label="暂无公开画面"><span>暂无公开画面</span></div></div>
+        <div class="shot-body">
+            <header><b>S53</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">时间窗待核实 · 时间待核实</div><p>已确认原片倒置，永久排除</p>
+        </div></article><article class="shot pool-shot" data-candidate="S59" data-search="S59 题材待核实 时间待核实 遮镜持续，找不到干净短窗">
+        <div class="picture"><img src="media/5df520527a3deee69d398f3355909c6ed4d27a8ff93a250186a89a685e01a7db.jpg" loading="lazy" decoding="async" alt="日常逛街全量 S59画面"></div>
+        <div class="shot-body">
+            <header><b>S59</b><span class="scene">题材待核实</span></header>
+            <div class="shot-time">时间窗待核实 · 时间待核实</div><p>遮镜持续，找不到干净短窗</p>
+        </div></article></div></section></div>
+        </section></section>
+</main></body></html>
