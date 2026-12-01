@@ -2,6 +2,75 @@
   "schema": "vividlog.public-v2-preview/1",
   "clips": [
     {
+      "key": "e-dali",
+      "template": "chalk_live",
+      "group": "dali",
+      "slots": 4,
+      "duration": 8.7,
+      "frame_count": 261,
+      "source_sha256": "c43539ffb22eb1c6ac753190d735a0d91efb85f96aa4abd97ab7ea3af359b099",
+      "width": 1080,
+      "height": 1920,
+      "preview_sha256": "c43539ffb22eb1c6ac753190d735a0d91efb85f96aa4abd97ab7ea3af359b099",
+      "preview_bytes": 7352148,
+      "contact_sha256": "2e352dda4349f81c39efbfa8a2bd4b96a566e115ca4efcf052b3a0485443a3a3",
+      "score": "carefree",
+      "metrics": {
+        "privacy_hits": 0,
+        "back_view_slots": 0,
+        "same_subject_slots": 1,
+        "text_dominant_hero": 0,
+        "low_value_slots": 0,
+        "distinct_scenes": {
+          "selected": 3,
+          "available": 3
+        },
+        "hook_quality": true,
+        "face_or_text_cut": 0,
+        "headroom_violations": 0,
+        "font_fallback": 0,
+        "min_text_px": {
+          "title": 104,
+          "body": 48,
+          "metadata": "absent"
+        },
+        "safe_area_violations": 0,
+        "fabricated_metadata": 0,
+        "caption_lint": true,
+        "multi_window_ratio": 1.0,
+        "max_window_area": 0.49375,
+        "gray_area_ratio": 0.0,
+        "slot_color_spread": {
+          "lightness": 0.008,
+          "temperature": 0.0248
+        },
+        "has_outro": true,
+        "fps": 30,
+        "duplicate_frame_ratio": 0.0,
+        "h3_calls": 0,
+        "blur_pad_pixels": 0,
+        "max_anchor_jump_px": 0
+      },
+      "selected_roles": [
+        [
+          "S07",
+          "开场"
+        ],
+        [
+          "S02",
+          "正文"
+        ],
+        [
+          "S15",
+          "正文"
+        ],
+        [
+          "S17",
+          "背景"
+        ]
+      ]
+    },
+    {
       "key": "g-dali",
       "template": "color_folders",
       "group": "dali",
@@ -50,7 +119,21 @@
         "h3_calls": 0,
         "blur_pad_pixels": 0,
         "max_anchor_jump_px": 0
-      }
+      },
+      "selected_roles": [
+        [
+          "S07",
+          "开场"
+        ],
+        [
+          "S17",
+          "正文"
+        ],
+        [
+          "S02",
+          "正文"
+        ]
+      ]
     },
     {
       "key": "h-dali",
@@ -102,7 +185,92 @@
         "blur_pad_pixels": 0,
         "max_anchor_jump_px": 0,
         "portal_slots": 1
-      }
+      },
+      "selected_roles": [
+        [
+          "S07",
+          "开场"
+        ],
+        [
+          "S17",
+          "插画"
+        ],
+        [
+          "S12",
+          "正文"
+        ],
+        [
+          "S02",
+          "正文"
+        ]
+      ]
+    },
+    {
+      "key": "a-dali",
+      "template": "depth_layers",
+      "group": "dali",
+      "slots": 3,
+      "duration": 8.7,
+      "frame_count": 261,
+      "source_sha256": "44a25c6a6c9e1cf3e8a2e3dbada68a89466fab3bd763e78604e78e0052270224",
+      "width": 1080,
+      "height": 1920,
+      "preview_sha256": "44a25c6a6c9e1cf3e8a2e3dbada68a89466fab3bd763e78604e78e0052270224",
+      "preview_bytes": 7350123,
+      "contact_sha256": "d8f37758ff7e4b3dbeeaa019a5f3800260ebeafd3c1cfb77015bf580e2201087",
+      "score": "guzheng-city",
+      "metrics": {
+        "privacy_hits": 0,
+        "back_view_slots": 0,
+        "same_subject_slots": 1,
+        "text_dominant_hero": 0,
+        "low_value_slots": 0,
+        "distinct_scenes": {
+          "selected": 3,
+          "available": 4
+        },
+        "hook_quality": true,
+        "face_or_text_cut": 0,
+        "headroom_violations": 0,
+        "font_fallback": 0,
+        "min_text_px": {
+          "title": 104,
+          "body": 48,
+          "metadata": "absent"
+        },
+        "safe_area_violations": 0,
+        "fabricated_metadata": 0,
+        "caption_lint": true,
+        "multi_window_ratio": 1.0,
+        "max_window_area": 0.41728395061728396,
+        "gray_area_ratio": 0.0,
+        "slot_color_spread": {
+          "lightness": 0.0103,
+          "temperature": 0.0245
+        },
+        "has_outro": true,
+        "fps": 30,
+        "duplicate_frame_ratio": 0.0,
+        "h3_calls": 0,
+        "blur_pad_pixels": 0,
+        "max_anchor_jump_px": 0,
+        "ghost_hits": 0,
+        "portal_slots": 1
+      },
+      "selected_roles": [
+        [
+          "S07",
+          "开场"
+        ],
+        [
+          "S17",
+          "插画"
+        ],
+        [
+          "S15",
+          "正文"
+        ]
+      ]
     },
     {
       "key": "b-dali",
@@ -153,21 +321,37 @@
         "h3_calls": 0,
         "blur_pad_pixels": 0,
         "max_anchor_jump_px": 0
-      }
+      },
+      "selected_roles": [
+        [
+          "S07",
+          "开场"
+        ],
+        [
+          "S17",
+          "主画面"
+        ],
+        [
+          "S02",
+          "正文"
+        ],
+        [
+          "S12",
+          "正文"
+        ]
+      ]
     }
   ],
   "withheld": {
-    "e-dali": "人审发现取景或画面质量问题。",
     "e-zoo": "这一组合仍未取得可发布成片。",
     "e-outing": "这一组合仍未取得可发布成片。",
-    "f-dali": "人审发现取景或画面质量问题。",
+    "f-dali": "换格时大片空纸打断了多格接力。",
     "f-zoo": "这一组合仍未取得可发布成片。",
     "f-outing": "这一组合仍未取得可发布成片。",
     "g-zoo": "这一组合仍未取得可发布成片。",
     "g-outing": "这一组合仍未取得可发布成片。",
     "h-zoo": "这一组合仍未取得可发布成片。",
     "h-outing": "这一组合仍未取得可发布成片。",
-    "a-dali": "现有文案未通过事实与措辞核验。",
     "a-zoo": "这一组合仍未取得可发布成片。",
     "a-outing": "这一组合仍未取得可发布成片。",
     "b-zoo": "这一组合仍未取得可发布成片。",
