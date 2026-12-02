@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VividLog 六款时空与交互动态样片，含大理、动物园、逛街真实素材。">
+  <title>时空与交互创意实验室 · VividLog</title>
+  <link rel="stylesheet" href="lab.css"><script src="lab.js" defer></script>
+</head>
+<body>
+  <header class="shell masthead"><a href="../" class="brand">VividLog</a><a href="../xhs-top20-concepts/">静态概念</a><a href="#curation">选片记录</a></header>
+  <main>
+    <div class="shell lead">
+      <h1>当拼图<br><span>开始动起来。</span></h1>
+      <section class="introduction" aria-label="实验室入口">
+        <p>拖走一瞬间，翻开另一个空间。</p>
+        <nav id="jump" aria-label="浏览动态机制"></nav>
+        <button id="saved-only" type="button" aria-pressed="false">只看已选 <strong id="saved-count">0</strong></button>
+      </section>
+    </div>
+    <div id="reels" class="shell" aria-live="polite"></div>
+    <section id="curation" class="shell curation"><h2>逛街选片</h2><div id="story"></div></section>
+  </main>
+  <footer class="shell footer">
+    <p>配乐由 Kevin MacLeod 创作，成片按段落剪辑与混音。授权 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。</p>
+    <nav id="music" aria-label="配乐原始出处"></nav>
+  </footer>
+  <template id="mechanism-template">
+    <section class="mechanism">
+      <div class="mechanism-line"><div><p class="code"></p><h2></h2></div><button class="save" aria-pressed="false" type="button">选这款</button></div>
+      <p class="mechanism-copy"></p>
+      <div class="reels"></div>
+    </section>
+  </template>
+  <template id="film-template">
+    <article class="film">
+      <div class="stage"><video controls playsinline preload="metadata" loop></video></div>
+      <div class="film-info"><h3></h3><p class="spec"></p></div>
+      <figure>
+        <a class="steps-image" target="_blank" rel="noopener"><img loading="lazy" decoding="async" width="788" height="484"></a>
+        <figcaption class="steps"></figcaption>
+      </figure>
+      <p class="evidence"><a class="motion" target="_blank" rel="noopener">10fps 动作分解 ↗</a><a class="overview" target="_blank" rel="noopener">1fps 全片 ↗</a><a class="download" download>下载 MP4 ↓</a></p>
+    </article>
+  </template>
+</body>
+</html>
