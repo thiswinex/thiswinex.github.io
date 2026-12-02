@@ -251,10 +251,430 @@
           "overview": "films/P06/outing-30/1fps.jpg"
         }
       ]
+    },
+    {
+      "id": "P07",
+      "name": "跨格走秀 · 踩亮时间线",
+      "description": "一个实拍抠像越过不同时空。脚步经过的框由浅灰进入全彩续播。",
+      "steps": [
+        "灰阶等候",
+        "越框点亮",
+        "三窗齐播"
+      ],
+      "films": [
+        {
+          "id": "P07-dali",
+          "group_label": "大理",
+          "seconds": 11.0,
+          "video": "films/P07/dali/film.mp4",
+          "storyboard": "films/P07/dali/storyboard.jpg",
+          "poster": "films/P07/dali/poster.jpg",
+          "motion": "films/P07/dali/10fps.jpg",
+          "overview": "films/P07/dali/1fps.jpg"
+        },
+        {
+          "id": "P07-zoo",
+          "group_label": "动物园",
+          "seconds": 11.0,
+          "video": "films/P07/zoo/film.mp4",
+          "storyboard": "films/P07/zoo/storyboard.jpg",
+          "poster": "films/P07/zoo/poster.jpg",
+          "motion": "films/P07/zoo/10fps.jpg",
+          "overview": "films/P07/zoo/1fps.jpg"
+        },
+        {
+          "id": "P07-outing-30",
+          "group_label": "日常逛街",
+          "seconds": 11.0,
+          "video": "films/P07/outing-30/film.mp4",
+          "storyboard": "films/P07/outing-30/storyboard.jpg",
+          "poster": "films/P07/outing-30/poster.jpg",
+          "motion": "films/P07/outing-30/10fps.jpg",
+          "overview": "films/P07/outing-30/1fps.jpg"
+        }
+      ]
+    },
+    {
+      "id": "P08",
+      "name": "巨人手办 · 坐上风景",
+      "description": "真实主体在拼图上倚坐。前景与三个独立景窗以不同速度位移。",
+      "steps": [
+        "三窗景深",
+        "巨人弹入",
+        "双层视差"
+      ],
+      "films": [
+        {
+          "id": "P08-dali",
+          "group_label": "大理",
+          "seconds": 11.0,
+          "video": "films/P08/dali/film.mp4",
+          "storyboard": "films/P08/dali/storyboard.jpg",
+          "poster": "films/P08/dali/poster.jpg",
+          "motion": "films/P08/dali/10fps.jpg",
+          "overview": "films/P08/dali/1fps.jpg"
+        },
+        {
+          "id": "P08-zoo",
+          "group_label": "动物园",
+          "seconds": 11.0,
+          "video": "films/P08/zoo/film.mp4",
+          "storyboard": "films/P08/zoo/storyboard.jpg",
+          "poster": "films/P08/zoo/poster.jpg",
+          "motion": "films/P08/zoo/10fps.jpg",
+          "overview": "films/P08/zoo/1fps.jpg"
+        },
+        {
+          "id": "P08-outing-30",
+          "group_label": "日常逛街",
+          "seconds": 11.0,
+          "video": "films/P08/outing-30/film.mp4",
+          "storyboard": "films/P08/outing-30/storyboard.jpg",
+          "poster": "films/P08/outing-30/poster.jpg",
+          "motion": "films/P08/outing-30/10fps.jpg",
+          "overview": "films/P08/outing-30/1fps.jpg"
+        }
+      ]
+    },
+    {
+      "id": "P09",
+      "name": "群聊实况 · 双击爱心",
+      "description": "画窗逐条顶入对话，双击弹出爱心，让一条实况放大后再归位。",
+      "steps": [
+        "语音波形",
+        "双击放大",
+        "气泡同播"
+      ],
+      "films": [
+        {
+          "id": "P09-dali",
+          "group_label": "大理",
+          "seconds": 11.0,
+          "video": "films/P09/dali/film.mp4",
+          "storyboard": "films/P09/dali/storyboard.jpg",
+          "poster": "films/P09/dali/poster.jpg",
+          "motion": "films/P09/dali/10fps.jpg",
+          "overview": "films/P09/dali/1fps.jpg"
+        },
+        {
+          "id": "P09-zoo",
+          "group_label": "动物园",
+          "seconds": 11.0,
+          "video": "films/P09/zoo/film.mp4",
+          "storyboard": "films/P09/zoo/storyboard.jpg",
+          "poster": "films/P09/zoo/poster.jpg",
+          "motion": "films/P09/zoo/10fps.jpg",
+          "overview": "films/P09/zoo/1fps.jpg"
+        },
+        {
+          "id": "P09-outing-30",
+          "group_label": "日常逛街",
+          "seconds": 11.0,
+          "video": "films/P09/outing-30/film.mp4",
+          "storyboard": "films/P09/outing-30/storyboard.jpg",
+          "poster": "films/P09/outing-30/poster.jpg",
+          "motion": "films/P09/outing-30/10fps.jpg",
+          "overview": "films/P09/outing-30/1fps.jpg"
+        }
+      ]
+    },
+    {
+      "id": "P10",
+      "name": "自动对焦 · 吐相纸贴墙",
+      "description": "跟着人脸或主体锁定对焦框。快门打开时，相纸带着活画面飞出去。",
+      "steps": [
+        "取景追焦",
+        "快门吐纸",
+        "四张相纸铺开"
+      ],
+      "films": [
+        {
+          "id": "P10-dali",
+          "group_label": "大理",
+          "seconds": 11.0,
+          "video": "films/P10/dali/film.mp4",
+          "storyboard": "films/P10/dali/storyboard.jpg",
+          "poster": "films/P10/dali/poster.jpg",
+          "motion": "films/P10/dali/10fps.jpg",
+          "overview": "films/P10/dali/1fps.jpg"
+        },
+        {
+          "id": "P10-zoo",
+          "group_label": "动物园",
+          "seconds": 11.0,
+          "video": "films/P10/zoo/film.mp4",
+          "storyboard": "films/P10/zoo/storyboard.jpg",
+          "poster": "films/P10/zoo/poster.jpg",
+          "motion": "films/P10/zoo/10fps.jpg",
+          "overview": "films/P10/zoo/1fps.jpg"
+        },
+        {
+          "id": "P10-outing-30",
+          "group_label": "日常逛街",
+          "seconds": 11.0,
+          "video": "films/P10/outing-30/film.mp4",
+          "storyboard": "films/P10/outing-30/storyboard.jpg",
+          "poster": "films/P10/outing-30/poster.jpg",
+          "motion": "films/P10/outing-30/10fps.jpg",
+          "overview": "films/P10/outing-30/1fps.jpg"
+        }
+      ]
+    },
+    {
+      "id": "P11",
+      "name": "水彩手迹 · 擦出真身",
+      "description": "同一页水彩的四格依次显影成原片，湿润笔锋和纸边留在画面上。",
+      "steps": [
+        "完整水彩页",
+        "湿笔擦开",
+        "四路实拍"
+      ],
+      "films": [
+        {
+          "id": "P11-dali",
+          "group_label": "大理",
+          "seconds": 11.0,
+          "video": "films/P11/dali/film.mp4",
+          "storyboard": "films/P11/dali/storyboard.jpg",
+          "poster": "films/P11/dali/poster.jpg",
+          "motion": "films/P11/dali/10fps.jpg",
+          "overview": "films/P11/dali/1fps.jpg"
+        },
+        {
+          "id": "P11-zoo",
+          "group_label": "动物园",
+          "seconds": 11.0,
+          "video": "films/P11/zoo/film.mp4",
+          "storyboard": "films/P11/zoo/storyboard.jpg",
+          "poster": "films/P11/zoo/poster.jpg",
+          "motion": "films/P11/zoo/10fps.jpg",
+          "overview": "films/P11/zoo/1fps.jpg"
+        },
+        {
+          "id": "P11-outing-30",
+          "group_label": "日常逛街",
+          "seconds": 11.0,
+          "video": "films/P11/outing-30/film.mp4",
+          "storyboard": "films/P11/outing-30/storyboard.jpg",
+          "poster": "films/P11/outing-30/poster.jpg",
+          "motion": "films/P11/outing-30/10fps.jpg",
+          "overview": "films/P11/outing-30/1fps.jpg"
+        }
+      ]
+    },
+    {
+      "id": "P12",
+      "name": "时间碎片 · 错相洗牌",
+      "description": "一张实拍切成四个相差六帧的碎片，洗牌后变成四个现实地点。",
+      "steps": [
+        "同一时刻裂开",
+        "错相变阵",
+        "四景共现"
+      ],
+      "films": [
+        {
+          "id": "P12-dali",
+          "group_label": "大理",
+          "seconds": 11.0,
+          "video": "films/P12/dali/film.mp4",
+          "storyboard": "films/P12/dali/storyboard.jpg",
+          "poster": "films/P12/dali/poster.jpg",
+          "motion": "films/P12/dali/10fps.jpg",
+          "overview": "films/P12/dali/1fps.jpg"
+        },
+        {
+          "id": "P12-zoo",
+          "group_label": "动物园",
+          "seconds": 11.0,
+          "video": "films/P12/zoo/film.mp4",
+          "storyboard": "films/P12/zoo/storyboard.jpg",
+          "poster": "films/P12/zoo/poster.jpg",
+          "motion": "films/P12/zoo/10fps.jpg",
+          "overview": "films/P12/zoo/1fps.jpg"
+        },
+        {
+          "id": "P12-outing-30",
+          "group_label": "日常逛街",
+          "seconds": 11.0,
+          "video": "films/P12/outing-30/film.mp4",
+          "storyboard": "films/P12/outing-30/storyboard.jpg",
+          "poster": "films/P12/outing-30/poster.jpg",
+          "motion": "films/P12/outing-30/10fps.jpg",
+          "overview": "films/P12/outing-30/1fps.jpg"
+        }
+      ]
+    },
+    {
+      "id": "P13",
+      "name": "倒带磁带 · 从结局回去",
+      "description": "从收尾高光开始，转动卷盘，四章倒回起点再同时正向播放。",
+      "steps": [
+        "先看结尾",
+        "倒带回溯",
+        "四窗正播"
+      ],
+      "films": [
+        {
+          "id": "P13-dali",
+          "group_label": "大理",
+          "seconds": 11.0,
+          "video": "films/P13/dali/film.mp4",
+          "storyboard": "films/P13/dali/storyboard.jpg",
+          "poster": "films/P13/dali/poster.jpg",
+          "motion": "films/P13/dali/10fps.jpg",
+          "overview": "films/P13/dali/1fps.jpg"
+        },
+        {
+          "id": "P13-zoo",
+          "group_label": "动物园",
+          "seconds": 11.0,
+          "video": "films/P13/zoo/film.mp4",
+          "storyboard": "films/P13/zoo/storyboard.jpg",
+          "poster": "films/P13/zoo/poster.jpg",
+          "motion": "films/P13/zoo/10fps.jpg",
+          "overview": "films/P13/zoo/1fps.jpg"
+        },
+        {
+          "id": "P13-outing-30",
+          "group_label": "日常逛街",
+          "seconds": 11.0,
+          "video": "films/P13/outing-30/film.mp4",
+          "storyboard": "films/P13/outing-30/storyboard.jpg",
+          "poster": "films/P13/outing-30/poster.jpg",
+          "motion": "films/P13/outing-30/10fps.jpg",
+          "overview": "films/P13/outing-30/1fps.jpg"
+        }
+      ]
+    },
+    {
+      "id": "P14",
+      "name": "立体走马灯 · 环绕相柱",
+      "description": "四窗按空间远近转动、显隐，一圈后同时从展台脱开平铺。",
+      "steps": [
+        "相柱正面",
+        "转出侧面",
+        "脱钩平铺"
+      ],
+      "films": [
+        {
+          "id": "P14-dali",
+          "group_label": "大理",
+          "seconds": 11.0,
+          "video": "films/P14/dali/film.mp4",
+          "storyboard": "films/P14/dali/storyboard.jpg",
+          "poster": "films/P14/dali/poster.jpg",
+          "motion": "films/P14/dali/10fps.jpg",
+          "overview": "films/P14/dali/1fps.jpg"
+        },
+        {
+          "id": "P14-zoo",
+          "group_label": "动物园",
+          "seconds": 11.0,
+          "video": "films/P14/zoo/film.mp4",
+          "storyboard": "films/P14/zoo/storyboard.jpg",
+          "poster": "films/P14/zoo/poster.jpg",
+          "motion": "films/P14/zoo/10fps.jpg",
+          "overview": "films/P14/zoo/1fps.jpg"
+        },
+        {
+          "id": "P14-outing-30",
+          "group_label": "日常逛街",
+          "seconds": 11.0,
+          "video": "films/P14/outing-30/film.mp4",
+          "storyboard": "films/P14/outing-30/storyboard.jpg",
+          "poster": "films/P14/outing-30/poster.jpg",
+          "motion": "films/P14/outing-30/10fps.jpg",
+          "overview": "films/P14/outing-30/1fps.jpg"
+        }
+      ]
+    },
+    {
+      "id": "P15",
+      "name": "光圈传送门 · 钻进下一段",
+      "description": "正在播的下一段藏在圆窗内。穿过去后，上一段停进实况索引栏。",
+      "steps": [
+        "开窗见下一段",
+        "钻入并停靠",
+        "四段时空汇合"
+      ],
+      "films": [
+        {
+          "id": "P15-dali",
+          "group_label": "大理",
+          "seconds": 11.0,
+          "video": "films/P15/dali/film.mp4",
+          "storyboard": "films/P15/dali/storyboard.jpg",
+          "poster": "films/P15/dali/poster.jpg",
+          "motion": "films/P15/dali/10fps.jpg",
+          "overview": "films/P15/dali/1fps.jpg"
+        },
+        {
+          "id": "P15-zoo",
+          "group_label": "动物园",
+          "seconds": 11.0,
+          "video": "films/P15/zoo/film.mp4",
+          "storyboard": "films/P15/zoo/storyboard.jpg",
+          "poster": "films/P15/zoo/poster.jpg",
+          "motion": "films/P15/zoo/10fps.jpg",
+          "overview": "films/P15/zoo/1fps.jpg"
+        },
+        {
+          "id": "P15-outing-30",
+          "group_label": "日常逛街",
+          "seconds": 11.0,
+          "video": "films/P15/outing-30/film.mp4",
+          "storyboard": "films/P15/outing-30/storyboard.jpg",
+          "poster": "films/P15/outing-30/poster.jpg",
+          "motion": "films/P15/outing-30/10fps.jpg",
+          "overview": "films/P15/outing-30/1fps.jpg"
+        }
+      ]
+    },
+    {
+      "id": "P16",
+      "name": "魔术牌扇 · 抽牌置顶",
+      "description": "四牌展开、逐张抬起，再向四角飞开。每张相牌的时间保持独立。",
+      "steps": [
+        "四牌成扇",
+        "置顶抬升",
+        "飞牌铺桌"
+      ],
+      "films": [
+        {
+          "id": "P16-dali",
+          "group_label": "大理",
+          "seconds": 11.0,
+          "video": "films/P16/dali/film.mp4",
+          "storyboard": "films/P16/dali/storyboard.jpg",
+          "poster": "films/P16/dali/poster.jpg",
+          "motion": "films/P16/dali/10fps.jpg",
+          "overview": "films/P16/dali/1fps.jpg"
+        },
+        {
+          "id": "P16-zoo",
+          "group_label": "动物园",
+          "seconds": 11.0,
+          "video": "films/P16/zoo/film.mp4",
+          "storyboard": "films/P16/zoo/storyboard.jpg",
+          "poster": "films/P16/zoo/poster.jpg",
+          "motion": "films/P16/zoo/10fps.jpg",
+          "overview": "films/P16/zoo/1fps.jpg"
+        },
+        {
+          "id": "P16-outing-30",
+          "group_label": "日常逛街",
+          "seconds": 11.0,
+          "video": "films/P16/outing-30/film.mp4",
+          "storyboard": "films/P16/outing-30/storyboard.jpg",
+          "poster": "films/P16/outing-30/poster.jpg",
+          "motion": "films/P16/outing-30/10fps.jpg",
+          "overview": "films/P16/outing-30/1fps.jpg"
+        }
+      ]
     }
   ],
   "curation": {
-    "note": "S48 在粗筛阶段淘汰。压在画面底边的残缺小人和大面积窗格进入专门质量门。以下使用本次重跑的故事序列。样片采用同组内通过文书检查的原始短窗。",
+    "note": "S48 和 S59 已从新版质量筛查淘汰。逛街样片使用通过文书检查的干净原始短窗。",
     "story": [
       {
         "requested": 4,

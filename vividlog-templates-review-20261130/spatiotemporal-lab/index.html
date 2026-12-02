@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="VividLog 六款时空与交互动态样片，含大理、动物园、逛街真实素材。">
+  <meta name="description" content="浏览 VividLog 的 16 款时空与交互机制、48 条动态样片，从大理、动物园和逛街素材中挑选收藏。">
   <title>时空与交互创意实验室 · VividLog</title>
   <link rel="stylesheet" href="lab.css"><script src="lab.js" defer></script>
 </head>
@@ -13,11 +13,18 @@
       <h1>当拼图<br><span>开始动起来。</span></h1>
       <section class="introduction" aria-label="实验室入口">
         <p>拖走一瞬间，翻开另一个空间。</p>
-        <nav id="jump" aria-label="浏览动态机制"></nav>
-        <button id="saved-only" type="button" aria-pressed="false">只看已选 <strong id="saved-count">0</strong></button>
       </section>
     </div>
-    <div id="reels" class="shell" aria-live="polite"></div>
+    <section class="shell gallery-nav" aria-label="挑选样片">
+      <div class="gallery-controls">
+        <div id="filters" class="filters" role="group" aria-label="按机制类型筛选"></div>
+        <button id="saved-only" class="saved-only" type="button" aria-pressed="false" aria-controls="reels">只看已选 <strong id="saved-count">0</strong></button>
+      </div>
+      <nav id="jump" aria-label="快速跳转到机制"></nav>
+      <p id="result-count" class="result-count" role="status"></p>
+    </section>
+    <p id="no-results" class="shell no-results" hidden>当前筛选没有已选机制。</p>
+    <div id="reels" class="shell"></div>
     <section id="curation" class="shell curation"><h2>逛街选片</h2><div id="story"></div></section>
   </main>
   <footer class="shell footer">
@@ -33,7 +40,7 @@
   </template>
   <template id="film-template">
     <article class="film">
-      <div class="stage"><video controls playsinline preload="metadata" loop></video></div>
+      <div class="stage"><video controls playsinline preload="none" loop></video></div>
       <div class="film-info"><h3></h3><p class="spec"></p></div>
       <figure>
         <a class="steps-image" target="_blank" rel="noopener"><img loading="lazy" decoding="async" width="788" height="484"></a>
