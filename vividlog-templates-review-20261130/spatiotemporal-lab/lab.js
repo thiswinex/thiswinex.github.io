@@ -57,7 +57,7 @@ function revealMechanism(id){
   update();
   panel.scrollIntoView();
 }
-function filmCard(film,spec){
+function filmCard(film,spec,review){
   const card=arc('#film-template');
   card.dataset.film=film.id;
   const player=q('video',card);
@@ -74,18 +74,29 @@ function filmCard(film,spec){
   q('img',figure).src=film.storyboard;
   q('img',figure).alt=spec.steps.join('、');
   for(const [i,step] of spec.steps.entries()) q('.steps',card).append(text('span',`${i+1} ${step}`));
+  const note=review?.films[film.id];
+  if(note){
+    const element=q('.film-review',card);
+    element.textContent=note;
+    element.hidden=false;
+  }
   q('.motion',card).href=film.motion;
   q('.overview',card).href=film.overview;
   q('.download',card).href=film.video;
   return card;
 }
-function mechanismCard(spec){
+function mechanismCard(spec,review){
   const panel=arc('#mechanism-template');
   panel.dataset.mechanism=spec.id;panel.id=spec.id;
   q('.code',panel).textContent=spec.id;
   q('h2',panel).textContent=spec.name;
   q('.mechanism-copy',panel).textContent=spec.description;
-  q('.reels',panel).append(...spec.films.map(film=>filmCard(film,spec)));
+  if(review){
+    const element=q('.mechanism-review',panel);
+    element.textContent=review.summary;
+    element.hidden=false;
+  }
+  q('.reels',panel).append(...spec.films.map(film=>filmCard(film,spec,review)));
   q('.save',panel).onclick=()=>{
     if(saved.has(spec.id)) saved.delete(spec.id);else saved.add(spec.id);
     try {localStorage.setItem(key,JSON.stringify([...saved]));} catch {}
@@ -93,9 +104,43 @@ function mechanismCard(spec){
   };
   return panel;
 }
+function showReview(data,mechanisms){
+  if(!data?.reviews)return;
+  const section=q('#review');
+  const mode=q('#review-sort',section);
+  q('#review-method',section).textContent=data.method;
+  q('#review-weights',section).textContent=data.weights;
+  q('#review-recommendation',section).textContent=data.recommendation;
+  const score=(review,key)=>key==='combined'
+    ? Math.round(40*review.idea+60*review.execution)/100
+    : review[key];
+  function rank(){
+    const chosen=mode.value;
+    const records=mechanisms
+      .filter(spec=>data.reviews[spec.id])
+      .map(spec=>({spec,review:data.reviews[spec.id]}))
+      .sort((a,b)=>score(b.review,chosen)-score(a.review,chosen)||b.review.execution-a.review.execution);
+    const items=records.map(({spec,review})=>{
+      const item=text('li','');
+      item.dataset.reviewMechanism=spec.id;
+      const link=anchor(`${spec.id} · ${spec.name}`,`#${spec.id}`);
+      link.onclick=event=>{
+        if(!event.metaKey&&!event.ctrlKey&&!event.shiftKey&&!event.altKey)revealMechanism(spec.id);
+      };
+      item.append(link,text('span',`综合 ${score(review,'combined').toFixed(2)} · 创意 ${review.idea.toFixed(1)} · 完成度 ${review.execution.toFixed(1)}`));
+      return item;
+    });
+    q('#review-ranking',section).replaceChildren(...items);
+  }
+  mode.addEventListener('change',rank);
+  rank();
+  section.hidden=false;
+}
 async function display(){
   const response=await fetch('lab-data.json');if(!response.ok)throw new Error('gallery data unavailable');
   const data=await response.json();
+  const review=await fetch('review.json?v=20261202')
+    .then(result=>result.ok?result.json():null).catch(()=>null);
   for(const type of types){
     const count=type.mechanisms
       ?data.mechanisms.filter(spec=>type.mechanisms.includes(spec.id)).length
@@ -113,7 +158,7 @@ async function display(){
       if(!event.metaKey&&!event.ctrlKey&&!event.shiftKey&&!event.altKey)revealMechanism(spec.id);
     };
     q('#jump').append(jump);
-    q('#reels').append(mechanismCard(spec));
+    q('#reels').append(mechanismCard(spec,review?.reviews?.[spec.id]));
   }
   q('#saved-only').onclick=({currentTarget})=>{
     currentTarget.setAttribute('aria-pressed',currentTarget.getAttribute('aria-pressed')!=='true');update();
@@ -125,6 +170,7 @@ async function display(){
   }
   q('#story').append(text('p',data.curation.note),list);
   for(const score of data.music) q('#music').append(anchor(score.title,score.source_url));
+  showReview(review,data.mechanisms);
   update();
   if(location.hash)revealMechanism(location.hash.slice(1));
   window.addEventListener('hashchange',()=>revealMechanism(location.hash.slice(1)));

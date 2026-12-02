@@ -4,10 +4,10 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="浏览 VividLog 的 16 款时空与交互机制、48 条动态样片，从大理、动物园和逛街素材中挑选收藏。">
   <title>时空与交互创意实验室 · VividLog</title>
-  <link rel="stylesheet" href="lab.css"><script src="lab.js" defer></script>
+  <link rel="stylesheet" href="lab.css?v=20261202-review"><script src="lab.js?v=20261202-review" defer></script>
 </head>
 <body>
-  <header class="shell masthead"><a href="../" class="brand">VividLog</a><a href="../xhs-top20-concepts/">静态概念</a><a href="#curation">选片记录</a></header>
+  <header class="shell masthead"><a href="../" class="brand">VividLog</a><a href="../xhs-top20-concepts/">静态概念</a><a href="#review">动效评审</a><a href="#curation">选片记录</a></header>
   <main>
     <div class="shell lead">
       <h1>当拼图<br><span>开始动起来。</span></h1>
@@ -15,6 +15,20 @@
         <p>拖走一瞬间，翻开另一个空间。</p>
       </section>
     </div>
+    <section id="review" class="shell curation review" hidden>
+      <h2>16 款动效评审</h2>
+      <p id="review-method"></p>
+      <p><strong id="review-recommendation"></strong></p>
+      <details open>
+        <summary>创意与完成度排名</summary>
+        <div class="review-controls">
+          <label for="review-sort">排序方式</label>
+          <select id="review-sort"><option value="combined">综合</option><option value="idea">创意</option><option value="execution">完成度</option></select>
+          <span id="review-weights"></span>
+        </div>
+        <ol id="review-ranking"></ol>
+      </details>
+    </section>
     <section class="shell gallery-nav" aria-label="挑选样片">
       <div class="gallery-controls">
         <div id="filters" class="filters" role="group" aria-label="按机制类型筛选"></div>
@@ -35,6 +49,7 @@
     <section class="mechanism">
       <div class="mechanism-line"><div><p class="code"></p><h2></h2></div><button class="save" aria-pressed="false" type="button">选这款</button></div>
       <p class="mechanism-copy"></p>
+      <p class="mechanism-review" hidden></p>
       <div class="reels"></div>
     </section>
   </template>
@@ -46,6 +61,7 @@
         <a class="steps-image" target="_blank" rel="noopener"><img loading="lazy" decoding="async" width="788" height="484"></a>
         <figcaption class="steps"></figcaption>
       </figure>
+      <p class="film-review" hidden></p>
       <p class="evidence"><a class="motion" target="_blank" rel="noopener">10fps 动作分解 ↗</a><a class="overview" target="_blank" rel="noopener">1fps 全片 ↗</a><a class="download" download>下载 MP4 ↓</a></p>
     </article>
   </template>
