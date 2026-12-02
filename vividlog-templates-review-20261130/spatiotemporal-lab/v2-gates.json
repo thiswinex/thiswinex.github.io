@@ -1,0 +1,2892 @@
+{
+  "version": "SpatiotemporalGateV2",
+  "passed_films": 48,
+  "cases": {
+    "P01-dali": {
+      "sha256_v1": "1b0d7453f7969af90abf7770db7213bcf0831d3d408d8362da6e6d05578a4274",
+      "sha256_v2": "5240288244b44c4196fd00b526e2c18b56447892276658cece7346b43fc8399c",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.33594,
+          "live_first_frame_fraction": 0.33594,
+          "first_second_live_peak_fraction": 0.33594,
+          "samples": {
+            "0": 0.33594,
+            "1": 0.33594,
+            "2": 0.33594,
+            "3": 0.33594,
+            "4": 0.33594,
+            "5": 0.33594,
+            "6": 0.33594,
+            "7": 0.33594,
+            "8": 0.33594,
+            "9": 0.33594,
+            "10": 0.33594,
+            "11": 0.33594,
+            "12": 0.33594,
+            "13": 0.33594,
+            "14": 0.33594,
+            "15": 0.33594
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "pass",
+          "focal_height_fraction": 0.42421875
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 245,
+          "stable_frames": 70,
+          "stable_seconds": 2.3333,
+          "visible_window_count": 4,
+          "area_ratio": 5.46617,
+          "leader_area_share": 0.64565,
+          "gain_separation": 0.2,
+          "canvas_video_fraction": 0.52032,
+          "true_peak_dbtp": -3.3,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "pass",
+          "max_iou": 0.0,
+          "checked_frames": 128
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "1b0d7453f7969af90abf7770db7213bcf0831d3d408d8362da6e6d05578a4274",
+          "new_sha256": "5240288244b44c4196fd00b526e2c18b56447892276658cece7346b43fc8399c",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P01-zoo": {
+      "sha256_v1": "c938e9edcfc6aad3d72e92feaa0a2b7ba3068198348c8c0992fd2d3c5a05694b",
+      "sha256_v2": "5ba33056a10581e087028d8884341a4c5e6ea89b0cafbafbc1fc52bc8c953916",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.33594,
+          "live_first_frame_fraction": 0.33594,
+          "first_second_live_peak_fraction": 0.33594,
+          "samples": {
+            "0": 0.33594,
+            "1": 0.33594,
+            "2": 0.33594,
+            "3": 0.33594,
+            "4": 0.33594,
+            "5": 0.33594,
+            "6": 0.33594,
+            "7": 0.33594,
+            "8": 0.33594,
+            "9": 0.33594,
+            "10": 0.33594,
+            "11": 0.33594,
+            "12": 0.33594,
+            "13": 0.33594,
+            "14": 0.33594,
+            "15": 0.33594
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "pass",
+          "focal_height_fraction": 0.3203125
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 245,
+          "stable_frames": 70,
+          "stable_seconds": 2.3333,
+          "visible_window_count": 4,
+          "area_ratio": 5.46617,
+          "leader_area_share": 0.64565,
+          "gain_separation": 0.2,
+          "canvas_video_fraction": 0.52032,
+          "true_peak_dbtp": -3.3,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "pass",
+          "max_iou": 0.0,
+          "checked_frames": 140
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "c938e9edcfc6aad3d72e92feaa0a2b7ba3068198348c8c0992fd2d3c5a05694b",
+          "new_sha256": "5ba33056a10581e087028d8884341a4c5e6ea89b0cafbafbc1fc52bc8c953916",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P01-outing-30": {
+      "sha256_v1": "ccd9a395a3fa6ae68e6b6e4d61cfaa7b37af4502293a03c2117062d288a1a0cd",
+      "sha256_v2": "eefe4d9b5b8bea429246619cd1e7e35745cf2c016a3128b21e0c2a128f652177",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.33594,
+          "live_first_frame_fraction": 0.33594,
+          "first_second_live_peak_fraction": 0.33594,
+          "samples": {
+            "0": 0.33594,
+            "1": 0.33594,
+            "2": 0.33594,
+            "3": 0.33594,
+            "4": 0.33594,
+            "5": 0.33594,
+            "6": 0.33594,
+            "7": 0.33594,
+            "8": 0.33594,
+            "9": 0.33594,
+            "10": 0.33594,
+            "11": 0.33594,
+            "12": 0.33594,
+            "13": 0.33594,
+            "14": 0.33594,
+            "15": 0.33594
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "pass",
+          "focal_height_fraction": 0.33515625
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 245,
+          "stable_frames": 70,
+          "stable_seconds": 2.3333,
+          "visible_window_count": 4,
+          "area_ratio": 5.46617,
+          "leader_area_share": 0.64565,
+          "gain_separation": 0.2,
+          "canvas_video_fraction": 0.52032,
+          "true_peak_dbtp": -3.3,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "pass",
+          "max_iou": 0.0,
+          "checked_frames": 140
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "ccd9a395a3fa6ae68e6b6e4d61cfaa7b37af4502293a03c2117062d288a1a0cd",
+          "new_sha256": "eefe4d9b5b8bea429246619cd1e7e35745cf2c016a3128b21e0c2a128f652177",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P02-dali": {
+      "sha256_v1": "9efcdb120c00190fcd856de7e10752378e15d63fcf503ba612f9a3167258ba22",
+      "sha256_v2": "89f6ec4d2bd3f5bfe1dec241f4c4c3a7bd50372677cd08bbda7c400fdb8a3f36",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.25825,
+          "live_first_frame_fraction": 0.25825,
+          "first_second_live_peak_fraction": 0.25825,
+          "samples": {
+            "0": 0.25825,
+            "1": 0.25825,
+            "2": 0.25825,
+            "3": 0.25825,
+            "4": 0.25825,
+            "5": 0.25825,
+            "6": 0.25825,
+            "7": 0.25825,
+            "8": 0.25825,
+            "9": 0.25825,
+            "10": 0.25825,
+            "11": 0.25825,
+            "12": 0.25825,
+            "13": 0.25825,
+            "14": 0.25825,
+            "15": 0.25825
+          }
+        },
+        "causal_trigger_order": {
+          "status": "pass",
+          "freeze_frame": 20,
+          "peel_frame": 32,
+          "hold_seconds": 0.4
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 269,
+          "stable_frames": 46,
+          "stable_seconds": 1.5333,
+          "visible_window_count": 4,
+          "area_ratio": 4.54067,
+          "leader_area_share": 0.67288,
+          "gain_separation": 0.18,
+          "canvas_video_fraction": 0.3838,
+          "true_peak_dbtp": -3.2,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "9efcdb120c00190fcd856de7e10752378e15d63fcf503ba612f9a3167258ba22",
+          "new_sha256": "89f6ec4d2bd3f5bfe1dec241f4c4c3a7bd50372677cd08bbda7c400fdb8a3f36",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P02-zoo": {
+      "sha256_v1": "0711e5e1591cfbb3773841b3cc2736aab3757fd55397c51cc59c25d5873ad4fa",
+      "sha256_v2": "5021fccd9201881fb643f8b75d9e69bd504fe50b84e8efb0fc95164ba3b03f49",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.25825,
+          "live_first_frame_fraction": 0.25825,
+          "first_second_live_peak_fraction": 0.25825,
+          "samples": {
+            "0": 0.25825,
+            "1": 0.25825,
+            "2": 0.25825,
+            "3": 0.25825,
+            "4": 0.25825,
+            "5": 0.25825,
+            "6": 0.25825,
+            "7": 0.25825,
+            "8": 0.25825,
+            "9": 0.25825,
+            "10": 0.25825,
+            "11": 0.25825,
+            "12": 0.25825,
+            "13": 0.25825,
+            "14": 0.25825,
+            "15": 0.25825
+          }
+        },
+        "causal_trigger_order": {
+          "status": "pass",
+          "freeze_frame": 20,
+          "peel_frame": 31,
+          "hold_seconds": 0.3667
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 269,
+          "stable_frames": 46,
+          "stable_seconds": 1.5333,
+          "visible_window_count": 4,
+          "area_ratio": 9.37097,
+          "leader_area_share": 0.76282,
+          "gain_separation": 0.18,
+          "canvas_video_fraction": 0.33855,
+          "true_peak_dbtp": -3.2,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "0711e5e1591cfbb3773841b3cc2736aab3757fd55397c51cc59c25d5873ad4fa",
+          "new_sha256": "5021fccd9201881fb643f8b75d9e69bd504fe50b84e8efb0fc95164ba3b03f49",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P02-outing-30": {
+      "sha256_v1": "11208837f02debcfdb1940a964e03291772bda3fcc550acda220def924e2f250",
+      "sha256_v2": "9ebb331fabc67add9244295f096557195ad9e5586badc7397c9d15dfbf4c1756",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.25825,
+          "live_first_frame_fraction": 0.25825,
+          "first_second_live_peak_fraction": 0.25825,
+          "samples": {
+            "0": 0.25825,
+            "1": 0.25825,
+            "2": 0.25825,
+            "3": 0.25825,
+            "4": 0.25825,
+            "5": 0.25825,
+            "6": 0.25825,
+            "7": 0.25825,
+            "8": 0.25825,
+            "9": 0.25825,
+            "10": 0.25825,
+            "11": 0.25825,
+            "12": 0.25825,
+            "13": 0.25825,
+            "14": 0.25825,
+            "15": 0.25825
+          }
+        },
+        "causal_trigger_order": {
+          "status": "pass",
+          "freeze_frame": 20,
+          "peel_frame": 31,
+          "hold_seconds": 0.3667
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 269,
+          "stable_frames": 46,
+          "stable_seconds": 1.5333,
+          "visible_window_count": 4,
+          "area_ratio": 9.39984,
+          "leader_area_share": 0.79387,
+          "gain_separation": 0.18,
+          "canvas_video_fraction": 0.32531,
+          "true_peak_dbtp": -3.2,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "11208837f02debcfdb1940a964e03291772bda3fcc550acda220def924e2f250",
+          "new_sha256": "9ebb331fabc67add9244295f096557195ad9e5586badc7397c9d15dfbf4c1756",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P03-dali": {
+      "sha256_v1": "a9e41cdb7d82b6c372951c5a97b13beda52594cdd3c7762c5e696e5583f211e8",
+      "sha256_v2": "89440b73f6b691cf5b2d8fc5a84c6cbfefc7cf747466c3e5d429ed273c4c1fd9",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.73234,
+          "live_first_frame_fraction": 0.73234,
+          "first_second_live_peak_fraction": 0.73234,
+          "samples": {
+            "0": 0.73234,
+            "1": 0.73234,
+            "2": 0.73234,
+            "3": 0.73234,
+            "4": 0.73234,
+            "5": 0.73234,
+            "6": 0.73234,
+            "7": 0.73234,
+            "8": 0.73234,
+            "9": 0.73234,
+            "10": 0.73234,
+            "11": 0.73234,
+            "12": 0.73234,
+            "13": 0.73234,
+            "14": 0.73234,
+            "15": 0.73234
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 298,
+          "stable_frames": 42,
+          "stable_seconds": 1.4,
+          "visible_window_count": 4,
+          "area_ratio": 1.0,
+          "leader_area_share": 0.25,
+          "gain_separation": 0.22,
+          "canvas_video_fraction": 0.72193,
+          "true_peak_dbtp": -3.1,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "a9e41cdb7d82b6c372951c5a97b13beda52594cdd3c7762c5e696e5583f211e8",
+          "new_sha256": "89440b73f6b691cf5b2d8fc5a84c6cbfefc7cf747466c3e5d429ed273c4c1fd9",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P03-zoo": {
+      "sha256_v1": "202090d5745a5b96a4176c200aa59d6ce6ccd9028c5024236158d898161aac85",
+      "sha256_v2": "8d43fa869d4168fa4f976016d0aef4ad66c1bed1243efd5c0689b656b13a28f5",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.73234,
+          "live_first_frame_fraction": 0.73234,
+          "first_second_live_peak_fraction": 0.73234,
+          "samples": {
+            "0": 0.73234,
+            "1": 0.73234,
+            "2": 0.73234,
+            "3": 0.73234,
+            "4": 0.73234,
+            "5": 0.73234,
+            "6": 0.73234,
+            "7": 0.73234,
+            "8": 0.73234,
+            "9": 0.73234,
+            "10": 0.73234,
+            "11": 0.73234,
+            "12": 0.73234,
+            "13": 0.73234,
+            "14": 0.73234,
+            "15": 0.73234
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 298,
+          "stable_frames": 42,
+          "stable_seconds": 1.4,
+          "visible_window_count": 4,
+          "area_ratio": 1.0,
+          "leader_area_share": 0.25,
+          "gain_separation": 0.22,
+          "canvas_video_fraction": 0.72193,
+          "true_peak_dbtp": -3.1,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "202090d5745a5b96a4176c200aa59d6ce6ccd9028c5024236158d898161aac85",
+          "new_sha256": "8d43fa869d4168fa4f976016d0aef4ad66c1bed1243efd5c0689b656b13a28f5",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P03-outing-30": {
+      "sha256_v1": "2733ba85a46eb9032f6593dd49e7e5ad730710fc9dd6e50cebb045701440a85d",
+      "sha256_v2": "044c56cd78f527b17944ac9c272721ba15a2c232e926c41a074f055154132487",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.73234,
+          "live_first_frame_fraction": 0.73234,
+          "first_second_live_peak_fraction": 0.73234,
+          "samples": {
+            "0": 0.73234,
+            "1": 0.73234,
+            "2": 0.73234,
+            "3": 0.73234,
+            "4": 0.73234,
+            "5": 0.73234,
+            "6": 0.73234,
+            "7": 0.73234,
+            "8": 0.73234,
+            "9": 0.73234,
+            "10": 0.73234,
+            "11": 0.73234,
+            "12": 0.73234,
+            "13": 0.73234,
+            "14": 0.73234,
+            "15": 0.73234
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 298,
+          "stable_frames": 42,
+          "stable_seconds": 1.4,
+          "visible_window_count": 4,
+          "area_ratio": 1.0,
+          "leader_area_share": 0.25,
+          "gain_separation": 0.22,
+          "canvas_video_fraction": 0.72193,
+          "true_peak_dbtp": -3.1,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "2733ba85a46eb9032f6593dd49e7e5ad730710fc9dd6e50cebb045701440a85d",
+          "new_sha256": "044c56cd78f527b17944ac9c272721ba15a2c232e926c41a074f055154132487",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P04-dali": {
+      "sha256_v1": "535c1aeac3e3e0e60dc9d4930a0a887f4fce20ac1b7b0cf6b0511500bb8fdb19",
+      "sha256_v2": "57fd0230a13601682fbc8ded800fc0d9e96edf3938c6c3a838df02a86e360d55",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 1.0,
+          "live_first_frame_fraction": 0.98851,
+          "first_second_live_peak_fraction": 1.0,
+          "samples": {
+            "0": 0.98851,
+            "5": 0.99826,
+            "10": 0.99954,
+            "15": 1.0
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 231,
+          "stable_frames": 84,
+          "stable_seconds": 2.8,
+          "visible_window_count": 4,
+          "area_ratio": 1.43397,
+          "leader_area_share": 0.35419,
+          "gain_separation": 0.17,
+          "canvas_video_fraction": 0.5161,
+          "true_peak_dbtp": -2.8,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "535c1aeac3e3e0e60dc9d4930a0a887f4fce20ac1b7b0cf6b0511500bb8fdb19",
+          "new_sha256": "57fd0230a13601682fbc8ded800fc0d9e96edf3938c6c3a838df02a86e360d55",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P04-zoo": {
+      "sha256_v1": "27583790527f52187f00c7c401446aa9f81d934facb1192338c0ae60aa36191d",
+      "sha256_v2": "2bc1488ec82a24239785da662015a49240328a59419f5484464f4d194680a425",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 1.0,
+          "live_first_frame_fraction": 1.0,
+          "first_second_live_peak_fraction": 1.0,
+          "samples": {
+            "0": 1.0,
+            "5": 1.0,
+            "10": 1.0,
+            "15": 1.0
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 247,
+          "stable_frames": 68,
+          "stable_seconds": 2.2667,
+          "visible_window_count": 4,
+          "area_ratio": 1.31266,
+          "leader_area_share": 0.33424,
+          "gain_separation": 0.18,
+          "canvas_video_fraction": 0.50064,
+          "true_peak_dbtp": -3.1,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "27583790527f52187f00c7c401446aa9f81d934facb1192338c0ae60aa36191d",
+          "new_sha256": "2bc1488ec82a24239785da662015a49240328a59419f5484464f4d194680a425",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P04-outing-30": {
+      "sha256_v1": "c9cd14b707bf1594fc144c978e9a1e4b2c42ec512277220460937ad895ccc373",
+      "sha256_v2": "f107e387e36a9a7d790e49599eb781765a06ee9d1981cb35a689eac369dffc73",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.93368,
+          "live_first_frame_fraction": 0.93368,
+          "first_second_live_peak_fraction": 0.93368,
+          "samples": {
+            "0": 0.93368,
+            "5": 0.88735,
+            "10": 0.88848,
+            "15": 0.88961
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 231,
+          "stable_frames": 84,
+          "stable_seconds": 2.8,
+          "visible_window_count": 4,
+          "area_ratio": 1.5091,
+          "leader_area_share": 0.33681,
+          "gain_separation": 0.17,
+          "canvas_video_fraction": 0.61058,
+          "true_peak_dbtp": -2.8,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "c9cd14b707bf1594fc144c978e9a1e4b2c42ec512277220460937ad895ccc373",
+          "new_sha256": "f107e387e36a9a7d790e49599eb781765a06ee9d1981cb35a689eac369dffc73",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P05-dali": {
+      "sha256_v1": "636fd6f2d3a5e824a0a67059319cb2d2e1e5a3ad229e76cd50c18c22de8cc374",
+      "sha256_v2": "310f707db3c32fcf1ece97ce429a0040fe2a0f8375052993b8b7b2f99b57ab69",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.40176,
+          "live_first_frame_fraction": 0.38674,
+          "first_second_live_peak_fraction": 0.40176,
+          "samples": {
+            "0": 0.38674,
+            "5": 0.38862,
+            "10": 0.39385,
+            "15": 0.40176
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "pass",
+          "large_tilt_frames": 27,
+          "large_tilt_seconds": 0.9,
+          "max_roll_degrees": 1.01936,
+          "min_card_gap_px": -7.35716
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 242,
+          "stable_frames": 73,
+          "stable_seconds": 2.4333,
+          "visible_window_count": 4,
+          "area_ratio": 1.04649,
+          "leader_area_share": 0.31336,
+          "gain_separation": 0.16,
+          "canvas_video_fraction": 0.3765,
+          "true_peak_dbtp": -3.4,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "636fd6f2d3a5e824a0a67059319cb2d2e1e5a3ad229e76cd50c18c22de8cc374",
+          "new_sha256": "310f707db3c32fcf1ece97ce429a0040fe2a0f8375052993b8b7b2f99b57ab69",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P05-zoo": {
+      "sha256_v1": "f544a1249f77dc28ead3e18b8675d4dd35938d35679443894408a5920847baf7",
+      "sha256_v2": "3b4b2c2ca08bc8b91d657e0a3ea90fa05cab3365ee821d020c3da546c7b34568",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.34679,
+          "live_first_frame_fraction": 0.3366,
+          "first_second_live_peak_fraction": 0.34679,
+          "samples": {
+            "0": 0.3366,
+            "5": 0.33779,
+            "10": 0.34123,
+            "15": 0.34679
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "pass",
+          "large_tilt_frames": 0,
+          "large_tilt_seconds": 0.0,
+          "max_roll_degrees": 0.82343,
+          "min_card_gap_px": 33.15072
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 242,
+          "stable_frames": 73,
+          "stable_seconds": 2.4333,
+          "visible_window_count": 4,
+          "area_ratio": 1.00333,
+          "leader_area_share": 0.27168,
+          "gain_separation": 0.16,
+          "canvas_video_fraction": 0.37046,
+          "true_peak_dbtp": -3.4,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "f544a1249f77dc28ead3e18b8675d4dd35938d35679443894408a5920847baf7",
+          "new_sha256": "3b4b2c2ca08bc8b91d657e0a3ea90fa05cab3365ee821d020c3da546c7b34568",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P05-outing-30": {
+      "sha256_v1": "2ccd37dfa014d26d9df4c70701e2d162c905e4152293da1d3eb74dae2ede2738",
+      "sha256_v2": "fb83b803c1188bd138243397b2ab45c7391b8863f1d24a40f0eb6836cc960595",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.51976,
+          "live_first_frame_fraction": 0.50106,
+          "first_second_live_peak_fraction": 0.51976,
+          "samples": {
+            "0": 0.50106,
+            "5": 0.50342,
+            "10": 0.50993,
+            "15": 0.51976
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "pass",
+          "large_tilt_frames": 29,
+          "large_tilt_seconds": 0.9667,
+          "max_roll_degrees": 2.50626,
+          "min_card_gap_px": 8.2828
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 242,
+          "stable_frames": 73,
+          "stable_seconds": 2.4333,
+          "visible_window_count": 4,
+          "area_ratio": 1.05617,
+          "leader_area_share": 0.26605,
+          "gain_separation": 0.16,
+          "canvas_video_fraction": 0.69629,
+          "true_peak_dbtp": -3.4,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "2ccd37dfa014d26d9df4c70701e2d162c905e4152293da1d3eb74dae2ede2738",
+          "new_sha256": "fb83b803c1188bd138243397b2ab45c7391b8863f1d24a40f0eb6836cc960595",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P06-dali": {
+      "sha256_v1": "d2f1e4ce7930f66104686ba2efde2d194f0716d74861d18d4ca9b59c883ccfe5",
+      "sha256_v2": "94b64f5771cb1556439c36c07e0ec808921f139098c2585a886004fbc4a903a0",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.26155,
+          "live_first_frame_fraction": 0.2596,
+          "first_second_live_peak_fraction": 0.26155,
+          "samples": {
+            "0": 0.2596,
+            "5": 0.25985,
+            "10": 0.26053,
+            "15": 0.26155
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 230,
+          "stable_frames": 85,
+          "stable_seconds": 2.8333,
+          "visible_window_count": 4,
+          "area_ratio": 1.0,
+          "leader_area_share": 0.25,
+          "gain_separation": 0.16,
+          "canvas_video_fraction": 0.48851,
+          "true_peak_dbtp": -3.7,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "pass",
+          "max_iou": 0.0,
+          "checked_frames": 69
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "d2f1e4ce7930f66104686ba2efde2d194f0716d74861d18d4ca9b59c883ccfe5",
+          "new_sha256": "94b64f5771cb1556439c36c07e0ec808921f139098c2585a886004fbc4a903a0",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P06-zoo": {
+      "sha256_v1": "e343a62b121b5485022f538c4c96d63f6743cab4ec8169b5ce13f10e2e1de685",
+      "sha256_v2": "b0e9fe83d93ce8533acada36a6bb25d6af1ab2703044a57d1e533b92fe63c85e",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.32994,
+          "live_first_frame_fraction": 0.32749,
+          "first_second_live_peak_fraction": 0.32994,
+          "samples": {
+            "0": 0.32749,
+            "5": 0.3278,
+            "10": 0.32866,
+            "15": 0.32994
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 230,
+          "stable_frames": 85,
+          "stable_seconds": 2.8333,
+          "visible_window_count": 4,
+          "area_ratio": 1.0,
+          "leader_area_share": 0.25,
+          "gain_separation": 0.16,
+          "canvas_video_fraction": 0.61838,
+          "true_peak_dbtp": -3.7,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "pass",
+          "max_iou": 0.0,
+          "checked_frames": 69
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "e343a62b121b5485022f538c4c96d63f6743cab4ec8169b5ce13f10e2e1de685",
+          "new_sha256": "b0e9fe83d93ce8533acada36a6bb25d6af1ab2703044a57d1e533b92fe63c85e",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P06-outing-30": {
+      "sha256_v1": "5dab007e07c5c69b3bf0d70e379c41e247674d0c0e3147f7522c4a30c3bf36f2",
+      "sha256_v2": "230811c2f970b793dbb7ed99ee688196b83b26aade1d861f833b79ade0760f0d",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.32994,
+          "live_first_frame_fraction": 0.32749,
+          "first_second_live_peak_fraction": 0.32994,
+          "samples": {
+            "0": 0.32749,
+            "5": 0.3278,
+            "10": 0.32866,
+            "15": 0.32994
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 230,
+          "stable_frames": 85,
+          "stable_seconds": 2.8333,
+          "visible_window_count": 4,
+          "area_ratio": 1.0,
+          "leader_area_share": 0.25,
+          "gain_separation": 0.16,
+          "canvas_video_fraction": 0.61838,
+          "true_peak_dbtp": -3.8,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "pass",
+          "max_iou": 0.0,
+          "checked_frames": 69
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "5dab007e07c5c69b3bf0d70e379c41e247674d0c0e3147f7522c4a30c3bf36f2",
+          "new_sha256": "230811c2f970b793dbb7ed99ee688196b83b26aade1d861f833b79ade0760f0d",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P07-dali": {
+      "sha256_v1": "2c2c950791ac96721cbfbecaf403326f0e3f6909774881656de4fb3c167bc3ab",
+      "sha256_v2": "73111e7177e344b15631dd5bbabc7b4cedc88fadd62d267923f3327ec73436bb",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 9,
+          "live_peak_fraction": 0.22726,
+          "live_first_frame_fraction": 0.0,
+          "first_second_live_peak_fraction": 0.22726,
+          "samples": {
+            "0": 0.0,
+            "9": 0.22726
+          }
+        },
+        "causal_trigger_order": {
+          "status": "pass",
+          "contact_frames": [
+            1,
+            124,
+            230
+          ],
+          "color_frames": [
+            1,
+            124,
+            230
+          ],
+          "contact_to_color_frames": [
+            0,
+            0,
+            0
+          ]
+        },
+        "cutout_grounding_and_scale": {
+          "status": "pass",
+          "focal_height_fraction": 0.2953125
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 238,
+          "stable_frames": 92,
+          "stable_seconds": 3.0667,
+          "visible_window_count": 3,
+          "area_ratio": 1.61905,
+          "leader_area_share": 0.45529,
+          "gain_separation": 0.0,
+          "canvas_video_fraction": 0.49914,
+          "true_peak_dbtp": -3.5,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "2c2c950791ac96721cbfbecaf403326f0e3f6909774881656de4fb3c167bc3ab",
+          "new_sha256": "73111e7177e344b15631dd5bbabc7b4cedc88fadd62d267923f3327ec73436bb",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P07-zoo": {
+      "sha256_v1": "428bbed3bbd117ca1edcedce90d0f8d51a3a1fc27dcd5d58b660f7f582c2243c",
+      "sha256_v2": "3e6e461a5b21e558bc67bc610bec34bead591f22d365b1ef47b278a223b82c4f",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 9,
+          "live_peak_fraction": 0.22726,
+          "live_first_frame_fraction": 0.0,
+          "first_second_live_peak_fraction": 0.22726,
+          "samples": {
+            "0": 0.0,
+            "9": 0.22726
+          }
+        },
+        "causal_trigger_order": {
+          "status": "pass",
+          "contact_frames": [
+            1,
+            124,
+            230
+          ],
+          "color_frames": [
+            1,
+            124,
+            230
+          ],
+          "contact_to_color_frames": [
+            0,
+            0,
+            0
+          ]
+        },
+        "cutout_grounding_and_scale": {
+          "status": "pass",
+          "focal_height_fraction": 0.33828125
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 238,
+          "stable_frames": 92,
+          "stable_seconds": 3.0667,
+          "visible_window_count": 3,
+          "area_ratio": 1.61905,
+          "leader_area_share": 0.45529,
+          "gain_separation": 0.0,
+          "canvas_video_fraction": 0.49914,
+          "true_peak_dbtp": -3.5,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "428bbed3bbd117ca1edcedce90d0f8d51a3a1fc27dcd5d58b660f7f582c2243c",
+          "new_sha256": "3e6e461a5b21e558bc67bc610bec34bead591f22d365b1ef47b278a223b82c4f",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P07-outing-30": {
+      "sha256_v1": "0c9ff58d689a92c80ee769869b9a54afd7bf7b81f611d976867c0e06abc49224",
+      "sha256_v2": "d8e0840f2594e1053f7dbbffa1f7180c384ca4fec1ea3d16cd2103740ed53533",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 9,
+          "live_peak_fraction": 0.22726,
+          "live_first_frame_fraction": 0.0,
+          "first_second_live_peak_fraction": 0.22726,
+          "samples": {
+            "0": 0.0,
+            "9": 0.22726
+          }
+        },
+        "causal_trigger_order": {
+          "status": "pass",
+          "contact_frames": [
+            1,
+            124,
+            230
+          ],
+          "color_frames": [
+            1,
+            124,
+            230
+          ],
+          "contact_to_color_frames": [
+            0,
+            0,
+            0
+          ]
+        },
+        "cutout_grounding_and_scale": {
+          "status": "pass",
+          "focal_height_fraction": 0.3109375
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 238,
+          "stable_frames": 92,
+          "stable_seconds": 3.0667,
+          "visible_window_count": 3,
+          "area_ratio": 1.61905,
+          "leader_area_share": 0.45529,
+          "gain_separation": 0.0,
+          "canvas_video_fraction": 0.49914,
+          "true_peak_dbtp": -3.5,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "0c9ff58d689a92c80ee769869b9a54afd7bf7b81f611d976867c0e06abc49224",
+          "new_sha256": "d8e0840f2594e1053f7dbbffa1f7180c384ca4fec1ea3d16cd2103740ed53533",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P08-dali": {
+      "sha256_v1": "aeef91205402f91600eaace8551e39195ff88f590c5245deabe4a8259b42b7b3",
+      "sha256_v2": "f98a07d75888ad230e4f10c3d2855167cbb5b723da6849c7c9bda7035ce0d044",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.63148,
+          "live_first_frame_fraction": 0.63148,
+          "first_second_live_peak_fraction": 0.63148,
+          "samples": {
+            "0": 0.63148
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "pass",
+          "focal_height_fraction": 0.46953125,
+          "support_gap_px": 0.0,
+          "contact_shadow_px": 10.0,
+          "soft_shadow_px": 26.0,
+          "max_overshoot_ratio": 0.0,
+          "rebounds": 0
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 76,
+          "stable_frames": 254,
+          "stable_seconds": 8.4667,
+          "visible_window_count": 3,
+          "area_ratio": 4.55817,
+          "leader_area_share": 0.69504,
+          "gain_separation": 0.16,
+          "canvas_video_fraction": 0.63148,
+          "true_peak_dbtp": -3.3,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "aeef91205402f91600eaace8551e39195ff88f590c5245deabe4a8259b42b7b3",
+          "new_sha256": "f98a07d75888ad230e4f10c3d2855167cbb5b723da6849c7c9bda7035ce0d044",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P08-zoo": {
+      "sha256_v1": "f2ee3fefa55ca0d11efb81837c71f7b79cbbac3de0fc88d1efbe6cabd602e834",
+      "sha256_v2": "da1093f5741a6e60d5a25422f25718fe653349be6e46ec8f0f7cba44c94567b7",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.63148,
+          "live_first_frame_fraction": 0.63148,
+          "first_second_live_peak_fraction": 0.63148,
+          "samples": {
+            "0": 0.63148
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "pass",
+          "focal_height_fraction": 0.4703125,
+          "support_gap_px": 0.0,
+          "contact_shadow_px": 10.0,
+          "soft_shadow_px": 26.0,
+          "max_overshoot_ratio": 0.0,
+          "rebounds": 0
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 76,
+          "stable_frames": 254,
+          "stable_seconds": 8.4667,
+          "visible_window_count": 3,
+          "area_ratio": 4.55817,
+          "leader_area_share": 0.69504,
+          "gain_separation": 0.16,
+          "canvas_video_fraction": 0.63148,
+          "true_peak_dbtp": -3.3,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "f2ee3fefa55ca0d11efb81837c71f7b79cbbac3de0fc88d1efbe6cabd602e834",
+          "new_sha256": "da1093f5741a6e60d5a25422f25718fe653349be6e46ec8f0f7cba44c94567b7",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P08-outing-30": {
+      "sha256_v1": "56e16020c39325f07851d2a2f65275dee3595dd1783327447e2406dc601edc77",
+      "sha256_v2": "daad4da169cf93ec923f58e23f9e5d1331851d61eff492d0140a37413a00fef9",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.63148,
+          "live_first_frame_fraction": 0.63148,
+          "first_second_live_peak_fraction": 0.63148,
+          "samples": {
+            "0": 0.63148
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "pass",
+          "focal_height_fraction": 0.4703125,
+          "support_gap_px": 0.0,
+          "contact_shadow_px": 10.0,
+          "soft_shadow_px": 26.0,
+          "max_overshoot_ratio": 0.0,
+          "rebounds": 0
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 76,
+          "stable_frames": 254,
+          "stable_seconds": 8.4667,
+          "visible_window_count": 3,
+          "area_ratio": 4.55817,
+          "leader_area_share": 0.69504,
+          "gain_separation": 0.16,
+          "canvas_video_fraction": 0.63148,
+          "true_peak_dbtp": -3.3,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "56e16020c39325f07851d2a2f65275dee3595dd1783327447e2406dc601edc77",
+          "new_sha256": "daad4da169cf93ec923f58e23f9e5d1331851d61eff492d0140a37413a00fef9",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P09-dali": {
+      "sha256_v1": "7218ded20b62ffe71eb6ba17395f7c896bdfa35d437e3c2cc81c7537948a86a8",
+      "sha256_v2": "2c0b071151a364252bf2d2eabf635deea800c15c658babd8274c8037e526e31e",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.24913,
+          "live_first_frame_fraction": 0.24913,
+          "first_second_live_peak_fraction": 0.24913,
+          "samples": {
+            "0": 0.24913,
+            "1": 0.24913,
+            "2": 0.24913,
+            "3": 0.24913,
+            "4": 0.24913,
+            "5": 0.24913,
+            "6": 0.24913,
+            "7": 0.24913,
+            "8": 0.24913,
+            "9": 0.24913,
+            "10": 0.24913,
+            "11": 0.24913,
+            "12": 0.24913,
+            "13": 0.24913,
+            "14": 0.24913,
+            "15": 0.24913,
+            "30": 0.24913
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 285,
+          "stable_frames": 45,
+          "stable_seconds": 1.5,
+          "visible_window_count": 4,
+          "area_ratio": 1.81338,
+          "leader_area_share": 0.37674,
+          "gain_separation": 0.19,
+          "canvas_video_fraction": 0.47089,
+          "true_peak_dbtp": -3.1,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "pass",
+          "max_iou": 0.0,
+          "checked_frames": 44
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "7218ded20b62ffe71eb6ba17395f7c896bdfa35d437e3c2cc81c7537948a86a8",
+          "new_sha256": "2c0b071151a364252bf2d2eabf635deea800c15c658babd8274c8037e526e31e",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P09-zoo": {
+      "sha256_v1": "e2dac1f8faba3db1249cb1f02f7fcb9c0b9ab8dade0f3f194948fa86db5c911a",
+      "sha256_v2": "0cfc3280e87e76518f1d61814d4fb4178cdc851794d87fa381eea1b3d4c599ae",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.24913,
+          "live_first_frame_fraction": 0.24913,
+          "first_second_live_peak_fraction": 0.24913,
+          "samples": {
+            "0": 0.24913,
+            "1": 0.24913,
+            "2": 0.24913,
+            "3": 0.24913,
+            "4": 0.24913,
+            "5": 0.24913,
+            "6": 0.24913,
+            "7": 0.24913,
+            "8": 0.24913,
+            "9": 0.24913,
+            "10": 0.24913,
+            "11": 0.24913,
+            "12": 0.24913,
+            "13": 0.24913,
+            "14": 0.24913,
+            "15": 0.24913,
+            "30": 0.24913
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 285,
+          "stable_frames": 45,
+          "stable_seconds": 1.5,
+          "visible_window_count": 4,
+          "area_ratio": 1.81338,
+          "leader_area_share": 0.37674,
+          "gain_separation": 0.19,
+          "canvas_video_fraction": 0.47089,
+          "true_peak_dbtp": -3.1,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "pass",
+          "max_iou": 0.0,
+          "checked_frames": 44
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "e2dac1f8faba3db1249cb1f02f7fcb9c0b9ab8dade0f3f194948fa86db5c911a",
+          "new_sha256": "0cfc3280e87e76518f1d61814d4fb4178cdc851794d87fa381eea1b3d4c599ae",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P09-outing-30": {
+      "sha256_v1": "d801617cc8f823b02f8a7fa7fe426e0954e2589a9d43e844840c82eae992ca92",
+      "sha256_v2": "843cfc9c9201f55ee969be7f56b3c2dde47405f6e75483b1ab45881d2139315c",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.24913,
+          "live_first_frame_fraction": 0.24913,
+          "first_second_live_peak_fraction": 0.24913,
+          "samples": {
+            "0": 0.24913,
+            "1": 0.24913,
+            "2": 0.24913,
+            "3": 0.24913,
+            "4": 0.24913,
+            "5": 0.24913,
+            "6": 0.24913,
+            "7": 0.24913,
+            "8": 0.24913,
+            "9": 0.24913,
+            "10": 0.24913,
+            "11": 0.24913,
+            "12": 0.24913,
+            "13": 0.24913,
+            "14": 0.24913,
+            "15": 0.24913,
+            "30": 0.24913
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 285,
+          "stable_frames": 45,
+          "stable_seconds": 1.5,
+          "visible_window_count": 4,
+          "area_ratio": 1.81338,
+          "leader_area_share": 0.37674,
+          "gain_separation": 0.19,
+          "canvas_video_fraction": 0.47089,
+          "true_peak_dbtp": -3.1,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "pass",
+          "max_iou": 0.0,
+          "checked_frames": 44
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "d801617cc8f823b02f8a7fa7fe426e0954e2589a9d43e844840c82eae992ca92",
+          "new_sha256": "843cfc9c9201f55ee969be7f56b3c2dde47405f6e75483b1ab45881d2139315c",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P10-dali": {
+      "sha256_v1": "a61b0883f3e8c0e58b5ecef4f45bfb45b4b09d3ae2b9f7909f0daa3c142c8c16",
+      "sha256_v2": "29fe95ac912966ed39ee46077ecd891adcae079fd8dccede44f431daa5c286c0",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 1.0,
+          "live_first_frame_fraction": 1.0,
+          "first_second_live_peak_fraction": 1.0,
+          "samples": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0,
+            "3": 1.0,
+            "4": 1.0,
+            "5": 1.0,
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0,
+            "9": 1.0,
+            "10": 1.0,
+            "11": 1.0,
+            "12": 1.0,
+            "13": 1.0,
+            "14": 1.0,
+            "15": 1.0
+          }
+        },
+        "causal_trigger_order": {
+          "status": "pass",
+          "shutter_frames": [
+            36,
+            89,
+            142,
+            195
+          ],
+          "print_frames": [
+            39,
+            92,
+            145,
+            198
+          ],
+          "shutter_to_print_frames": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "central_hold_frames": [
+            0,
+            15,
+            0,
+            0
+          ],
+          "land_frames": [
+            64,
+            132,
+            170,
+            223
+          ]
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 270,
+          "stable_frames": 60,
+          "stable_seconds": 2.0,
+          "visible_window_count": 4,
+          "area_ratio": 1.17091,
+          "leader_area_share": 0.29538,
+          "gain_separation": 0.19,
+          "canvas_video_fraction": 0.45359,
+          "true_peak_dbtp": -3.2,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "a61b0883f3e8c0e58b5ecef4f45bfb45b4b09d3ae2b9f7909f0daa3c142c8c16",
+          "new_sha256": "29fe95ac912966ed39ee46077ecd891adcae079fd8dccede44f431daa5c286c0",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P10-zoo": {
+      "sha256_v1": "85af1442dd91a2b0d657614afd3678705db0b475f0a1e2bc8ab42c61773570d0",
+      "sha256_v2": "6c8c5c2e1cf73a5d7b9d39386189db9ec6b07e38e60b5d1c0150bc9ff9f7601c",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 1.0,
+          "live_first_frame_fraction": 1.0,
+          "first_second_live_peak_fraction": 1.0,
+          "samples": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0,
+            "3": 1.0,
+            "4": 1.0,
+            "5": 1.0,
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0,
+            "9": 1.0,
+            "10": 1.0,
+            "11": 1.0,
+            "12": 1.0,
+            "13": 1.0,
+            "14": 1.0,
+            "15": 1.0
+          }
+        },
+        "causal_trigger_order": {
+          "status": "pass",
+          "shutter_frames": [
+            36,
+            89,
+            142,
+            195
+          ],
+          "print_frames": [
+            40,
+            93,
+            146,
+            199
+          ],
+          "shutter_to_print_frames": [
+            4,
+            4,
+            4,
+            4
+          ],
+          "central_hold_frames": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "land_frames": [
+            65,
+            118,
+            171,
+            224
+          ]
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 270,
+          "stable_frames": 60,
+          "stable_seconds": 2.0,
+          "visible_window_count": 4,
+          "area_ratio": 1.17091,
+          "leader_area_share": 0.29538,
+          "gain_separation": 0.19,
+          "canvas_video_fraction": 0.45359,
+          "true_peak_dbtp": -3.2,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "85af1442dd91a2b0d657614afd3678705db0b475f0a1e2bc8ab42c61773570d0",
+          "new_sha256": "6c8c5c2e1cf73a5d7b9d39386189db9ec6b07e38e60b5d1c0150bc9ff9f7601c",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P10-outing-30": {
+      "sha256_v1": "c2e48e3c93158ac5af690923f018136e41d87e30be0cdc127028f1e62b36d34a",
+      "sha256_v2": "3f90f0984ee51ebc1f7604db8e2c82c0b1ca9775434b92f1111f3d672bbf8377",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 1.0,
+          "live_first_frame_fraction": 1.0,
+          "first_second_live_peak_fraction": 1.0,
+          "samples": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0,
+            "3": 1.0,
+            "4": 1.0,
+            "5": 1.0,
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0,
+            "9": 1.0,
+            "10": 1.0,
+            "11": 1.0,
+            "12": 1.0,
+            "13": 1.0,
+            "14": 1.0,
+            "15": 1.0
+          }
+        },
+        "causal_trigger_order": {
+          "status": "pass",
+          "shutter_frames": [
+            36,
+            89,
+            142,
+            195
+          ],
+          "print_frames": [
+            39,
+            92,
+            145,
+            198
+          ],
+          "shutter_to_print_frames": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "central_hold_frames": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "land_frames": [
+            64,
+            117,
+            170,
+            234
+          ]
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 270,
+          "stable_frames": 60,
+          "stable_seconds": 2.0,
+          "visible_window_count": 4,
+          "area_ratio": 1.17091,
+          "leader_area_share": 0.29538,
+          "gain_separation": 0.19,
+          "canvas_video_fraction": 0.45359,
+          "true_peak_dbtp": -3.2,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "c2e48e3c93158ac5af690923f018136e41d87e30be0cdc127028f1e62b36d34a",
+          "new_sha256": "3f90f0984ee51ebc1f7604db8e2c82c0b1ca9775434b92f1111f3d672bbf8377",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P11-dali": {
+      "sha256_v1": "68eb3cc3cac56e3be9485761974ec0ef4f81d195ba56365200d2eaf025979c6d",
+      "sha256_v2": "c00457b6ea7fe573c2fb728643cc97b8e6a96950c15ff1d40fac11a3c49462a1",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 15,
+          "live_peak_fraction": 0.2383,
+          "live_first_frame_fraction": 0.0,
+          "first_second_live_peak_fraction": 0.2383,
+          "samples": {
+            "0": 0.0,
+            "12": 0.11849,
+            "15": 0.2383
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 284,
+          "stable_frames": 46,
+          "stable_seconds": 1.5333,
+          "visible_window_count": 4,
+          "area_ratio": 1.00242,
+          "leader_area_share": 0.25053,
+          "gain_separation": 0.16,
+          "canvas_video_fraction": 0.48412,
+          "true_peak_dbtp": -3.6,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "68eb3cc3cac56e3be9485761974ec0ef4f81d195ba56365200d2eaf025979c6d",
+          "new_sha256": "c00457b6ea7fe573c2fb728643cc97b8e6a96950c15ff1d40fac11a3c49462a1",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P11-zoo": {
+      "sha256_v1": "3a7bb71eb8b12c7d46a4e1231beb09e105ae94e0e831b4ab4beaaef6f62c80eb",
+      "sha256_v2": "a0683a30117e8a124179c205c8b1a92c776d3459709547928b9bb036cefda37a",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 15,
+          "live_peak_fraction": 0.2383,
+          "live_first_frame_fraction": 0.0,
+          "first_second_live_peak_fraction": 0.2383,
+          "samples": {
+            "0": 0.0,
+            "12": 0.11849,
+            "15": 0.2383
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 260,
+          "stable_frames": 70,
+          "stable_seconds": 2.3333,
+          "visible_window_count": 4,
+          "area_ratio": 1.00242,
+          "leader_area_share": 0.25053,
+          "gain_separation": 0.16,
+          "canvas_video_fraction": 0.48412,
+          "true_peak_dbtp": -3.6,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "3a7bb71eb8b12c7d46a4e1231beb09e105ae94e0e831b4ab4beaaef6f62c80eb",
+          "new_sha256": "a0683a30117e8a124179c205c8b1a92c776d3459709547928b9bb036cefda37a",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P11-outing-30": {
+      "sha256_v1": "70711d5e572836b7e2a808359402282f4d3135a74bbb289b000d56441356f93e",
+      "sha256_v2": "f0f375c88996734a19380d3a5616d012664ce179a91792a771c942366154c61f",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 15,
+          "live_peak_fraction": 0.2383,
+          "live_first_frame_fraction": 0.0,
+          "first_second_live_peak_fraction": 0.2383,
+          "samples": {
+            "0": 0.0,
+            "12": 0.11849,
+            "15": 0.2383
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 260,
+          "stable_frames": 70,
+          "stable_seconds": 2.3333,
+          "visible_window_count": 4,
+          "area_ratio": 1.00242,
+          "leader_area_share": 0.25053,
+          "gain_separation": 0.16,
+          "canvas_video_fraction": 0.48412,
+          "true_peak_dbtp": -3.6,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "70711d5e572836b7e2a808359402282f4d3135a74bbb289b000d56441356f93e",
+          "new_sha256": "f0f375c88996734a19380d3a5616d012664ce179a91792a771c942366154c61f",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P12-dali": {
+      "sha256_v1": "30cb99870508e517d721df9cb05e0e4aceec26e0b832c4a0c52ef25e5ef4886f",
+      "sha256_v2": "6bf1cb250d0bc6d78886b08545d6e8dcf019a1c2899e92fdfef07a6706bb547d",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.36118,
+          "live_first_frame_fraction": 0.36118,
+          "first_second_live_peak_fraction": 0.36118,
+          "samples": {
+            "0": 0.36118
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 246,
+          "stable_frames": 84,
+          "stable_seconds": 2.8,
+          "visible_window_count": 4,
+          "area_ratio": 1.01589,
+          "leader_area_share": 0.25842,
+          "gain_separation": 0.16,
+          "canvas_video_fraction": 0.35579,
+          "true_peak_dbtp": -3.1,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "30cb99870508e517d721df9cb05e0e4aceec26e0b832c4a0c52ef25e5ef4886f",
+          "new_sha256": "6bf1cb250d0bc6d78886b08545d6e8dcf019a1c2899e92fdfef07a6706bb547d",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P12-zoo": {
+      "sha256_v1": "ccfcd2c7596e0715c5bb85de32b7845edcd89d7191fbeba3b36bcf8d30433393",
+      "sha256_v2": "de78f7a0e35c46351b858594c25a52f0bd13a3c2a050b84e93cc58b3e636e15c",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.37713,
+          "live_first_frame_fraction": 0.37713,
+          "first_second_live_peak_fraction": 0.37713,
+          "samples": {
+            "0": 0.37713
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 208,
+          "stable_frames": 122,
+          "stable_seconds": 4.0667,
+          "visible_window_count": 4,
+          "area_ratio": 1.01589,
+          "leader_area_share": 0.25842,
+          "gain_separation": 0.16,
+          "canvas_video_fraction": 0.35579,
+          "true_peak_dbtp": -3.1,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "ccfcd2c7596e0715c5bb85de32b7845edcd89d7191fbeba3b36bcf8d30433393",
+          "new_sha256": "de78f7a0e35c46351b858594c25a52f0bd13a3c2a050b84e93cc58b3e636e15c",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P12-outing-30": {
+      "sha256_v1": "8811cacbb2e186e638e5ca269d6eff05da91c9d07989ffe9f95e24d4fcb12530",
+      "sha256_v2": "b216c7a00e7a099e2a0689cf24ceefe2fcbf4282e2b59d6ee1f2a02e7f6f3c7e",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.37713,
+          "live_first_frame_fraction": 0.37713,
+          "first_second_live_peak_fraction": 0.37713,
+          "samples": {
+            "0": 0.37713
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 222,
+          "stable_frames": 108,
+          "stable_seconds": 3.6,
+          "visible_window_count": 4,
+          "area_ratio": 1.01589,
+          "leader_area_share": 0.25842,
+          "gain_separation": 0.16,
+          "canvas_video_fraction": 0.35579,
+          "true_peak_dbtp": -3.2,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "8811cacbb2e186e638e5ca269d6eff05da91c9d07989ffe9f95e24d4fcb12530",
+          "new_sha256": "b216c7a00e7a099e2a0689cf24ceefe2fcbf4282e2b59d6ee1f2a02e7f6f3c7e",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P13-dali": {
+      "sha256_v1": "072679bacfe6347330b9c70b103fd71a12dbb7f34191dd05e28dea1dd8346633",
+      "sha256_v2": "630231b8bdd3e2b92d682dda52592d3fc612853fb0f073851996a2714b4060a4",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.28512,
+          "live_first_frame_fraction": 0.28512,
+          "first_second_live_peak_fraction": 0.28512,
+          "samples": {
+            "0": 0.28512
+          }
+        },
+        "causal_trigger_order": {
+          "status": "pass",
+          "pause_frames": 4,
+          "reverse_frame": 54,
+          "label_reverse_frame": 54,
+          "reel_reverse_frame": 54,
+          "source_reverse_frame": 54
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 199,
+          "stable_frames": 131,
+          "stable_seconds": 4.3667,
+          "visible_window_count": 4,
+          "area_ratio": 1.0,
+          "leader_area_share": 0.25,
+          "gain_separation": 0.15,
+          "canvas_video_fraction": 0.45484,
+          "true_peak_dbtp": -3.3,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "072679bacfe6347330b9c70b103fd71a12dbb7f34191dd05e28dea1dd8346633",
+          "new_sha256": "630231b8bdd3e2b92d682dda52592d3fc612853fb0f073851996a2714b4060a4",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P13-zoo": {
+      "sha256_v1": "bac936e111a920871df4b7b95a33d129eca22a3d9c4206a63fd8f122f64add99",
+      "sha256_v2": "af2d399634949947dcecf1851a2460989cd357f3813e080c3015b15edffb414b",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.28512,
+          "live_first_frame_fraction": 0.28512,
+          "first_second_live_peak_fraction": 0.28512,
+          "samples": {
+            "0": 0.28512
+          }
+        },
+        "causal_trigger_order": {
+          "status": "pass",
+          "pause_frames": 11,
+          "reverse_frame": 38,
+          "label_reverse_frame": 38,
+          "reel_reverse_frame": 38,
+          "source_reverse_frame": 38
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 199,
+          "stable_frames": 131,
+          "stable_seconds": 4.3667,
+          "visible_window_count": 4,
+          "area_ratio": 1.0,
+          "leader_area_share": 0.25,
+          "gain_separation": 0.15,
+          "canvas_video_fraction": 0.45484,
+          "true_peak_dbtp": -3.1,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "bac936e111a920871df4b7b95a33d129eca22a3d9c4206a63fd8f122f64add99",
+          "new_sha256": "af2d399634949947dcecf1851a2460989cd357f3813e080c3015b15edffb414b",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P13-outing-30": {
+      "sha256_v1": "d771f1a331fa678164b3b5aef58b531b8a3ae6e5ed7c9b6ea10cb307be2f814f",
+      "sha256_v2": "9c977c54b38316380c7949f59bd34342c448fb151226c0c9a35dd87b4d4cd585",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.28512,
+          "live_first_frame_fraction": 0.28512,
+          "first_second_live_peak_fraction": 0.28512,
+          "samples": {
+            "0": 0.28512
+          }
+        },
+        "causal_trigger_order": {
+          "status": "pass",
+          "pause_frames": 4,
+          "reverse_frame": 38,
+          "label_reverse_frame": 38,
+          "reel_reverse_frame": 38,
+          "source_reverse_frame": 38
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 199,
+          "stable_frames": 131,
+          "stable_seconds": 4.3667,
+          "visible_window_count": 4,
+          "area_ratio": 1.0,
+          "leader_area_share": 0.25,
+          "gain_separation": 0.15,
+          "canvas_video_fraction": 0.45484,
+          "true_peak_dbtp": -3.1,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "d771f1a331fa678164b3b5aef58b531b8a3ae6e5ed7c9b6ea10cb307be2f814f",
+          "new_sha256": "9c977c54b38316380c7949f59bd34342c448fb151226c0c9a35dd87b4d4cd585",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P14-dali": {
+      "sha256_v1": "8bacb865a882dafc50b7a5c11bd724bf0a181911fbdabcf5946e1e38a8eca131",
+      "sha256_v2": "a6e09597edb3327986e7ec843518199d43c3612ddb637b3e51506120dfc6fa66",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.22487,
+          "live_first_frame_fraction": 0.22487,
+          "first_second_live_peak_fraction": 0.22487,
+          "samples": {
+            "0": 0.22487,
+            "5": 0.22487,
+            "10": 0.22487,
+            "15": 0.22487
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 250,
+          "stable_frames": 80,
+          "stable_seconds": 2.6667,
+          "visible_window_count": 4,
+          "area_ratio": 1.0,
+          "leader_area_share": 0.25,
+          "gain_separation": 0.17,
+          "canvas_video_fraction": 0.44305,
+          "true_peak_dbtp": -3.2,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "8bacb865a882dafc50b7a5c11bd724bf0a181911fbdabcf5946e1e38a8eca131",
+          "new_sha256": "a6e09597edb3327986e7ec843518199d43c3612ddb637b3e51506120dfc6fa66",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P14-zoo": {
+      "sha256_v1": "de4c4e4b9ffd7e84503554d9cb444b787b2d07a5bd6beff255bfa406a4c14a99",
+      "sha256_v2": "845d22e6875a7ca6e9ba932696bb95eb9ec964285250ef4b7898da6b1e61bdb4",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.22487,
+          "live_first_frame_fraction": 0.22487,
+          "first_second_live_peak_fraction": 0.22487,
+          "samples": {
+            "0": 0.22487,
+            "5": 0.22487,
+            "10": 0.22487,
+            "15": 0.22487
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 250,
+          "stable_frames": 80,
+          "stable_seconds": 2.6667,
+          "visible_window_count": 4,
+          "area_ratio": 1.0,
+          "leader_area_share": 0.25,
+          "gain_separation": 0.17,
+          "canvas_video_fraction": 0.44305,
+          "true_peak_dbtp": -3.2,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "de4c4e4b9ffd7e84503554d9cb444b787b2d07a5bd6beff255bfa406a4c14a99",
+          "new_sha256": "845d22e6875a7ca6e9ba932696bb95eb9ec964285250ef4b7898da6b1e61bdb4",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P14-outing-30": {
+      "sha256_v1": "5beb40c5d1bef72bb4df6ff1d6e0047bf580e07c47a6ab3c446e89cf10f8c986",
+      "sha256_v2": "d7669a2a586c90468a985a06505228309a19ad57391026909b67c41f064e2402",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.22487,
+          "live_first_frame_fraction": 0.22487,
+          "first_second_live_peak_fraction": 0.22487,
+          "samples": {
+            "0": 0.22487,
+            "5": 0.22487,
+            "10": 0.22487,
+            "15": 0.22487
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 241,
+          "stable_frames": 89,
+          "stable_seconds": 2.9667,
+          "visible_window_count": 4,
+          "area_ratio": 1.0,
+          "leader_area_share": 0.25,
+          "gain_separation": 0.17,
+          "canvas_video_fraction": 0.44305,
+          "true_peak_dbtp": -3.1,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "5beb40c5d1bef72bb4df6ff1d6e0047bf580e07c47a6ab3c446e89cf10f8c986",
+          "new_sha256": "d7669a2a586c90468a985a06505228309a19ad57391026909b67c41f064e2402",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P15-dali": {
+      "sha256_v1": "2014d57d0e139b222de95ece73ea8d41b72a68f3646f655250082279378e8977",
+      "sha256_v2": "5a0f2255e34dcbe858e99288df38182573df7332f2ea4867a6037f6bef82c660",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 1.0,
+          "live_first_frame_fraction": 1.0,
+          "first_second_live_peak_fraction": 1.0,
+          "samples": {
+            "0": 1.0
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 269,
+          "stable_frames": 61,
+          "stable_seconds": 2.0333,
+          "visible_window_count": 4,
+          "area_ratio": 1.0,
+          "leader_area_share": 0.25,
+          "gain_separation": 0.18,
+          "canvas_video_fraction": 0.83973,
+          "true_peak_dbtp": -3.2,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "2014d57d0e139b222de95ece73ea8d41b72a68f3646f655250082279378e8977",
+          "new_sha256": "5a0f2255e34dcbe858e99288df38182573df7332f2ea4867a6037f6bef82c660",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P15-zoo": {
+      "sha256_v1": "344ce8ec4c145ae25de0ca6150ceacefec5ccc8af5279f9049c7fd12d6427ad4",
+      "sha256_v2": "9ec4159303c9a932d33a6cb978ec9f36e418f4abccc8087cd30fb0549ac46b1c",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 1.0,
+          "live_first_frame_fraction": 1.0,
+          "first_second_live_peak_fraction": 1.0,
+          "samples": {
+            "0": 1.0
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 269,
+          "stable_frames": 61,
+          "stable_seconds": 2.0333,
+          "visible_window_count": 4,
+          "area_ratio": 1.0,
+          "leader_area_share": 0.25,
+          "gain_separation": 0.18,
+          "canvas_video_fraction": 0.83973,
+          "true_peak_dbtp": -3.3,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "344ce8ec4c145ae25de0ca6150ceacefec5ccc8af5279f9049c7fd12d6427ad4",
+          "new_sha256": "9ec4159303c9a932d33a6cb978ec9f36e418f4abccc8087cd30fb0549ac46b1c",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P15-outing-30": {
+      "sha256_v1": "29062e4f41a987ab8d5c7e847bc8fa565489452b0c546efcb196de11c82f7210",
+      "sha256_v2": "f04ddf85cf85fe149512bdd6e92a505fd18705bf6f9de9cbe51e15565f8b56cb",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 1.0,
+          "live_first_frame_fraction": 1.0,
+          "first_second_live_peak_fraction": 1.0,
+          "samples": {
+            "0": 1.0
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 269,
+          "stable_frames": 61,
+          "stable_seconds": 2.0333,
+          "visible_window_count": 4,
+          "area_ratio": 3.63894,
+          "leader_area_share": 0.54812,
+          "gain_separation": 0.18,
+          "canvas_video_fraction": 0.91458,
+          "true_peak_dbtp": -3.3,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "29062e4f41a987ab8d5c7e847bc8fa565489452b0c546efcb196de11c82f7210",
+          "new_sha256": "f04ddf85cf85fe149512bdd6e92a505fd18705bf6f9de9cbe51e15565f8b56cb",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P16-dali": {
+      "sha256_v1": "59c7820320beed627196174aba2672ddcec1fd1e42578875b5dfa1275739c0a6",
+      "sha256_v2": "ff9d165f72607ab5cdcb0302a505f1258ab20c83dc5c821bcb0522c00e33e156",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.22777,
+          "live_first_frame_fraction": 0.22777,
+          "first_second_live_peak_fraction": 0.22777,
+          "samples": {
+            "0": 0.22777
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 257,
+          "stable_frames": 73,
+          "stable_seconds": 2.4333,
+          "visible_window_count": 4,
+          "area_ratio": 1.34504,
+          "leader_area_share": 0.31137,
+          "gain_separation": 0.17,
+          "canvas_video_fraction": 0.48266,
+          "true_peak_dbtp": -3.4,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "59c7820320beed627196174aba2672ddcec1fd1e42578875b5dfa1275739c0a6",
+          "new_sha256": "ff9d165f72607ab5cdcb0302a505f1258ab20c83dc5c821bcb0522c00e33e156",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P16-zoo": {
+      "sha256_v1": "98dd12f5c218deefd399d9b397f80a6add885e2f025485911ba76d7e5068cc6e",
+      "sha256_v2": "b40bbb571e1d786b39febc4f952fc6f0ddcbbb029cd59b1ef8a03682b4e2375c",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.23252,
+          "live_first_frame_fraction": 0.23252,
+          "first_second_live_peak_fraction": 0.23252,
+          "samples": {
+            "0": 0.23252
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 257,
+          "stable_frames": 73,
+          "stable_seconds": 2.4333,
+          "visible_window_count": 4,
+          "area_ratio": 1.0,
+          "leader_area_share": 0.25414,
+          "gain_separation": 0.17,
+          "canvas_video_fraction": 0.48934,
+          "true_peak_dbtp": -3.4,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "98dd12f5c218deefd399d9b397f80a6add885e2f025485911ba76d7e5068cc6e",
+          "new_sha256": "b40bbb571e1d786b39febc4f952fc6f0ddcbbb029cd59b1ef8a03682b4e2375c",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    },
+    "P16-outing-30": {
+      "sha256_v1": "367e08601ec47ef8d146d18f20c01d896cf15e1aefb7524e3a223b67d1787fd4",
+      "sha256_v2": "d0e7e26d6f0c267478eb279348777a57058810259300c75f8e95b1c4d6b8fbd5",
+      "gates": {
+        "opening_event_le_0p5s": {
+          "status": "pass",
+          "opening_frame": 0,
+          "live_peak_fraction": 0.22777,
+          "live_first_frame_fraction": 0.22777,
+          "first_second_live_peak_fraction": 0.22777,
+          "samples": {
+            "0": 0.22777
+          }
+        },
+        "causal_trigger_order": {
+          "status": "not_applicable"
+        },
+        "cutout_grounding_and_scale": {
+          "status": "not_applicable"
+        },
+        "perspective_and_tilt_readability": {
+          "status": "not_applicable"
+        },
+        "finale_live_hold_hierarchy": {
+          "status": "pass",
+          "stable_start": 257,
+          "stable_frames": 73,
+          "stable_seconds": 2.4333,
+          "visible_window_count": 4,
+          "area_ratio": 1.0,
+          "leader_area_share": 0.2541,
+          "gain_separation": 0.17,
+          "canvas_video_fraction": 0.49421,
+          "true_peak_dbtp": -3.7,
+          "adjacent_repeats": 0
+        },
+        "face_safe_effect_geometry": {
+          "status": "not_applicable"
+        },
+        "fresh_media_no_blacklist_or_h3": {
+          "status": "pass",
+          "previous_sha256": "367e08601ec47ef8d146d18f20c01d896cf15e1aefb7524e3a223b67d1787fd4",
+          "new_sha256": "d0e7e26d6f0c267478eb279348777a57058810259300c75f8e95b1c4d6b8fbd5",
+          "sar": "1:1",
+          "blacklisted_sources": [],
+          "h3_calls": 0
+        }
+      },
+      "passed": true
+    }
+  }
+}

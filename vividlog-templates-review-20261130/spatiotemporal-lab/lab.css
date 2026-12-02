@@ -17,3 +17,4 @@ button{border:1px solid #819287;border-radius:3px;padding:6px 10px;cursor:pointe
 .mechanism-review, .film-review { margin: .75rem 0; padding: .65rem .8rem; font-size: .9rem; line-height: 1.55; border-inline-start: 2px solid currentColor; }
 .film-review { margin: .75rem .8rem; }
 @media (max-width: 660px) { #review-ranking { grid-template-columns: 1fr; } }
+.edition-toggle{display:flex;gap:5px;flex-wrap:wrap}.edition-toggle button{white-space:nowrap}.film-v2-status{margin:8px 12px;padding:7px 9px;border-inline-start:3px solid #4d8565;background:#edf4e8;font-size:12px;color:#28523c}#v2-fixes{list-style:none;padding-left:0}#v2-fixes li{display:grid;grid-template-columns:minmax(9rem,1fr) 3fr;gap:12px;padding:7px 0;border-bottom:1px solid var(--edge);font-size:13px}@media(max-width:620px){#v2-fixes li{display:block}#v2-fixes li>span{display:block;margin-top:4px}}

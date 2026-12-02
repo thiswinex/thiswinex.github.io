@@ -15,6 +15,8 @@ try {
 } catch {}
 let activeType='all';
 let playing=null;
+let edition='v2';
+const updates=[];
 
 function arc(template){return q(template).content.firstElementChild.cloneNode(true);}
 function text(tag,value){const element=document.createElement(tag);element.textContent=value;return element;}
@@ -61,29 +63,50 @@ function filmCard(film,spec,review){
   const card=arc('#film-template');
   card.dataset.film=film.id;
   const player=q('video',card);
-  player.src=film.video;player.poster=film.poster;
   player.setAttribute('aria-label',`${spec.name} ${film.group_label}`);
   player.addEventListener('play',()=>{
     if(playing&&playing!==player)playing.pause();
     playing=player;
   });
   q('h3',card).textContent=film.group_label;
-  q('.spec',card).textContent=`${film.seconds.toFixed(2)} 秒 · 30 fps`;
   const figure=q('.steps-image',card);
-  figure.href=film.storyboard;
-  q('img',figure).src=film.storyboard;
   q('img',figure).alt=spec.steps.join('、');
   for(const [i,step] of spec.steps.entries()) q('.steps',card).append(text('span',`${i+1} ${step}`));
   const note=review?.films[film.id];
   if(note){
     const element=q('.film-review',card);
-    element.textContent=note;
+    element.textContent=`V1 评审 · ${note}`;
     element.hidden=false;
   }
-  q('.motion',card).href=film.motion;
-  q('.overview',card).href=film.overview;
-  q('.download',card).href=film.video;
+  function displayEdition(){
+    const selected=edition==='v2'?film.v2:film;
+    card.dataset.edition=edition;
+    player.src=selected.video;
+    player.poster=selected.poster;
+    q('.spec',card).textContent=`${edition.toUpperCase()} · ${selected.seconds.toFixed(2)} 秒 · 30 fps`;
+    figure.href=selected.storyboard;
+    q('img',figure).src=selected.storyboard;
+    q('.motion',card).href=selected.motion;
+    q('.overview',card).href=selected.overview;
+    q('.download',card).href=selected.video;
+    const status=q('.film-v2-status',card);
+    status.hidden=edition!=='v2';
+    status.textContent=`V2 · ${film.v2.improvement} · 自动验收通过`;
+  }
+  updates.push(displayEdition);
+  displayEdition();
   return card;
+}
+function changeEdition(next){
+  if(next===edition)return;
+  if(playing)playing.pause();
+  playing=null;
+  edition=next;
+  for(const button of document.querySelectorAll('[data-edition]')){
+    if(button.tagName==='BUTTON')button.setAttribute('aria-pressed',button.dataset.edition===edition);
+  }
+  for(const refresh of updates)refresh();
+  update();
 }
 function mechanismCard(spec,review){
   const panel=arc('#mechanism-template');
@@ -111,6 +134,13 @@ function showReview(data,mechanisms){
   q('#review-method',section).textContent=data.method;
   q('#review-weights',section).textContent=data.weights;
   q('#review-recommendation',section).textContent=data.recommendation;
+  const approved=mechanisms.flatMap(spec=>spec.films).filter(row=>row.v2?.approved).length;
+  q('#v2-review-summary',section).textContent=`V2 更新 ${approved} 条。切换版本可在同一张卡上比较视频和动作分解。`;
+  q('#v2-fixes',section).replaceChildren(...mechanisms.map(spec=>{
+    const li=text('li','');
+    li.append(anchor(`${spec.id} · ${spec.name}`,`#${spec.id}`),text('span',spec.v2_summary));
+    return li;
+  }));
   const score=(review,key)=>key==='combined'
     ? Math.round(40*review.idea+60*review.execution)/100
     : review[key];
@@ -137,7 +167,7 @@ function showReview(data,mechanisms){
   section.hidden=false;
 }
 async function display(){
-  const response=await fetch('lab-data.json');if(!response.ok)throw new Error('gallery data unavailable');
+  const response=await fetch('lab-data.json?v=motion-v2');if(!response.ok)throw new Error('gallery data unavailable');
   const data=await response.json();
   const review=await fetch('review.json?v=20261202')
     .then(result=>result.ok?result.json():null).catch(()=>null);
@@ -163,6 +193,9 @@ async function display(){
   q('#saved-only').onclick=({currentTarget})=>{
     currentTarget.setAttribute('aria-pressed',currentTarget.getAttribute('aria-pressed')!=='true');update();
   };
+  for(const button of document.querySelectorAll('button[data-edition]')){
+    button.onclick=()=>changeEdition(button.dataset.edition);
+  }
   const list=text('dl','');
   for(const row of data.curation.story){
     const status=row.slots.length===row.requested?'':`（输出 ${row.slots.length} 格）`;

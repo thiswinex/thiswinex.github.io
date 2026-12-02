@@ -18,7 +18,17 @@
           "storyboard": "films/P01/dali/storyboard.jpg",
           "poster": "films/P01/dali/poster.jpg",
           "motion": "films/P01/dali/10fps.jpg",
-          "overview": "films/P01/dali/1fps.jpg"
+          "overview": "films/P01/dali/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P01/dali/film.mp4",
+            "poster": "films-v2/P01/dali/poster.jpg",
+            "storyboard": "films-v2/P01/dali/storyboard.jpg",
+            "overview": "films-v2/P01/dali/1fps.jpg",
+            "motion": "films-v2/P01/dali/10fps.jpg",
+            "seconds": 10.5,
+            "approved": true,
+            "improvement": "手势光环锚定衣身，落位主体先单独领播"
+          }
         },
         {
           "id": "P01-zoo",
@@ -28,7 +38,17 @@
           "storyboard": "films/P01/zoo/storyboard.jpg",
           "poster": "films/P01/zoo/poster.jpg",
           "motion": "films/P01/zoo/10fps.jpg",
-          "overview": "films/P01/zoo/1fps.jpg"
+          "overview": "films/P01/zoo/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P01/zoo/film.mp4",
+            "poster": "films-v2/P01/zoo/poster.jpg",
+            "storyboard": "films-v2/P01/zoo/storyboard.jpg",
+            "overview": "films-v2/P01/zoo/1fps.jpg",
+            "motion": "films-v2/P01/zoo/10fps.jpg",
+            "seconds": 10.5,
+            "approved": true,
+            "improvement": "首选更清楚的大象轮廓，拖拽弧线延续原片移动方向"
+          }
         },
         {
           "id": "P01-outing-30",
@@ -38,9 +58,20 @@
           "storyboard": "films/P01/outing-30/storyboard.jpg",
           "poster": "films/P01/outing-30/poster.jpg",
           "motion": "films/P01/outing-30/10fps.jpg",
-          "overview": "films/P01/outing-30/1fps.jpg"
+          "overview": "films/P01/outing-30/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P01/outing-30/film.mp4",
+            "poster": "films-v2/P01/outing-30/poster.jpg",
+            "storyboard": "films-v2/P01/outing-30/storyboard.jpg",
+            "overview": "films-v2/P01/outing-30/1fps.jpg",
+            "motion": "films-v2/P01/outing-30/10fps.jpg",
+            "seconds": 10.5,
+            "approved": true,
+            "improvement": "三个落位格用独立实景，主格领先点亮"
+          }
         }
-      ]
+      ],
+      "v2_summary": "手势光环锚定衣身，落位主体先单独领播。 首选更清楚的大象轮廓，拖拽弧线延续原片移动方向。 三个落位格用独立实景，主格领先点亮。"
     },
     {
       "id": "P02",
@@ -60,7 +91,17 @@
           "storyboard": "films/P02/dali/storyboard.jpg",
           "poster": "films/P02/dali/poster.jpg",
           "motion": "films/P02/dali/10fps.jpg",
-          "overview": "films/P02/dali/1fps.jpg"
+          "overview": "films/P02/dali/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P02/dali/film.mp4",
+            "poster": "films-v2/P02/dali/poster.jpg",
+            "storyboard": "films-v2/P02/dali/storyboard.jpg",
+            "overview": "films-v2/P02/dali/1fps.jpg",
+            "motion": "films-v2/P02/dali/10fps.jpg",
+            "seconds": 10.5,
+            "approved": true,
+            "improvement": "抓帧后停 0.4 秒，结尾分身逐层解冻"
+          }
         },
         {
           "id": "P02-zoo",
@@ -70,7 +111,17 @@
           "storyboard": "films/P02/zoo/storyboard.jpg",
           "poster": "films/P02/zoo/poster.jpg",
           "motion": "films/P02/zoo/10fps.jpg",
-          "overview": "films/P02/zoo/1fps.jpg"
+          "overview": "films/P02/zoo/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P02/zoo/film.mp4",
+            "poster": "films-v2/P02/zoo/poster.jpg",
+            "storyboard": "films-v2/P02/zoo/storyboard.jpg",
+            "overview": "films-v2/P02/zoo/1fps.jpg",
+            "motion": "films-v2/P02/zoo/10fps.jpg",
+            "seconds": 10.5,
+            "approved": true,
+            "improvement": "提亮底板，首个分身放大，其余回落为陪衬"
+          }
         },
         {
           "id": "P02-outing-30",
@@ -80,9 +131,20 @@
           "storyboard": "films/P02/outing-30/storyboard.jpg",
           "poster": "films/P02/outing-30/poster.jpg",
           "motion": "films/P02/outing-30/10fps.jpg",
-          "overview": "films/P02/outing-30/1fps.jpg"
+          "overview": "films/P02/outing-30/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P02/outing-30/film.mp4",
+            "poster": "films-v2/P02/outing-30/poster.jpg",
+            "storyboard": "films-v2/P02/outing-30/storyboard.jpg",
+            "overview": "films-v2/P02/outing-30/1fps.jpg",
+            "motion": "films-v2/P02/outing-30/10fps.jpg",
+            "seconds": 10.5,
+            "approved": true,
+            "improvement": "保留三个分身，最清楚的主角最后恢复动作"
+          }
         }
-      ]
+      ],
+      "v2_summary": "抓帧后停 0.4 秒，结尾分身逐层解冻。 提亮底板，首个分身放大，其余回落为陪衬。 保留三个分身，最清楚的主角最后恢复动作。"
     },
     {
       "id": "P03",
@@ -102,7 +164,17 @@
           "storyboard": "films/P03/dali/storyboard.jpg",
           "poster": "films/P03/dali/poster.jpg",
           "motion": "films/P03/dali/10fps.jpg",
-          "overview": "films/P03/dali/1fps.jpg"
+          "overview": "films/P03/dali/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P03/dali/film.mp4",
+            "poster": "films-v2/P03/dali/poster.jpg",
+            "storyboard": "films-v2/P03/dali/storyboard.jpg",
+            "overview": "films-v2/P03/dali/1fps.jpg",
+            "motion": "films-v2/P03/dali/10fps.jpg",
+            "seconds": 11.333333333333334,
+            "approved": true,
+            "improvement": "浅色相册，双指推近与归位使用相同人脸锚点"
+          }
         },
         {
           "id": "P03-zoo",
@@ -112,7 +184,17 @@
           "storyboard": "films/P03/zoo/storyboard.jpg",
           "poster": "films/P03/zoo/poster.jpg",
           "motion": "films/P03/zoo/10fps.jpg",
-          "overview": "films/P03/zoo/1fps.jpg"
+          "overview": "films/P03/zoo/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P03/zoo/film.mp4",
+            "poster": "films-v2/P03/zoo/poster.jpg",
+            "storyboard": "films-v2/P03/zoo/storyboard.jpg",
+            "overview": "films-v2/P03/zoo/1fps.jpg",
+            "motion": "films-v2/P03/zoo/10fps.jpg",
+            "seconds": 11.333333333333334,
+            "approved": true,
+            "improvement": "中央大窗保留选中主体，两侧胶卷缩小"
+          }
         },
         {
           "id": "P03-outing-30",
@@ -122,9 +204,20 @@
           "storyboard": "films/P03/outing-30/storyboard.jpg",
           "poster": "films/P03/outing-30/poster.jpg",
           "motion": "films/P03/outing-30/10fps.jpg",
-          "overview": "films/P03/outing-30/1fps.jpg"
+          "overview": "films/P03/outing-30/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P03/outing-30/film.mp4",
+            "poster": "films-v2/P03/outing-30/poster.jpg",
+            "storyboard": "films-v2/P03/outing-30/storyboard.jpg",
+            "overview": "films-v2/P03/outing-30/1fps.jpg",
+            "motion": "films-v2/P03/outing-30/10fps.jpg",
+            "seconds": 11.333333333333334,
+            "approved": true,
+            "improvement": "3 像素选中描边，未选缩略图先压暗"
+          }
         }
-      ]
+      ],
+      "v2_summary": "浅色相册，双指推近与归位使用相同人脸锚点。 中央大窗保留选中主体，两侧胶卷缩小。 3 像素选中描边，未选缩略图先压暗。"
     },
     {
       "id": "P04",
@@ -144,7 +237,17 @@
           "storyboard": "films/P04/dali/storyboard.jpg",
           "poster": "films/P04/dali/poster.jpg",
           "motion": "films/P04/dali/10fps.jpg",
-          "overview": "films/P04/dali/1fps.jpg"
+          "overview": "films/P04/dali/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P04/dali/film.mp4",
+            "poster": "films-v2/P04/dali/poster.jpg",
+            "storyboard": "films-v2/P04/dali/storyboard.jpg",
+            "overview": "films-v2/P04/dali/1fps.jpg",
+            "motion": "films-v2/P04/dali/10fps.jpg",
+            "seconds": 10.5,
+            "approved": true,
+            "improvement": "沿人像锚点单轴拉远，四窗落稳停留"
+          }
         },
         {
           "id": "P04-zoo",
@@ -154,7 +257,17 @@
           "storyboard": "films/P04/zoo/storyboard.jpg",
           "poster": "films/P04/zoo/poster.jpg",
           "motion": "films/P04/zoo/10fps.jpg",
-          "overview": "films/P04/zoo/1fps.jpg"
+          "overview": "films/P04/zoo/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P04/zoo/film.mp4",
+            "poster": "films-v2/P04/zoo/poster.jpg",
+            "storyboard": "films-v2/P04/zoo/storyboard.jpg",
+            "overview": "films-v2/P04/zoo/1fps.jpg",
+            "motion": "films-v2/P04/zoo/10fps.jpg",
+            "seconds": 10.5,
+            "approved": true,
+            "improvement": "飞离后首窗继续领焦，再移交角落窗口"
+          }
         },
         {
           "id": "P04-outing-30",
@@ -164,9 +277,20 @@
           "storyboard": "films/P04/outing-30/storyboard.jpg",
           "poster": "films/P04/outing-30/poster.jpg",
           "motion": "films/P04/outing-30/10fps.jpg",
-          "overview": "films/P04/outing-30/1fps.jpg"
+          "overview": "films/P04/outing-30/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P04/outing-30/film.mp4",
+            "poster": "films-v2/P04/outing-30/poster.jpg",
+            "storyboard": "films-v2/P04/outing-30/storyboard.jpg",
+            "overview": "films-v2/P04/outing-30/1fps.jpg",
+            "motion": "films-v2/P04/outing-30/10fps.jpg",
+            "seconds": 10.5,
+            "approved": true,
+            "improvement": "不等权的四窗面积，末段保持稳定俯览"
+          }
         }
-      ]
+      ],
+      "v2_summary": "沿人像锚点单轴拉远，四窗落稳停留。 飞离后首窗继续领焦，再移交角落窗口。 不等权的四窗面积，末段保持稳定俯览。"
     },
     {
       "id": "P05",
@@ -186,7 +310,17 @@
           "storyboard": "films/P05/dali/storyboard.jpg",
           "poster": "films/P05/dali/poster.jpg",
           "motion": "films/P05/dali/10fps.jpg",
-          "overview": "films/P05/dali/1fps.jpg"
+          "overview": "films/P05/dali/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P05/dali/film.mp4",
+            "poster": "films-v2/P05/dali/poster.jpg",
+            "storyboard": "films-v2/P05/dali/storyboard.jpg",
+            "overview": "films-v2/P05/dali/1fps.jpg",
+            "motion": "films-v2/P05/dali/10fps.jpg",
+            "seconds": 10.5,
+            "approved": true,
+            "improvement": "减淡木纹和影子，首段俯掠保留人脸"
+          }
         },
         {
           "id": "P05-zoo",
@@ -196,7 +330,17 @@
           "storyboard": "films/P05/zoo/storyboard.jpg",
           "poster": "films/P05/zoo/poster.jpg",
           "motion": "films/P05/zoo/10fps.jpg",
-          "overview": "films/P05/zoo/1fps.jpg"
+          "overview": "films/P05/zoo/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P05/zoo/film.mp4",
+            "poster": "films-v2/P05/zoo/poster.jpg",
+            "storyboard": "films-v2/P05/zoo/storyboard.jpg",
+            "overview": "films-v2/P05/zoo/1fps.jpg",
+            "motion": "films-v2/P05/zoo/10fps.jpg",
+            "seconds": 10.5,
+            "approved": true,
+            "improvement": "相纸横纵错开，斜转一次后到俯视"
+          }
         },
         {
           "id": "P05-outing-30",
@@ -206,9 +350,20 @@
           "storyboard": "films/P05/outing-30/storyboard.jpg",
           "poster": "films/P05/outing-30/poster.jpg",
           "motion": "films/P05/outing-30/10fps.jpg",
-          "overview": "films/P05/outing-30/1fps.jpg"
+          "overview": "films/P05/outing-30/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P05/outing-30/film.mp4",
+            "poster": "films-v2/P05/outing-30/poster.jpg",
+            "storyboard": "films-v2/P05/outing-30/storyboard.jpg",
+            "overview": "films-v2/P05/outing-30/1fps.jpg",
+            "motion": "films-v2/P05/outing-30/10fps.jpg",
+            "seconds": 10.5,
+            "approved": true,
+            "improvement": "限制横滚，结尾拉近纸墙占屏"
+          }
         }
-      ]
+      ],
+      "v2_summary": "减淡木纹和影子，首段俯掠保留人脸。 相纸横纵错开，斜转一次后到俯视。 限制横滚，结尾拉近纸墙占屏。"
     },
     {
       "id": "P06",
@@ -228,7 +383,17 @@
           "storyboard": "films/P06/dali/storyboard.jpg",
           "poster": "films/P06/dali/poster.jpg",
           "motion": "films/P06/dali/10fps.jpg",
-          "overview": "films/P06/dali/1fps.jpg"
+          "overview": "films/P06/dali/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P06/dali/film.mp4",
+            "poster": "films-v2/P06/dali/poster.jpg",
+            "storyboard": "films-v2/P06/dali/storyboard.jpg",
+            "overview": "films-v2/P06/dali/1fps.jpg",
+            "motion": "films-v2/P06/dali/10fps.jpg",
+            "seconds": 10.5,
+            "approved": true,
+            "improvement": "人物在首窗，折轴与人脸保持净距"
+          }
         },
         {
           "id": "P06-zoo",
@@ -238,7 +403,17 @@
           "storyboard": "films/P06/zoo/storyboard.jpg",
           "poster": "films/P06/zoo/poster.jpg",
           "motion": "films/P06/zoo/10fps.jpg",
-          "overview": "films/P06/zoo/1fps.jpg"
+          "overview": "films/P06/zoo/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P06/zoo/film.mp4",
+            "poster": "films-v2/P06/zoo/poster.jpg",
+            "storyboard": "films-v2/P06/zoo/storyboard.jpg",
+            "overview": "films-v2/P06/zoo/1fps.jpg",
+            "motion": "films-v2/P06/zoo/10fps.jpg",
+            "seconds": 10.5,
+            "approved": true,
+            "improvement": "按源片动作幅度分配快慢窗，增加速度字样"
+          }
         },
         {
           "id": "P06-outing-30",
@@ -248,9 +423,20 @@
           "storyboard": "films/P06/outing-30/storyboard.jpg",
           "poster": "films/P06/outing-30/poster.jpg",
           "motion": "films/P06/outing-30/10fps.jpg",
-          "overview": "films/P06/outing-30/1fps.jpg"
+          "overview": "films/P06/outing-30/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P06/outing-30/film.mp4",
+            "poster": "films-v2/P06/outing-30/poster.jpg",
+            "storyboard": "films-v2/P06/outing-30/storyboard.jpg",
+            "overview": "films-v2/P06/outing-30/1fps.jpg",
+            "motion": "films-v2/P06/outing-30/10fps.jpg",
+            "seconds": 10.5,
+            "approved": true,
+            "improvement": "首折完全展平再点亮其余格并分速"
+          }
         }
-      ]
+      ],
+      "v2_summary": "人物在首窗，折轴与人脸保持净距。 按源片动作幅度分配快慢窗，增加速度字样。 首折完全展平再点亮其余格并分速。"
     },
     {
       "id": "P07",
@@ -270,7 +456,17 @@
           "storyboard": "films/P07/dali/storyboard.jpg",
           "poster": "films/P07/dali/poster.jpg",
           "motion": "films/P07/dali/10fps.jpg",
-          "overview": "films/P07/dali/1fps.jpg"
+          "overview": "films/P07/dali/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P07/dali/film.mp4",
+            "poster": "films-v2/P07/dali/poster.jpg",
+            "storyboard": "films-v2/P07/dali/storyboard.jpg",
+            "overview": "films-v2/P07/dali/1fps.jpg",
+            "motion": "films-v2/P07/dali/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "可见前导轮廓触到框边时再点亮下一格"
+          }
         },
         {
           "id": "P07-zoo",
@@ -280,7 +476,17 @@
           "storyboard": "films/P07/zoo/storyboard.jpg",
           "poster": "films/P07/zoo/poster.jpg",
           "motion": "films/P07/zoo/10fps.jpg",
-          "overview": "films/P07/zoo/1fps.jpg"
+          "overview": "films/P07/zoo/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P07/zoo/film.mp4",
+            "poster": "films-v2/P07/zoo/poster.jpg",
+            "storyboard": "films-v2/P07/zoo/storyboard.jpg",
+            "overview": "films-v2/P07/zoo/1fps.jpg",
+            "motion": "films-v2/P07/zoo/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "放大主体，接触时加暖高光，亮过的窗持续全彩"
+          }
         },
         {
           "id": "P07-outing-30",
@@ -290,9 +496,20 @@
           "storyboard": "films/P07/outing-30/storyboard.jpg",
           "poster": "films/P07/outing-30/poster.jpg",
           "motion": "films/P07/outing-30/10fps.jpg",
-          "overview": "films/P07/outing-30/1fps.jpg"
+          "overview": "films/P07/outing-30/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P07/outing-30/film.mp4",
+            "poster": "films-v2/P07/outing-30/poster.jpg",
+            "storyboard": "films-v2/P07/outing-30/storyboard.jpg",
+            "overview": "films-v2/P07/outing-30/1fps.jpg",
+            "motion": "films-v2/P07/outing-30/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "末窗提早点亮，结尾加长三窗齐播"
+          }
         }
-      ]
+      ],
+      "v2_summary": "可见前导轮廓触到框边时再点亮下一格。 放大主体，接触时加暖高光，亮过的窗持续全彩。 末窗提早点亮，结尾加长三窗齐播。"
     },
     {
       "id": "P08",
@@ -312,7 +529,17 @@
           "storyboard": "films/P08/dali/storyboard.jpg",
           "poster": "films/P08/dali/poster.jpg",
           "motion": "films/P08/dali/10fps.jpg",
-          "overview": "films/P08/dali/1fps.jpg"
+          "overview": "films/P08/dali/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P08/dali/film.mp4",
+            "poster": "films-v2/P08/dali/poster.jpg",
+            "storyboard": "films-v2/P08/dali/storyboard.jpg",
+            "overview": "films-v2/P08/dali/1fps.jpg",
+            "motion": "films-v2/P08/dali/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "人像下沿压住木梁，两层接触阴影沿承重点起效"
+          }
         },
         {
           "id": "P08-zoo",
@@ -322,7 +549,17 @@
           "storyboard": "films/P08/zoo/storyboard.jpg",
           "poster": "films/P08/zoo/poster.jpg",
           "motion": "films/P08/zoo/10fps.jpg",
-          "overview": "films/P08/zoo/1fps.jpg"
+          "overview": "films/P08/zoo/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P08/zoo/film.mp4",
+            "poster": "films-v2/P08/zoo/poster.jpg",
+            "storyboard": "films-v2/P08/zoo/storyboard.jpg",
+            "overview": "films-v2/P08/zoo/1fps.jpg",
+            "motion": "films-v2/P08/zoo/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "草地与支撑横边对位，临界阻尼落位"
+          }
         },
         {
           "id": "P08-outing-30",
@@ -332,9 +569,20 @@
           "storyboard": "films/P08/outing-30/storyboard.jpg",
           "poster": "films/P08/outing-30/poster.jpg",
           "motion": "films/P08/outing-30/10fps.jpg",
-          "overview": "films/P08/outing-30/1fps.jpg"
+          "overview": "films/P08/outing-30/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P08/outing-30/film.mp4",
+            "poster": "films-v2/P08/outing-30/poster.jpg",
+            "storyboard": "films-v2/P08/outing-30/storyboard.jpg",
+            "overview": "films-v2/P08/outing-30/1fps.jpg",
+            "motion": "films-v2/P08/outing-30/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "先交代街景尺度，再让人物遮窗、靠住框边"
+          }
         }
-      ]
+      ],
+      "v2_summary": "人像下沿压住木梁，两层接触阴影沿承重点起效。 草地与支撑横边对位，临界阻尼落位。 先交代街景尺度，再让人物遮窗、靠住框边。"
     },
     {
       "id": "P09",
@@ -354,7 +602,17 @@
           "storyboard": "films/P09/dali/storyboard.jpg",
           "poster": "films/P09/dali/poster.jpg",
           "motion": "films/P09/dali/10fps.jpg",
-          "overview": "films/P09/dali/1fps.jpg"
+          "overview": "films/P09/dali/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P09/dali/film.mp4",
+            "poster": "films-v2/P09/dali/poster.jpg",
+            "storyboard": "films-v2/P09/dali/storyboard.jpg",
+            "overview": "films-v2/P09/dali/1fps.jpg",
+            "motion": "films-v2/P09/dali/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "第一条实况首帧出现，0.25 秒波形起伏"
+          }
         },
         {
           "id": "P09-zoo",
@@ -364,7 +622,17 @@
           "storyboard": "films/P09/zoo/storyboard.jpg",
           "poster": "films/P09/zoo/poster.jpg",
           "motion": "films/P09/zoo/10fps.jpg",
-          "overview": "films/P09/zoo/1fps.jpg"
+          "overview": "films/P09/zoo/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P09/zoo/film.mp4",
+            "poster": "films-v2/P09/zoo/poster.jpg",
+            "storyboard": "films-v2/P09/zoo/storyboard.jpg",
+            "overview": "films-v2/P09/zoo/1fps.jpg",
+            "motion": "films-v2/P09/zoo/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "更清楚的近景领开场，爱心移到气泡外侧"
+          }
         },
         {
           "id": "P09-outing-30",
@@ -374,9 +642,20 @@
           "storyboard": "films/P09/outing-30/storyboard.jpg",
           "poster": "films/P09/outing-30/poster.jpg",
           "motion": "films/P09/outing-30/10fps.jpg",
-          "overview": "films/P09/outing-30/1fps.jpg"
+          "overview": "films/P09/outing-30/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P09/outing-30/film.mp4",
+            "poster": "films-v2/P09/outing-30/poster.jpg",
+            "storyboard": "films-v2/P09/outing-30/storyboard.jpg",
+            "overview": "films-v2/P09/outing-30/1fps.jpg",
+            "motion": "films-v2/P09/outing-30/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "滑入停稳和双击分开，结尾保留主导大窗"
+          }
         }
-      ]
+      ],
+      "v2_summary": "第一条实况首帧出现，0.25 秒波形起伏。 更清楚的近景领开场，爱心移到气泡外侧。 滑入停稳和双击分开，结尾保留主导大窗。"
     },
     {
       "id": "P10",
@@ -396,7 +675,17 @@
           "storyboard": "films/P10/dali/storyboard.jpg",
           "poster": "films/P10/dali/poster.jpg",
           "motion": "films/P10/dali/10fps.jpg",
-          "overview": "films/P10/dali/1fps.jpg"
+          "overview": "films/P10/dali/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P10/dali/film.mp4",
+            "poster": "films-v2/P10/dali/poster.jpg",
+            "storyboard": "films-v2/P10/dali/storyboard.jpg",
+            "overview": "films-v2/P10/dali/1fps.jpg",
+            "motion": "films-v2/P10/dali/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "对焦跟着蓝衣和可见人脸，第二张相纸先在画面中央停一拍"
+          }
         },
         {
           "id": "P10-zoo",
@@ -406,7 +695,17 @@
           "storyboard": "films/P10/zoo/storyboard.jpg",
           "poster": "films/P10/zoo/poster.jpg",
           "motion": "films/P10/zoo/10fps.jpg",
-          "overview": "films/P10/zoo/1fps.jpg"
+          "overview": "films/P10/zoo/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P10/zoo/film.mp4",
+            "poster": "films-v2/P10/zoo/poster.jpg",
+            "storyboard": "films-v2/P10/zoo/storyboard.jpg",
+            "overview": "films-v2/P10/zoo/1fps.jpg",
+            "motion": "films-v2/P10/zoo/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "快门先闪，相纸延迟吐出，保持主镜头清楚"
+          }
         },
         {
           "id": "P10-outing-30",
@@ -416,9 +715,20 @@
           "storyboard": "films/P10/outing-30/storyboard.jpg",
           "poster": "films/P10/outing-30/poster.jpg",
           "motion": "films/P10/outing-30/10fps.jpg",
-          "overview": "films/P10/outing-30/1fps.jpg"
+          "overview": "films/P10/outing-30/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P10/outing-30/film.mp4",
+            "poster": "films-v2/P10/outing-30/poster.jpg",
+            "storyboard": "films-v2/P10/outing-30/storyboard.jpg",
+            "overview": "films-v2/P10/outing-30/1fps.jpg",
+            "motion": "films-v2/P10/outing-30/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "末张相纸半拍后落位，延长四窗同播"
+          }
         }
-      ]
+      ],
+      "v2_summary": "对焦跟着蓝衣和可见人脸，第二张相纸先在画面中央停一拍。 快门先闪，相纸延迟吐出，保持主镜头清楚。 末张相纸半拍后落位，延长四窗同播。"
     },
     {
       "id": "P11",
@@ -438,7 +748,17 @@
           "storyboard": "films/P11/dali/storyboard.jpg",
           "poster": "films/P11/dali/poster.jpg",
           "motion": "films/P11/dali/10fps.jpg",
-          "overview": "films/P11/dali/1fps.jpg"
+          "overview": "films/P11/dali/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P11/dali/film.mp4",
+            "poster": "films-v2/P11/dali/poster.jpg",
+            "storyboard": "films-v2/P11/dali/storyboard.jpg",
+            "overview": "films-v2/P11/dali/1fps.jpg",
+            "motion": "films-v2/P11/dali/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "湿笔从面部和衣物边缘擦入，水彩质地延长"
+          }
         },
         {
           "id": "P11-zoo",
@@ -448,7 +768,17 @@
           "storyboard": "films/P11/zoo/storyboard.jpg",
           "poster": "films/P11/zoo/poster.jpg",
           "motion": "films/P11/zoo/10fps.jpg",
-          "overview": "films/P11/zoo/1fps.jpg"
+          "overview": "films/P11/zoo/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P11/zoo/film.mp4",
+            "poster": "films-v2/P11/zoo/poster.jpg",
+            "storyboard": "films-v2/P11/zoo/storyboard.jpg",
+            "overview": "films-v2/P11/zoo/1fps.jpg",
+            "motion": "films-v2/P11/zoo/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "边缘更柔，笔锋顺动物与游客移动方向推进"
+          }
         },
         {
           "id": "P11-outing-30",
@@ -458,9 +788,20 @@
           "storyboard": "films/P11/outing-30/storyboard.jpg",
           "poster": "films/P11/outing-30/poster.jpg",
           "motion": "films/P11/outing-30/10fps.jpg",
-          "overview": "films/P11/outing-30/1fps.jpg"
+          "overview": "films/P11/outing-30/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P11/outing-30/film.mp4",
+            "poster": "films-v2/P11/outing-30/poster.jpg",
+            "storyboard": "films-v2/P11/outing-30/storyboard.jpg",
+            "overview": "films-v2/P11/outing-30/1fps.jpg",
+            "motion": "films-v2/P11/outing-30/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "湿痕按实拍暖色和绿荫取色"
+          }
         }
-      ]
+      ],
+      "v2_summary": "湿笔从面部和衣物边缘擦入，水彩质地延长。 边缘更柔，笔锋顺动物与游客移动方向推进。 湿痕按实拍暖色和绿荫取色。"
     },
     {
       "id": "P12",
@@ -480,7 +821,17 @@
           "storyboard": "films/P12/dali/storyboard.jpg",
           "poster": "films/P12/dali/poster.jpg",
           "motion": "films/P12/dali/10fps.jpg",
-          "overview": "films/P12/dali/1fps.jpg"
+          "overview": "films/P12/dali/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P12/dali/film.mp4",
+            "poster": "films-v2/P12/dali/poster.jpg",
+            "storyboard": "films-v2/P12/dali/storyboard.jpg",
+            "overview": "films-v2/P12/dali/1fps.jpg",
+            "motion": "films-v2/P12/dali/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "三个错相切片先建立同一动作，变阵后展开四景"
+          }
         },
         {
           "id": "P12-zoo",
@@ -490,7 +841,17 @@
           "storyboard": "films/P12/zoo/storyboard.jpg",
           "poster": "films/P12/zoo/poster.jpg",
           "motion": "films/P12/zoo/10fps.jpg",
-          "overview": "films/P12/zoo/1fps.jpg"
+          "overview": "films/P12/zoo/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P12/zoo/film.mp4",
+            "poster": "films-v2/P12/zoo/poster.jpg",
+            "storyboard": "films-v2/P12/zoo/storyboard.jpg",
+            "overview": "films-v2/P12/zoo/1fps.jpg",
+            "motion": "films-v2/P12/zoo/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "先保持同一动作至少 1.8 秒，再轮换场景"
+          }
         },
         {
           "id": "P12-outing-30",
@@ -500,9 +861,20 @@
           "storyboard": "films/P12/outing-30/storyboard.jpg",
           "poster": "films/P12/outing-30/poster.jpg",
           "motion": "films/P12/outing-30/10fps.jpg",
-          "overview": "films/P12/outing-30/1fps.jpg"
+          "overview": "films/P12/outing-30/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P12/outing-30/film.mp4",
+            "poster": "films-v2/P12/outing-30/poster.jpg",
+            "storyboard": "films-v2/P12/outing-30/storyboard.jpg",
+            "overview": "films-v2/P12/outing-30/1fps.jpg",
+            "motion": "films-v2/P12/outing-30/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "缩短错相段，四格排序提前定住后收尾"
+          }
         }
-      ]
+      ],
+      "v2_summary": "三个错相切片先建立同一动作，变阵后展开四景。 先保持同一动作至少 1.8 秒，再轮换场景。 缩短错相段，四格排序提前定住后收尾。"
     },
     {
       "id": "P13",
@@ -522,7 +894,17 @@
           "storyboard": "films/P13/dali/storyboard.jpg",
           "poster": "films/P13/dali/poster.jpg",
           "motion": "films/P13/dali/10fps.jpg",
-          "overview": "films/P13/dali/1fps.jpg"
+          "overview": "films/P13/dali/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P13/dali/film.mp4",
+            "poster": "films-v2/P13/dali/poster.jpg",
+            "storyboard": "films-v2/P13/dali/storyboard.jpg",
+            "overview": "films-v2/P13/dali/1fps.jpg",
+            "motion": "films-v2/P13/dali/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "木构远景标 END，倒放与标记及卷盘同步"
+          }
         },
         {
           "id": "P13-zoo",
@@ -532,7 +914,17 @@
           "storyboard": "films/P13/zoo/storyboard.jpg",
           "poster": "films/P13/zoo/poster.jpg",
           "motion": "films/P13/zoo/10fps.jpg",
-          "overview": "films/P13/zoo/1fps.jpg"
+          "overview": "films/P13/zoo/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P13/zoo/film.mp4",
+            "poster": "films-v2/P13/zoo/poster.jpg",
+            "storyboard": "films-v2/P13/zoo/storyboard.jpg",
+            "overview": "films-v2/P13/zoo/1fps.jpg",
+            "motion": "films-v2/P13/zoo/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "倒放前明确停一拍，让方向变化可读"
+          }
         },
         {
           "id": "P13-outing-30",
@@ -542,9 +934,20 @@
           "storyboard": "films/P13/outing-30/storyboard.jpg",
           "poster": "films/P13/outing-30/poster.jpg",
           "motion": "films/P13/outing-30/10fps.jpg",
-          "overview": "films/P13/outing-30/1fps.jpg"
+          "overview": "films/P13/outing-30/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P13/outing-30/film.mp4",
+            "poster": "films-v2/P13/outing-30/poster.jpg",
+            "storyboard": "films-v2/P13/outing-30/storyboard.jpg",
+            "overview": "films-v2/P13/outing-30/1fps.jpg",
+            "motion": "films-v2/P13/outing-30/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "保留倒计时与卷盘直到四窗正播完成"
+          }
         }
-      ]
+      ],
+      "v2_summary": "木构远景标 END，倒放与标记及卷盘同步。 倒放前明确停一拍，让方向变化可读。 保留倒计时与卷盘直到四窗正播完成。"
     },
     {
       "id": "P14",
@@ -564,7 +967,17 @@
           "storyboard": "films/P14/dali/storyboard.jpg",
           "poster": "films/P14/dali/poster.jpg",
           "motion": "films/P14/dali/10fps.jpg",
-          "overview": "films/P14/dali/1fps.jpg"
+          "overview": "films/P14/dali/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P14/dali/film.mp4",
+            "poster": "films-v2/P14/dali/poster.jpg",
+            "storyboard": "films-v2/P14/dali/storyboard.jpg",
+            "overview": "films-v2/P14/dali/1fps.jpg",
+            "motion": "films-v2/P14/dali/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "建筑和人物分到更易辨认的柱面，保留正面窗口"
+          }
         },
         {
           "id": "P14-zoo",
@@ -574,7 +987,17 @@
           "storyboard": "films/P14/zoo/storyboard.jpg",
           "poster": "films/P14/zoo/poster.jpg",
           "motion": "films/P14/zoo/10fps.jpg",
-          "overview": "films/P14/zoo/1fps.jpg"
+          "overview": "films/P14/zoo/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P14/zoo/film.mp4",
+            "poster": "films-v2/P14/zoo/poster.jpg",
+            "storyboard": "films-v2/P14/zoo/storyboard.jpg",
+            "overview": "films-v2/P14/zoo/1fps.jpg",
+            "motion": "films-v2/P14/zoo/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "侧面带上一片轮廓叠边，降低切换跳感"
+          }
         },
         {
           "id": "P14-outing-30",
@@ -584,9 +1007,20 @@
           "storyboard": "films/P14/outing-30/storyboard.jpg",
           "poster": "films/P14/outing-30/poster.jpg",
           "motion": "films/P14/outing-30/10fps.jpg",
-          "overview": "films/P14/outing-30/1fps.jpg"
+          "overview": "films/P14/outing-30/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P14/outing-30/film.mp4",
+            "poster": "films-v2/P14/outing-30/poster.jpg",
+            "storyboard": "films-v2/P14/outing-30/storyboard.jpg",
+            "overview": "films-v2/P14/outing-30/1fps.jpg",
+            "motion": "films-v2/P14/outing-30/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "室内主片先落，另外三面错时展开"
+          }
         }
-      ]
+      ],
+      "v2_summary": "建筑和人物分到更易辨认的柱面，保留正面窗口。 侧面带上一片轮廓叠边，降低切换跳感。 室内主片先落，另外三面错时展开。"
     },
     {
       "id": "P15",
@@ -606,7 +1040,17 @@
           "storyboard": "films/P15/dali/storyboard.jpg",
           "poster": "films/P15/dali/poster.jpg",
           "motion": "films/P15/dali/10fps.jpg",
-          "overview": "films/P15/dali/1fps.jpg"
+          "overview": "films/P15/dali/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P15/dali/film.mp4",
+            "poster": "films-v2/P15/dali/poster.jpg",
+            "storyboard": "films-v2/P15/dali/storyboard.jpg",
+            "overview": "films-v2/P15/dali/1fps.jpg",
+            "motion": "films-v2/P15/dali/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "蓝衣实况在圆洞内先预展，钻过后维持移动方向"
+          }
         },
         {
           "id": "P15-zoo",
@@ -616,7 +1060,17 @@
           "storyboard": "films/P15/zoo/storyboard.jpg",
           "poster": "films/P15/zoo/poster.jpg",
           "motion": "films/P15/zoo/10fps.jpg",
-          "overview": "films/P15/zoo/1fps.jpg"
+          "overview": "films/P15/zoo/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P15/zoo/film.mp4",
+            "poster": "films-v2/P15/zoo/poster.jpg",
+            "storyboard": "films-v2/P15/zoo/storyboard.jpg",
+            "overview": "films-v2/P15/zoo/1fps.jpg",
+            "motion": "films-v2/P15/zoo/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "圆环先盖住原主角一侧轮廓，穿出后解开"
+          }
         },
         {
           "id": "P15-outing-30",
@@ -626,9 +1080,20 @@
           "storyboard": "films/P15/outing-30/storyboard.jpg",
           "poster": "films/P15/outing-30/poster.jpg",
           "motion": "films/P15/outing-30/10fps.jpg",
-          "overview": "films/P15/outing-30/1fps.jpg"
+          "overview": "films/P15/outing-30/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P15/outing-30/film.mp4",
+            "poster": "films-v2/P15/outing-30/poster.jpg",
+            "storyboard": "films-v2/P15/outing-30/storyboard.jpg",
+            "overview": "films-v2/P15/outing-30/1fps.jpg",
+            "motion": "films-v2/P15/outing-30/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "下调环光，结尾用大主窗统领三个停靠窗"
+          }
         }
-      ]
+      ],
+      "v2_summary": "蓝衣实况在圆洞内先预展，钻过后维持移动方向。 圆环先盖住原主角一侧轮廓，穿出后解开。 下调环光，结尾用大主窗统领三个停靠窗。"
     },
     {
       "id": "P16",
@@ -648,7 +1113,17 @@
           "storyboard": "films/P16/dali/storyboard.jpg",
           "poster": "films/P16/dali/poster.jpg",
           "motion": "films/P16/dali/10fps.jpg",
-          "overview": "films/P16/dali/1fps.jpg"
+          "overview": "films/P16/dali/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P16/dali/film.mp4",
+            "poster": "films-v2/P16/dali/poster.jpg",
+            "storyboard": "films-v2/P16/dali/storyboard.jpg",
+            "overview": "films-v2/P16/dali/1fps.jpg",
+            "motion": "films-v2/P16/dali/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "主角牌沿近垂直弧线上提，铺桌后保留较大尺寸"
+          }
         },
         {
           "id": "P16-zoo",
@@ -658,7 +1133,17 @@
           "storyboard": "films/P16/zoo/storyboard.jpg",
           "poster": "films/P16/zoo/poster.jpg",
           "motion": "films/P16/zoo/10fps.jpg",
-          "overview": "films/P16/zoo/1fps.jpg"
+          "overview": "films/P16/zoo/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P16/zoo/film.mp4",
+            "poster": "films-v2/P16/zoo/poster.jpg",
+            "storyboard": "films-v2/P16/zoo/storyboard.jpg",
+            "overview": "films-v2/P16/zoo/1fps.jpg",
+            "motion": "films-v2/P16/zoo/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "草地景居中，厚白卡边和层间投影区分深度"
+          }
         },
         {
           "id": "P16-outing-30",
@@ -668,9 +1153,20 @@
           "storyboard": "films/P16/outing-30/storyboard.jpg",
           "poster": "films/P16/outing-30/poster.jpg",
           "motion": "films/P16/outing-30/10fps.jpg",
-          "overview": "films/P16/outing-30/1fps.jpg"
+          "overview": "films/P16/outing-30/1fps.jpg",
+          "v2": {
+            "video": "films-v2/P16/outing-30/film.mp4",
+            "poster": "films-v2/P16/outing-30/poster.jpg",
+            "storyboard": "films-v2/P16/outing-30/storyboard.jpg",
+            "overview": "films-v2/P16/outing-30/1fps.jpg",
+            "motion": "films-v2/P16/outing-30/10fps.jpg",
+            "seconds": 11.0,
+            "approved": true,
+            "improvement": "提早抽牌，结尾延长四格实况停驻"
+          }
         }
-      ]
+      ],
+      "v2_summary": "主角牌沿近垂直弧线上提，铺桌后保留较大尺寸。 草地景居中，厚白卡边和层间投影区分深度。 提早抽牌，结尾延长四格实况停驻。"
     }
   ],
   "curation": {

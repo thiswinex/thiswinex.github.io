@@ -4,7 +4,7 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="浏览 VividLog 的 16 款时空与交互机制、48 条动态样片，从大理、动物园和逛街素材中挑选收藏。">
   <title>时空与交互创意实验室 · VividLog</title>
-  <link rel="stylesheet" href="lab.css?v=20261202-review"><script src="lab.js?v=20261202-review" defer></script>
+  <link rel="stylesheet" href="lab.css?v=motion-v2"><script src="lab.js?v=motion-v2" defer></script>
 </head>
 <body>
   <header class="shell masthead"><a href="../" class="brand">VividLog</a><a href="../xhs-top20-concepts/">静态概念</a><a href="#review">动效评审</a><a href="#curation">选片记录</a></header>
@@ -19,8 +19,9 @@
       <h2>16 款动效评审</h2>
       <p id="review-method"></p>
       <p><strong id="review-recommendation"></strong></p>
+      <p id="v2-review-summary"></p>
       <details open>
-        <summary>创意与完成度排名</summary>
+        <summary>V1 创意与完成度排名</summary>
         <div class="review-controls">
           <label for="review-sort">排序方式</label>
           <select id="review-sort"><option value="combined">综合</option><option value="idea">创意</option><option value="execution">完成度</option></select>
@@ -28,9 +29,18 @@
         </div>
         <ol id="review-ranking"></ol>
       </details>
+      <details>
+        <summary>V2 改进对照</summary>
+        <ol id="v2-fixes"></ol>
+        <a href="v2-gates.json" target="_blank" rel="noopener">查看逐片验收 ↗</a>
+      </details>
     </section>
     <section class="shell gallery-nav" aria-label="挑选样片">
       <div class="gallery-controls">
+        <div class="edition-toggle" role="group" aria-label="样片版本">
+          <button type="button" data-edition="v2" aria-pressed="true">V2 改进版</button>
+          <button type="button" data-edition="v1" aria-pressed="false">V1 对照</button>
+        </div>
         <div id="filters" class="filters" role="group" aria-label="按机制类型筛选"></div>
         <button id="saved-only" class="saved-only" type="button" aria-pressed="false" aria-controls="reels">只看已选 <strong id="saved-count">0</strong></button>
       </div>
@@ -62,6 +72,7 @@
         <figcaption class="steps"></figcaption>
       </figure>
       <p class="film-review" hidden></p>
+      <p class="film-v2-status" hidden></p>
       <p class="evidence"><a class="motion" target="_blank" rel="noopener">10fps 动作分解 ↗</a><a class="overview" target="_blank" rel="noopener">1fps 全片 ↗</a><a class="download" download>下载 MP4 ↓</a></p>
     </article>
   </template>
