@@ -68,6 +68,8 @@ h1 { font-size: clamp(2.34rem, 5vw, 4rem); line-height: 1.08; letter-spacing: -.
 .badge { padding: 2px 6px; background: #edf2ef; color: #354e42; border-radius: 4px; white-space: nowrap; }
 .badge.production { color: #12523c; background: #e0f2e9; }
 .badge.experimental { color: #5a503d; background: #f4efe5; }
+.badge.archive { color: #624227; background: #fff0e0; }
+.badge.source { color: #514436; background: #f4eee6; }
 .badge.score { color: #4c5b21; background: #eff4df; font-variant-numeric: tabular-nums; }
 .card-materials { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; margin-bottom: 8px; }
 .card-materials button { color: var(--ink); background: #f6f8f6; border: 1px solid var(--line); border-radius: 4px;

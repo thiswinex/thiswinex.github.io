@@ -68,6 +68,7 @@ function setGroup(state, group) {
   state.sample = state.template.samples[group];
   state.node.dataset.activeGroup = group;
   state.node.dataset.available = String(Boolean(state.sample));
+  refreshMetadata(state);
   state.playRequest += 1;
   state.video.pause();
   if (state.video.hasAttribute("src")) {
@@ -140,6 +141,24 @@ function addBadge(parent, text, className = "") {
   parent.append(span);
 }
 
+function refreshMetadata(state) {
+  const { template, sample, meta } = state;
+  meta.replaceChildren();
+  const pools = { production: "生产默认", experimental: "实验可选", history: "历史旧线" };
+  addBadge(meta, pools[template.pool], template.pool === "history" ? "archive" : template.pool);
+  if (sample?.spec) {
+    addBadge(meta, sample.spec.width + "×" + sample.spec.height);
+    addBadge(meta, sample.spec.fpsLabel + "fps");
+    addBadge(meta, sample.spec.audioLabel);
+  } else if (template.fps != null) {
+    addBadge(meta, template.fps + "fps");
+  }
+  if (template.historyLabel) addBadge(meta, template.historyLabel, "source");
+  if (template.sam2) addBadge(meta, "SAM2");
+  if (template.qwen) addBadge(meta, "Qwen");
+  if (Number.isFinite(template.score)) addBadge(meta, "综合 " + template.score, "score");
+}
+
 function renderCard(template, recommendation) {
   const node = select("catalog-card").content.firstElementChild.cloneNode(true);
   node.dataset.template = template.id;
@@ -151,18 +170,15 @@ function renderCard(template, recommendation) {
   node.querySelector(".template-id").textContent = template.id;
   node.querySelector("h2").textContent = template.name;
   node.querySelector(".description").textContent = template.description;
-  const meta = node.querySelector(".metadata");
-  addBadge(meta, template.pool === "production" ? "生产默认" : "实验可选", template.pool);
-  addBadge(meta, template.fps + "fps");
-  if (template.sam2) addBadge(meta, "SAM2");
-  if (template.qwen) addBadge(meta, "Qwen");
-  if (Number.isFinite(template.score)) addBadge(meta, "综合 " + template.score, "score");
   const detail = node.querySelector("[data-detail]");
   detail.href = template.detail;
+  if (template.detail === "#history-context") {
+    detail.addEventListener("click", () => { select("history-context").open = true; });
+  }
   detail.setAttribute("aria-label", template.name + "详情");
 
   const state = {
-    node, template, recommendation,
+    node, template, recommendation, meta: node.querySelector(".metadata"),
     video: node.querySelector("video"),
     frame: node.querySelector(".video-frame"),
     tile: node.querySelector(".poster-tile"),
@@ -347,7 +363,8 @@ async function start() {
     const response = await fetch("catalog.json");
     if (!response.ok) throw new Error("catalog response");
     const data = await response.json();
-    if (!Array.isArray(data.templates) || data.templates.length !== 28) throw new Error("catalog entry count");
+    if (!Array.isArray(data.templates) || data.templates.length !== data.templateCount ||
+        data.templateCount < 42) throw new Error("catalog entry count");
     for (const [rank, template] of data.templates.entries()) {
       if (cards.has(template.id)) throw new Error("duplicate catalog entry");
       const state = renderCard(template, rank);
@@ -356,6 +373,14 @@ async function start() {
     }
     grid.append(...ordered.map((state) => state.node));
     const samples = ordered.reduce((sum, { template }) => sum + Object.values(template.samples).filter(Boolean).length, 0);
+    const history = ordered.filter(({ template }) => template.pool === "history").length;
+    const extras = ordered.filter(({ template }) => template.series === "archive-extra").length;
+    controls.pool.querySelector('[value="all"]').textContent = "全部（" + ordered.length + "）";
+    controls.pool.querySelector('[value="history"]').textContent = "早期生产与历史旧线（" + history + "）";
+    const extraFilter = controls.series.querySelector('[value="archive-extra"]');
+    extraFilter.hidden = extras === 0;
+    extraFilter.disabled = extras === 0;
+    extraFilter.textContent = "原生档案补录（" + extras + "）";
     select("catalog-total").textContent = ordered.length + " 款模板 · " + samples + " 条样片";
     registerControls();
     loadSelection();

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="按素材组横评 VividLog 的 28 款模板，筛选并复制你的挑片清单。">
+  <meta name="description" content="按素材组横评 VividLog 全历史模板，筛选并复制你的挑片清单。">
   <title>VividLog 挑片看板</title>
   <link rel="stylesheet" href="catalog.css">
   <script src="catalog.js" defer></script>
@@ -37,14 +37,18 @@
       <div class="filters">
         <label for="pool-filter">模板池
           <select id="pool-filter">
-            <option value="all">全部（28）</option>
+            <option value="all">全部</option>
             <option value="production">默认推荐生产池（15）</option>
             <option value="experimental">实验可选池（13）</option>
+            <option value="history">早期生产与历史旧线</option>
           </select>
         </label>
         <label for="series-filter">系列
           <select id="series-filter">
             <option value="all">全部系列</option>
+            <option value="native-history">早期生产与合作者原生（7）</option>
+            <option value="transitional-history">早期阅读与过渡款（7）</option>
+            <option value="archive-extra">原生档案补录</option>
             <option value="spatiotemporal">时空交互 P01–P16（16）</option>
             <option value="geometry">空间几何 Z01–Z05（5）</option>
             <option value="scrapbook">手账活拼图 V14＋E/F/G（4）</option>
@@ -76,13 +80,16 @@
     <p class="empty" id="catalog-empty" hidden></p>
     <div id="catalog-grid" class="catalog-grid"></div>
 
-    <details class="history">
+    <details class="history" id="history-context">
       <summary>历史来源与原生架构</summary>
       <dl>
         <dt>PC6</dt><dd>原生六格漫画模板，使用固定六格排版和对白。</dd>
         <dt>F3-v34 TimeScrolling</dt><dd>Zhangfj 的滚动漫画版式，提供分页翻滚和逐格取景。</dd>
         <dt>DJInory V11</dt><dd>拍立得素材逐张入场、聚焦并归档，尾段多窗同播。</dd>
         <dt>Zhangfj CollagePlog / PhoneScreen</dt><dd>分别为日常拼贴与手机实况画面的原生来源。</dd>
+        <dt>原生档案补录</dt><dd>R8 通关漫画、R9 动作漫画、R10 实景记忆卡和 F1 八卡焦点均由固定历史渲染器生成。</dd>
+        <dt>音轨</dt><dd>「原生静音」表示视频没有音轨。「静音 AAC」表示原生流程输出了音轨，但获准输入未提供可听原声。</dd>
+        <dt>配乐署名</dt><dd>《Carefree》《Vibing Over Venus》《Life of Riley》由 Kevin MacLeod 创作（incompetech.com），按 CC BY 4.0 授权。按各片时长剪辑、混音和编码。许可网址为 creativecommons.org/licenses/by/4.0/。</dd>
       </dl>
     </details>
   </main>

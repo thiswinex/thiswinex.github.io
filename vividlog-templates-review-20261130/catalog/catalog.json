@@ -895,6 +895,1357 @@
           "contact": "../v2-preview/contact/h-outing.jpg"
         }
       }
+    },
+    {
+      "id": "PC6",
+      "name": "六格焦点漫画",
+      "description": "六格纸面保留全页，焦点片段依次抬升，原生对白跟随当前格。",
+      "pool": "history",
+      "series": "native-history",
+      "sam2": false,
+      "qwen": false,
+      "fps": null,
+      "score": null,
+      "detail": "#history-context",
+      "historyLabel": "原生产 · focus-paper",
+      "samples": {
+        "dali": {
+          "video": "media/history/PC6/dali/film.mp4",
+          "poster": "media/history/PC6/dali/poster.jpg",
+          "contact": "media/history/PC6/dali/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1526,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 14.4,
+            "frames": 432,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "有声",
+            "audible": true,
+            "peak_dbfs": -8.2
+          }
+        },
+        "zoo": {
+          "video": "media/history/PC6/zoo/film.mp4",
+          "poster": "media/history/PC6/zoo/poster.jpg",
+          "contact": "media/history/PC6/zoo/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1526,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 14.4,
+            "frames": 432,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "有声",
+            "audible": true,
+            "peak_dbfs": -8.2
+          }
+        },
+        "outing-30": {
+          "video": "media/history/PC6/outing-30/film.mp4",
+          "poster": "media/history/PC6/outing-30/poster.jpg",
+          "contact": "media/history/PC6/outing-30/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1526,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 14.4,
+            "frames": 432,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "有声",
+            "audible": true,
+            "peak_dbfs": -8.2
+          }
+        }
+      }
+    },
+    {
+      "id": "F3",
+      "name": "三行手绘翻页漫画",
+      "description": "三行画面沿原生 TimeScrolling 翻页，手绘边框和气泡跟着当前片段。",
+      "pool": "history",
+      "series": "native-history",
+      "sam2": false,
+      "qwen": false,
+      "fps": null,
+      "score": null,
+      "detail": "#history-context",
+      "historyLabel": "Zhangfj · TimeScrolling v34",
+      "samples": {
+        "dali": {
+          "video": "media/history/F3/dali/film.mp4",
+          "poster": "media/history/F3/dali/poster.jpg",
+          "contact": "media/history/F3/dali/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1526,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 8.5,
+            "frames": 255,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        },
+        "zoo": {
+          "video": "media/history/F3/zoo/film.mp4",
+          "poster": "media/history/F3/zoo/poster.jpg",
+          "contact": "media/history/F3/zoo/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1526,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 8.5,
+            "frames": 255,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        },
+        "outing-30": {
+          "video": "media/history/F3/outing-30/film.mp4",
+          "poster": "media/history/F3/outing-30/poster.jpg",
+          "contact": "media/history/F3/outing-30/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1526,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 8.5,
+            "frames": 255,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        }
+      }
+    },
+    {
+      "id": "S20",
+      "name": "高密度长卷漫画",
+      "description": "用 10 或 15 个审核短窗铺成长卷，原生长卷按焦点流动。",
+      "pool": "history",
+      "series": "native-history",
+      "sam2": false,
+      "qwen": false,
+      "fps": null,
+      "score": null,
+      "detail": "#history-context",
+      "historyLabel": "原生产 · scroll 源族",
+      "samples": {
+        "dali": {
+          "video": "media/history/S20/dali/film.mp4",
+          "poster": "media/history/S20/dali/poster.jpg",
+          "contact": "media/history/S20/dali/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 720,
+            "height": 1018,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 14.933333,
+            "frames": 448,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        },
+        "zoo": {
+          "video": "media/history/S20/zoo/film.mp4",
+          "poster": "media/history/S20/zoo/poster.jpg",
+          "contact": "media/history/S20/zoo/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 720,
+            "height": 1018,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 9.066667,
+            "frames": 272,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        },
+        "outing-30": {
+          "video": "media/history/S20/outing-30/film.mp4",
+          "poster": "media/history/S20/outing-30/poster.jpg",
+          "contact": "media/history/S20/outing-30/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 720,
+            "height": 1018,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 14.933333,
+            "frames": 448,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        }
+      }
+    },
+    {
+      "id": "V11",
+      "name": "动态拍立得",
+      "description": "拍立得逐张出现、放大聚焦并回落，末段多窗同播。",
+      "pool": "history",
+      "series": "native-history",
+      "sam2": false,
+      "qwen": false,
+      "fps": null,
+      "score": null,
+      "detail": "#history-context",
+      "historyLabel": "2026-10 · DJInory",
+      "samples": {
+        "dali": {
+          "video": "media/history/V11/dali/film.mp4",
+          "poster": "media/history/V11/dali/poster.jpg",
+          "contact": "media/history/V11/dali/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 720,
+            "height": 960,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 17.433008,
+            "frames": 523,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "有声",
+            "audible": true,
+            "peak_dbfs": -15.7
+          }
+        },
+        "zoo": {
+          "video": "media/history/V11/zoo/film.mp4",
+          "poster": "media/history/V11/zoo/poster.jpg",
+          "contact": "media/history/V11/zoo/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 720,
+            "height": 960,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 17.5,
+            "frames": 525,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "有声",
+            "audible": true,
+            "peak_dbfs": -15.7
+          }
+        },
+        "outing-30": {
+          "video": "media/history/V11/outing-30/film.mp4",
+          "poster": "media/history/V11/outing-30/poster.jpg",
+          "contact": "media/history/V11/outing-30/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 720,
+            "height": 960,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 17.5,
+            "frames": 525,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "有声",
+            "audible": true,
+            "peak_dbfs": -15.7
+          }
+        }
+      }
+    },
+    {
+      "id": "V13",
+      "name": "多尺度记忆卷轴",
+      "description": "原生卷轴中活跃窗与陪衬窗同步，人物可以越过已绑定的窗边。",
+      "pool": "history",
+      "series": "native-history",
+      "sam2": true,
+      "qwen": false,
+      "fps": null,
+      "score": null,
+      "detail": "#history-context",
+      "historyLabel": "DJInory · reviewed-v13",
+      "samples": {
+        "dali": {
+          "video": "media/history/V13/dali/film.mp4",
+          "poster": "media/history/V13/dali/poster.jpg",
+          "contact": "media/history/V13/dali/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1576,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 11.066667,
+            "frames": 332,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "静音 AAC",
+            "audible": false,
+            "peak_dbfs": -91.0
+          }
+        },
+        "zoo": {
+          "video": "media/history/V13/zoo/film.mp4",
+          "poster": "media/history/V13/zoo/poster.jpg",
+          "contact": "media/history/V13/zoo/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1576,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 11.166667,
+            "frames": 335,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "静音 AAC",
+            "audible": false,
+            "peak_dbfs": -91.0
+          }
+        },
+        "outing-30": {
+          "video": "media/history/V13/outing-30/film.mp4",
+          "poster": "media/history/V13/outing-30/poster.jpg",
+          "contact": "media/history/V13/outing-30/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1576,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 11.166667,
+            "frames": 335,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "静音 AAC",
+            "audible": false,
+            "peak_dbfs": -91.0
+          }
+        }
+      }
+    },
+    {
+      "id": "PhoneScreen",
+      "name": "手机实况框",
+      "description": "多路片段同时在手机取景页内播放，保留原生并屏和画面边框。",
+      "pool": "history",
+      "series": "native-history",
+      "sam2": false,
+      "qwen": false,
+      "fps": null,
+      "score": null,
+      "detail": "#history-context",
+      "historyLabel": "Zhangfj · PhoneScreen v21",
+      "samples": {
+        "dali": {
+          "video": "media/history/PhoneScreen/dali/film.mp4",
+          "poster": "media/history/PhoneScreen/dali/poster.jpg",
+          "contact": "media/history/PhoneScreen/dali/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 5.866667,
+            "frames": 176,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        },
+        "zoo": {
+          "video": "media/history/PhoneScreen/zoo/film.mp4",
+          "poster": "media/history/PhoneScreen/zoo/poster.jpg",
+          "contact": "media/history/PhoneScreen/zoo/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 5.9,
+            "frames": 177,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        },
+        "outing-30": {
+          "video": "media/history/PhoneScreen/outing-30/film.mp4",
+          "poster": "media/history/PhoneScreen/outing-30/poster.jpg",
+          "contact": "media/history/PhoneScreen/outing-30/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 5.9,
+            "frames": 177,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        }
+      }
+    },
+    {
+      "id": "CollagePlog",
+      "name": "胶带手账拼贴",
+      "description": "胶带纸卡贴到手账两页，原生页序保留同屏片段。",
+      "pool": "history",
+      "series": "native-history",
+      "sam2": false,
+      "qwen": false,
+      "fps": null,
+      "score": null,
+      "detail": "#history-context",
+      "historyLabel": "2026-10 · Zhangfj",
+      "samples": {
+        "dali": {
+          "video": "media/history/CollagePlog/dali/film.mp4",
+          "poster": "media/history/CollagePlog/dali/poster.jpg",
+          "contact": "media/history/CollagePlog/dali/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 10.0,
+            "frames": 300,
+            "sar": "12260:12261",
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        },
+        "zoo": {
+          "video": "media/history/CollagePlog/zoo/film.mp4",
+          "poster": "media/history/CollagePlog/zoo/poster.jpg",
+          "contact": "media/history/CollagePlog/zoo/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 10.0,
+            "frames": 300,
+            "sar": "1:1",
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        },
+        "outing-30": {
+          "video": "media/history/CollagePlog/outing-30/film.mp4",
+          "poster": "media/history/CollagePlog/outing-30/poster.jpg",
+          "contact": "media/history/CollagePlog/outing-30/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 10.0,
+            "frames": 300,
+            "sar": "1:1",
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        }
+      }
+    },
+    {
+      "id": "reading_comic",
+      "name": "漫画阅读页",
+      "description": "TODAY / COMIC 纸面按阅读顺序点亮实景窗。",
+      "pool": "history",
+      "series": "transitional-history",
+      "sam2": false,
+      "qwen": false,
+      "fps": null,
+      "score": null,
+      "detail": "#history-context",
+      "historyLabel": "早期 Reading · 漫画预设",
+      "samples": {
+        "dali": {
+          "video": "media/history/reading_comic/dali/film.mp4",
+          "poster": "media/history/reading_comic/dali/poster.jpg",
+          "contact": "media/history/reading_comic/dali/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 9.833333,
+            "frames": 295,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "静音 AAC",
+            "audible": false,
+            "peak_dbfs": -91.0
+          }
+        },
+        "zoo": {
+          "video": "media/history/reading_comic/zoo/film.mp4",
+          "poster": "media/history/reading_comic/zoo/poster.jpg",
+          "contact": "media/history/reading_comic/zoo/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 9.933333,
+            "frames": 298,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "静音 AAC",
+            "audible": false,
+            "peak_dbfs": -91.0
+          }
+        },
+        "outing-30": {
+          "video": "media/history/reading_comic/outing-30/film.mp4",
+          "poster": "media/history/reading_comic/outing-30/poster.jpg",
+          "contact": "media/history/reading_comic/outing-30/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 9.933333,
+            "frames": 298,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "静音 AAC",
+            "audible": false,
+            "peak_dbfs": -91.0
+          }
+        }
+      }
+    },
+    {
+      "id": "reading_memory",
+      "name": "记忆阅读页",
+      "description": "LITTLE MEMORIES 页面沿当前阅读格突出短镜头。",
+      "pool": "history",
+      "series": "transitional-history",
+      "sam2": false,
+      "qwen": false,
+      "fps": null,
+      "score": null,
+      "detail": "#history-context",
+      "historyLabel": "早期 Reading · 记忆预设",
+      "samples": {
+        "dali": {
+          "video": "media/history/reading_memory/dali/film.mp4",
+          "poster": "media/history/reading_memory/dali/poster.jpg",
+          "contact": "media/history/reading_memory/dali/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 9.833333,
+            "frames": 295,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "静音 AAC",
+            "audible": false,
+            "peak_dbfs": -91.0
+          }
+        },
+        "zoo": {
+          "video": "media/history/reading_memory/zoo/film.mp4",
+          "poster": "media/history/reading_memory/zoo/poster.jpg",
+          "contact": "media/history/reading_memory/zoo/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 9.933333,
+            "frames": 298,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "静音 AAC",
+            "audible": false,
+            "peak_dbfs": -91.0
+          }
+        },
+        "outing-30": {
+          "video": "media/history/reading_memory/outing-30/film.mp4",
+          "poster": "media/history/reading_memory/outing-30/poster.jpg",
+          "contact": "media/history/reading_memory/outing-30/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 9.933333,
+            "frames": 298,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "静音 AAC",
+            "audible": false,
+            "peak_dbfs": -91.0
+          }
+        }
+      }
+    },
+    {
+      "id": "C",
+      "name": "杂志拼版画报",
+      "description": "三格杂志网格平滑交接焦点，最后定格为画报封面。",
+      "pool": "history",
+      "series": "transitional-history",
+      "sam2": true,
+      "qwen": false,
+      "fps": null,
+      "score": null,
+      "detail": "#history-context",
+      "historyLabel": "2026-11 · Vivid V4",
+      "samples": {
+        "dali": {
+          "video": "media/history/C/dali/film.mp4",
+          "poster": "media/history/C/dali/poster.jpg",
+          "contact": "media/history/C/dali/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 7.733333,
+            "frames": 232,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "有声",
+            "audible": true,
+            "peak_dbfs": -3.1
+          }
+        },
+        "zoo": {
+          "video": "../originals/editorial-bento.mp4",
+          "poster": "../media/editorial-bento.jpg",
+          "contact": "media/history/C/zoo/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 7.733333,
+            "frames": 232,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "有声",
+            "audible": true,
+            "peak_dbfs": -3.1
+          }
+        },
+        "outing-30": {
+          "video": "media/history/C/outing-30/film.mp4",
+          "poster": "media/history/C/outing-30/poster.jpg",
+          "contact": "media/history/C/outing-30/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 7.733333,
+            "frames": 232,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "有声",
+            "audible": true,
+            "peak_dbfs": -3.1
+          }
+        }
+      }
+    },
+    {
+      "id": "D",
+      "name": "电影分镜接力",
+      "description": "四格实拍依次推入满屏，尾屏用波普画报收住反转。",
+      "pool": "history",
+      "series": "transitional-history",
+      "sam2": false,
+      "qwen": true,
+      "fps": null,
+      "score": null,
+      "detail": "#history-context",
+      "historyLabel": "2026-11 · Vivid V4",
+      "samples": {
+        "dali": {
+          "video": "media/history/D/dali/film.mp4",
+          "poster": "media/history/D/dali/poster.jpg",
+          "contact": "media/history/D/dali/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 9.2,
+            "frames": 276,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "有声",
+            "audible": true,
+            "peak_dbfs": -4.0
+          }
+        },
+        "zoo": {
+          "video": "media/history/D/zoo/film.mp4",
+          "poster": "media/history/D/zoo/poster.jpg",
+          "contact": "media/history/D/zoo/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 9.2,
+            "frames": 276,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "有声",
+            "audible": true,
+            "peak_dbfs": -4.0
+          }
+        },
+        "outing-30": {
+          "video": "media/history/D/outing-30/film.mp4",
+          "poster": "media/history/D/outing-30/poster.jpg",
+          "contact": "media/history/D/outing-30/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 9.2,
+            "frames": 276,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "有声",
+            "audible": true,
+            "peak_dbfs": -4.0
+          }
+        }
+      }
+    },
+    {
+      "id": "ink_reveal",
+      "name": "水墨显影",
+      "description": "实拍从青绿墨色里逐层露出，保留宣纸叠层。",
+      "pool": "history",
+      "series": "transitional-history",
+      "sam2": true,
+      "qwen": true,
+      "fps": null,
+      "score": null,
+      "detail": "#history-context",
+      "historyLabel": "2026-11 · Vivid V2",
+      "samples": {
+        "dali": {
+          "video": "../media/ink-reveal.mp4",
+          "poster": "../media/ink-reveal.jpg",
+          "contact": "media/history/ink_reveal/dali/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 540,
+            "height": 720,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 8.0,
+            "frames": 240,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "有声",
+            "audible": true,
+            "peak_dbfs": -4.1
+          }
+        },
+        "zoo": {
+          "video": "media/history/ink_reveal/zoo/film.mp4",
+          "poster": "media/history/ink_reveal/zoo/poster.jpg",
+          "contact": "media/history/ink_reveal/zoo/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1440,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 8.0,
+            "frames": 240,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "有声",
+            "audible": true,
+            "peak_dbfs": -3.8
+          }
+        },
+        "outing-30": {
+          "video": "media/history/ink_reveal/outing-30/film.mp4",
+          "poster": "media/history/ink_reveal/outing-30/poster.jpg",
+          "contact": "media/history/ink_reveal/outing-30/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1440,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 8.0,
+            "frames": 240,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "有声",
+            "audible": true,
+            "peak_dbfs": -4.7
+          }
+        }
+      }
+    },
+    {
+      "id": "scrapbook_tour",
+      "name": "手账巡演",
+      "description": "拍立得按顺序在纸页上展开，Q 版贴纸串过照片。",
+      "pool": "history",
+      "series": "transitional-history",
+      "sam2": false,
+      "qwen": true,
+      "fps": null,
+      "score": null,
+      "detail": "#history-context",
+      "historyLabel": "2026-11 · Vivid V2",
+      "samples": {
+        "dali": {
+          "video": "media/history/scrapbook_tour/dali/film.mp4",
+          "poster": "media/history/scrapbook_tour/dali/poster.jpg",
+          "contact": "media/history/scrapbook_tour/dali/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 13.5,
+            "frames": 405,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "有声",
+            "audible": true,
+            "peak_dbfs": -3.5
+          }
+        },
+        "zoo": {
+          "video": "media/history/scrapbook_tour/zoo/film.mp4",
+          "poster": "media/history/scrapbook_tour/zoo/poster.jpg",
+          "contact": "media/history/scrapbook_tour/zoo/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 13.5,
+            "frames": 405,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "有声",
+            "audible": true,
+            "peak_dbfs": -3.4
+          }
+        },
+        "outing-30": {
+          "video": "media/history/scrapbook_tour/outing-30/film.mp4",
+          "poster": "media/history/scrapbook_tour/outing-30/poster.jpg",
+          "contact": "media/history/scrapbook_tour/outing-30/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 13.5,
+            "frames": 405,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "有声",
+            "audible": true,
+            "peak_dbfs": -3.5
+          }
+        }
+      }
+    },
+    {
+      "id": "comic_relay_frame",
+      "name": "气球字接力",
+      "description": "连体异形窗对白接力，以气球字和漫画尾牌收束。",
+      "pool": "history",
+      "series": "transitional-history",
+      "sam2": false,
+      "qwen": true,
+      "fps": null,
+      "score": null,
+      "detail": "#history-context",
+      "historyLabel": "2026-11 · Vivid V2",
+      "samples": {
+        "dali": {
+          "video": "media/history/comic_relay_frame/dali/film.mp4",
+          "poster": "media/history/comic_relay_frame/dali/poster.jpg",
+          "contact": "media/history/comic_relay_frame/dali/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1440,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 9.2,
+            "frames": 276,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "有声",
+            "audible": true,
+            "peak_dbfs": -4.9
+          }
+        },
+        "zoo": {
+          "video": "media/history/comic_relay_frame/zoo/film.mp4",
+          "poster": "media/history/comic_relay_frame/zoo/poster.jpg",
+          "contact": "media/history/comic_relay_frame/zoo/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1440,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 9.2,
+            "frames": 276,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "有声",
+            "audible": true,
+            "peak_dbfs": -4.9
+          }
+        },
+        "outing-30": {
+          "video": "media/history/comic_relay_frame/outing-30/film.mp4",
+          "poster": "media/history/comic_relay_frame/outing-30/poster.jpg",
+          "contact": "media/history/comic_relay_frame/outing-30/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1440,
+            "fps": "30",
+            "fpsLabel": "30",
+            "duration": 9.2,
+            "frames": 276,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 1,
+            "audioLabel": "有声",
+            "audible": true,
+            "peak_dbfs": -4.9
+          }
+        }
+      }
+    },
+    {
+      "id": "GamePage",
+      "name": "出门去发现",
+      "description": "原生 R8 四窗用描边强调当前格，大字、对白和进度条跟着阅读。",
+      "pool": "history",
+      "series": "archive-extra",
+      "sam2": false,
+      "qwen": false,
+      "fps": null,
+      "score": null,
+      "detail": "#history-context",
+      "historyLabel": "2026-10 · R8 原生主题",
+      "samples": {
+        "dali": {
+          "video": "media/history/GamePage/dali/film.mp4",
+          "poster": "media/history/GamePage/dali/poster.jpg",
+          "contact": "media/history/GamePage/dali/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "24",
+            "fpsLabel": "24",
+            "duration": 6.0,
+            "frames": 144,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        },
+        "zoo": {
+          "video": "media/history/GamePage/zoo/film.mp4",
+          "poster": "media/history/GamePage/zoo/poster.jpg",
+          "contact": "media/history/GamePage/zoo/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "24",
+            "fpsLabel": "24",
+            "duration": 6.0,
+            "frames": 144,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        },
+        "outing-30": {
+          "video": "media/history/GamePage/outing-30/film.mp4",
+          "poster": "media/history/GamePage/outing-30/poster.jpg",
+          "contact": "media/history/GamePage/outing-30/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "24",
+            "fpsLabel": "24",
+            "duration": 6.0,
+            "frames": 144,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        }
+      }
+    },
+    {
+      "id": "ComicAction",
+      "name": "漫画动作页",
+      "description": "原生 R9 漫画页以粗墨轮廓分格，活跃画格局部放大。",
+      "pool": "history",
+      "series": "archive-extra",
+      "sam2": false,
+      "qwen": false,
+      "fps": null,
+      "score": null,
+      "detail": "#history-context",
+      "historyLabel": "2026-10 · R9 原生主题",
+      "samples": {
+        "dali": {
+          "video": "media/history/ComicAction/dali/film.mp4",
+          "poster": "media/history/ComicAction/dali/poster.jpg",
+          "contact": "media/history/ComicAction/dali/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "24",
+            "fpsLabel": "24",
+            "duration": 6.0,
+            "frames": 144,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        },
+        "zoo": {
+          "video": "media/history/ComicAction/zoo/film.mp4",
+          "poster": "media/history/ComicAction/zoo/poster.jpg",
+          "contact": "media/history/ComicAction/zoo/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "24",
+            "fpsLabel": "24",
+            "duration": 6.0,
+            "frames": 144,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        },
+        "outing-30": {
+          "video": "media/history/ComicAction/outing-30/film.mp4",
+          "poster": "media/history/ComicAction/outing-30/poster.jpg",
+          "contact": "media/history/ComicAction/outing-30/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "24",
+            "fpsLabel": "24",
+            "duration": 6.0,
+            "frames": 144,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        }
+      }
+    },
+    {
+      "id": "SceneCards",
+      "name": "实景记忆卡片",
+      "description": "原生 R10 把透视动态纸片叠在实景上，取景器按路径移动并盖收藏章。",
+      "pool": "history",
+      "series": "archive-extra",
+      "sam2": false,
+      "qwen": false,
+      "fps": null,
+      "score": null,
+      "detail": "#history-context",
+      "historyLabel": "2026-10 · R10 原生主题",
+      "samples": {
+        "dali": {
+          "video": "media/history/SceneCards/dali/film.mp4",
+          "poster": "media/history/SceneCards/dali/poster.jpg",
+          "contact": "media/history/SceneCards/dali/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "24",
+            "fpsLabel": "24",
+            "duration": 6.0,
+            "frames": 144,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        },
+        "zoo": {
+          "video": "media/history/SceneCards/zoo/film.mp4",
+          "poster": "media/history/SceneCards/zoo/poster.jpg",
+          "contact": "media/history/SceneCards/zoo/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "24",
+            "fpsLabel": "24",
+            "duration": 6.0,
+            "frames": 144,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        },
+        "outing-30": {
+          "video": "media/history/SceneCards/outing-30/film.mp4",
+          "poster": "media/history/SceneCards/outing-30/poster.jpg",
+          "contact": "media/history/SceneCards/outing-30/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "24",
+            "fpsLabel": "24",
+            "duration": 6.0,
+            "frames": 144,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        }
+      }
+    },
+    {
+      "id": "FocusFilmA",
+      "name": "八卡焦点手账",
+      "description": "原版 F1 信封入场带出八张实况卡，焦点独立放大后回到整页。",
+      "pool": "history",
+      "series": "archive-extra",
+      "sam2": false,
+      "qwen": false,
+      "fps": null,
+      "score": null,
+      "detail": "#history-context",
+      "historyLabel": "2026-10 · F1 原生入口",
+      "samples": {
+        "dali": {
+          "video": "media/history/FocusFilmA/dali/film.mp4",
+          "poster": "media/history/FocusFilmA/dali/poster.jpg",
+          "contact": "media/history/FocusFilmA/dali/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "24",
+            "fpsLabel": "24",
+            "duration": 6.0,
+            "frames": 144,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        },
+        "zoo": {
+          "video": "media/history/FocusFilmA/zoo/film.mp4",
+          "poster": "media/history/FocusFilmA/zoo/poster.jpg",
+          "contact": "media/history/FocusFilmA/zoo/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "24",
+            "fpsLabel": "24",
+            "duration": 3.25,
+            "frames": 78,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        },
+        "outing-30": {
+          "video": "media/history/FocusFilmA/outing-30/film.mp4",
+          "poster": "media/history/FocusFilmA/outing-30/poster.jpg",
+          "contact": "media/history/FocusFilmA/outing-30/4frames.jpg",
+          "contactLabel": "四帧图证",
+          "spec": {
+            "width": 1080,
+            "height": 1920,
+            "fps": "24",
+            "fpsLabel": "24",
+            "duration": 4.583008,
+            "frames": 110,
+            "sar": null,
+            "codec": "h264",
+            "audioStreams": 0,
+            "audioLabel": "原生静音",
+            "audible": false,
+            "peak_dbfs": null
+          }
+        }
+      }
     }
-  ]
+  ],
+  "templateCount": 46
 }
