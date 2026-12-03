@@ -1,0 +1,900 @@
+{
+  "registryCommit": "128ff13c523533b085154fff21ccc5b6ee347b64",
+  "templates": [
+    {
+      "id": "P07",
+      "name": "跨格走秀",
+      "description": "一个实拍抠像越过不同时空。脚步经过的框由浅灰进入全彩续播。",
+      "pool": "production",
+      "series": "spatiotemporal",
+      "sam2": true,
+      "qwen": true,
+      "fps": 30,
+      "score": 8.96,
+      "detail": "../spatiotemporal-lab/#P07",
+      "edition": "V2",
+      "samples": {
+        "dali": {
+          "video": "../spatiotemporal-lab/films-v2/P07/dali/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P07/dali/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P07/dali/1fps.jpg"
+        },
+        "zoo": {
+          "video": "../spatiotemporal-lab/films-v2/P07/zoo/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P07/zoo/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P07/zoo/1fps.jpg"
+        },
+        "outing-30": {
+          "video": "../spatiotemporal-lab/films-v2/P07/outing-30/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P07/outing-30/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P07/outing-30/1fps.jpg"
+        }
+      }
+    },
+    {
+      "id": "P10",
+      "name": "自动对焦吐相纸",
+      "description": "跟着人脸或主体锁定对焦框。快门打开时，相纸带着活画面飞出去。",
+      "pool": "production",
+      "series": "spatiotemporal",
+      "sam2": false,
+      "qwen": true,
+      "fps": 30,
+      "score": 8.86,
+      "detail": "../spatiotemporal-lab/#P10",
+      "edition": "V2",
+      "samples": {
+        "dali": {
+          "video": "../spatiotemporal-lab/films-v2/P10/dali/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P10/dali/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P10/dali/1fps.jpg"
+        },
+        "zoo": {
+          "video": "../spatiotemporal-lab/films-v2/P10/zoo/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P10/zoo/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P10/zoo/1fps.jpg"
+        },
+        "outing-30": {
+          "video": "../spatiotemporal-lab/films-v2/P10/outing-30/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P10/outing-30/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P10/outing-30/1fps.jpg"
+        }
+      }
+    },
+    {
+      "id": "P15",
+      "name": "光圈传送门",
+      "description": "正在播的下一段藏在圆窗内。穿过去后，上一段停进实况索引栏。",
+      "pool": "production",
+      "series": "spatiotemporal",
+      "sam2": false,
+      "qwen": true,
+      "fps": 30,
+      "score": 8.8,
+      "detail": "../unified-merge-review/#portal",
+      "edition": "V2",
+      "samples": {
+        "dali": {
+          "video": "media/p15-dali-fixed.mp4",
+          "poster": "../unified-merge-review/media/p15-dali/after.jpg",
+          "contact": "../unified-merge-review/media/p15-dali/after.jpg",
+          "contactLabel": "避脸图证"
+        },
+        "zoo": {
+          "video": "../spatiotemporal-lab/films-v2/P15/zoo/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P15/zoo/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P15/zoo/1fps.jpg"
+        },
+        "outing-30": {
+          "video": "../spatiotemporal-lab/films-v2/P15/outing-30/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P15/outing-30/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P15/outing-30/1fps.jpg"
+        }
+      }
+    },
+    {
+      "id": "P01",
+      "name": "长按拖入手账",
+      "description": "轮廓亮起来，主体从原片浮起，顺着指尖落进另一段真实空间。",
+      "pool": "production",
+      "series": "spatiotemporal",
+      "sam2": true,
+      "qwen": false,
+      "fps": 30,
+      "score": 8.74,
+      "detail": "../spatiotemporal-lab/#P01",
+      "edition": "V2",
+      "samples": {
+        "dali": {
+          "video": "../spatiotemporal-lab/films-v2/P01/dali/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P01/dali/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P01/dali/1fps.jpg"
+        },
+        "zoo": {
+          "video": "../spatiotemporal-lab/films-v2/P01/zoo/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P01/zoo/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P01/zoo/1fps.jpg"
+        },
+        "outing-30": {
+          "video": "../spatiotemporal-lab/films-v2/P01/outing-30/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P01/outing-30/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P01/outing-30/1fps.jpg"
+        }
+      }
+    },
+    {
+      "id": "P09",
+      "name": "群聊实况",
+      "description": "画窗逐条顶入对话，双击弹出爱心，让一条实况放大后再归位。",
+      "pool": "production",
+      "series": "spatiotemporal",
+      "sam2": false,
+      "qwen": true,
+      "fps": 30,
+      "score": 7.58,
+      "detail": "../spatiotemporal-lab/#P09",
+      "edition": "V2",
+      "samples": {
+        "dali": {
+          "video": "../spatiotemporal-lab/films-v2/P09/dali/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P09/dali/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P09/dali/1fps.jpg"
+        },
+        "zoo": {
+          "video": "../spatiotemporal-lab/films-v2/P09/zoo/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P09/zoo/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P09/zoo/1fps.jpg"
+        },
+        "outing-30": {
+          "video": "../spatiotemporal-lab/films-v2/P09/outing-30/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P09/outing-30/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P09/outing-30/1fps.jpg"
+        }
+      }
+    },
+    {
+      "id": "P04",
+      "name": "一镜拉远",
+      "description": "镜头从一张实拍里拉出来，发现它一直在一块自己的动态画板里。",
+      "pool": "production",
+      "series": "spatiotemporal",
+      "sam2": false,
+      "qwen": false,
+      "fps": 30,
+      "score": 8.62,
+      "detail": "../spatiotemporal-lab/#P04",
+      "edition": "V2",
+      "samples": {
+        "dali": {
+          "video": "../spatiotemporal-lab/films-v2/P04/dali/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P04/dali/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P04/dali/1fps.jpg"
+        },
+        "zoo": {
+          "video": "../spatiotemporal-lab/films-v2/P04/zoo/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P04/zoo/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P04/zoo/1fps.jpg"
+        },
+        "outing-30": {
+          "video": "../spatiotemporal-lab/films-v2/P04/outing-30/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P04/outing-30/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P04/outing-30/1fps.jpg"
+        }
+      }
+    },
+    {
+      "id": "E",
+      "name": "Live 粉笔涂鸦贴",
+      "description": "粉笔划线串起手绘贴纸和相纸，几格真实画面一起动起来。",
+      "pool": "production",
+      "series": "scrapbook",
+      "sam2": false,
+      "qwen": true,
+      "fps": 30,
+      "score": null,
+      "detail": "../v3-motion/",
+      "edition": "3.1",
+      "samples": {
+        "dali": {
+          "video": "../v3-motion/media/e-dali.mp4",
+          "poster": "../v3-motion/contact/e-dali.jpg",
+          "contact": "../v3-motion/contact/e-dali.jpg",
+          "posterCrop": [
+            0.15121951219512195,
+            0.5091463414634146,
+            0.13170731707317074,
+            0.43902439024390244
+          ]
+        },
+        "zoo": {
+          "video": "../v3-motion/media/e-zoo.mp4",
+          "poster": "../v3-motion/contact/e-zoo.jpg",
+          "contact": "../v3-motion/contact/e-zoo.jpg",
+          "posterCrop": [
+            0.15121951219512195,
+            0.5091463414634146,
+            0.13170731707317074,
+            0.43902439024390244
+          ]
+        },
+        "outing-30": {
+          "video": "../v3-motion/media/e-outing.mp4",
+          "poster": "../v3-motion/contact/e-outing.jpg",
+          "contact": "../v3-motion/contact/e-outing.jpg",
+          "posterCrop": [
+            0.15121951219512195,
+            0.5091463414634146,
+            0.13170731707317074,
+            0.43902439024390244
+          ]
+        }
+      }
+    },
+    {
+      "id": "F",
+      "name": "三格日常漫画",
+      "description": "三格漫画按阅读顺序切换主角，可让主体从画格中探出来。",
+      "pool": "production",
+      "series": "scrapbook",
+      "sam2": true,
+      "qwen": false,
+      "fps": 30,
+      "score": null,
+      "detail": "../v3-motion/",
+      "edition": "3.1",
+      "samples": {
+        "dali": {
+          "video": "../v3-motion/media/f-dali.mp4",
+          "poster": "../v3-motion/contact/f-dali.jpg",
+          "contact": "../v3-motion/contact/f-dali.jpg",
+          "posterCrop": [
+            0.15121951219512195,
+            0.34151329243353784,
+            0.13170731707317074,
+            0.294478527607362
+          ]
+        },
+        "zoo": {
+          "video": "../v3-motion/media/f-zoo.mp4",
+          "poster": "../v3-motion/contact/f-zoo.jpg",
+          "contact": "../v3-motion/contact/f-zoo.jpg",
+          "posterCrop": [
+            0.15121951219512195,
+            0.5091463414634146,
+            0.13170731707317074,
+            0.43902439024390244
+          ]
+        },
+        "outing-30": {
+          "video": "../v3-motion/media/f-outing.mp4",
+          "poster": "../v3-motion/contact/f-outing.jpg",
+          "contact": "../v3-motion/contact/f-outing.jpg",
+          "posterCrop": [
+            0.15121951219512195,
+            0.5091463414634146,
+            0.13170731707317074,
+            0.43902439024390244
+          ]
+        }
+      }
+    },
+    {
+      "id": "G",
+      "name": "彩色文件夹抽屉",
+      "description": "彩色文件夹逐张翻开，让分组素材在一页内同时展开。",
+      "pool": "production",
+      "series": "scrapbook",
+      "sam2": false,
+      "qwen": true,
+      "fps": 30,
+      "score": null,
+      "detail": "../v3-motion/",
+      "edition": "3.1",
+      "samples": {
+        "dali": {
+          "video": "../v3-motion/media/g-dali.mp4",
+          "poster": "../v3-motion/contact/g-dali.jpg",
+          "contact": "../v3-motion/contact/g-dali.jpg",
+          "posterCrop": [
+            0.15121951219512195,
+            0.5091463414634146,
+            0.13170731707317074,
+            0.43902439024390244
+          ]
+        },
+        "zoo": {
+          "video": "../v3-motion/media/g-zoo.mp4",
+          "poster": "../v3-motion/contact/g-zoo.jpg",
+          "contact": "../v3-motion/contact/g-zoo.jpg",
+          "posterCrop": [
+            0.15121951219512195,
+            0.5091463414634146,
+            0.13170731707317074,
+            0.43902439024390244
+          ]
+        },
+        "outing-30": {
+          "video": "../v3-motion/media/g-outing.mp4",
+          "poster": "../v3-motion/contact/g-outing.jpg",
+          "contact": "../v3-motion/contact/g-outing.jpg",
+          "posterCrop": [
+            0.15121951219512195,
+            0.5091463414634146,
+            0.13170731707317074,
+            0.43902439024390244
+          ]
+        }
+      }
+    },
+    {
+      "id": "V14",
+      "name": "旅行手账",
+      "description": "青色取景框唤出 Q 版主角，跟着它跳进 4–5 张异形手账窗。",
+      "pool": "production",
+      "series": "scrapbook",
+      "sam2": true,
+      "qwen": true,
+      "fps": 30,
+      "score": null,
+      "detail": "../unified-merge-review/#v14",
+      "edition": "V2.2",
+      "samples": {
+        "dali": {
+          "video": "../unified-merge-review/media/v14-enhanced-dali/film.mp4",
+          "poster": "../unified-merge-review/media/v14-enhanced-dali/poster.jpg",
+          "contact": "../unified-merge-review/media/v14-enhanced-dali/1fps.jpg"
+        },
+        "zoo": {
+          "video": "../unified-merge-review/media/v14-enhanced-zoo/film.mp4",
+          "poster": "../unified-merge-review/media/v14-enhanced-zoo/poster.jpg",
+          "contact": "../unified-merge-review/media/v14-enhanced-zoo/1fps.jpg"
+        },
+        "outing-30": {
+          "video": "../unified-merge-review/media/v14-enhanced-outing-30/film.mp4",
+          "poster": "../unified-merge-review/media/v14-enhanced-outing-30/poster.jpg",
+          "contact": "../unified-merge-review/media/v14-enhanced-outing-30/1fps.jpg"
+        }
+      }
+    },
+    {
+      "id": "Z01",
+      "name": "黄金螺旋",
+      "description": "四景沿黄金螺旋逐格展开，最后同时留在画面中。",
+      "pool": "production",
+      "series": "geometry",
+      "sam2": false,
+      "qwen": false,
+      "fps": 30,
+      "score": null,
+      "detail": "../unified-merge-review/#Z01",
+      "edition": "v4",
+      "samples": {
+        "dali": {
+          "video": "../unified-merge-review/media/z01-dali/film.mp4",
+          "poster": "../unified-merge-review/media/z01-dali/poster.jpg",
+          "contact": "../unified-merge-review/media/z01-dali/1fps.jpg"
+        },
+        "zoo": {
+          "video": "../unified-merge-review/media/z01-zoo/film.mp4",
+          "poster": "../unified-merge-review/media/z01-zoo/poster.jpg",
+          "contact": "../unified-merge-review/media/z01-zoo/1fps.jpg"
+        },
+        "outing-30": {
+          "video": "../unified-merge-review/media/z01-outing-30/film.mp4",
+          "poster": "../unified-merge-review/media/z01-outing-30/poster.jpg",
+          "contact": "../unified-merge-review/media/z01-outing-30/1fps.jpg"
+        }
+      }
+    },
+    {
+      "id": "Z02",
+      "name": "榻榻米铺法",
+      "description": "大小格像榻榻米一样交错拼接，画面顺着边线换位。",
+      "pool": "production",
+      "series": "geometry",
+      "sam2": false,
+      "qwen": false,
+      "fps": 30,
+      "score": null,
+      "detail": "../unified-merge-review/#Z02",
+      "edition": "v4",
+      "samples": {
+        "dali": {
+          "video": "../unified-merge-review/media/z02-dali/film.mp4",
+          "poster": "../unified-merge-review/media/z02-dali/poster.jpg",
+          "contact": "../unified-merge-review/media/z02-dali/1fps.jpg"
+        },
+        "zoo": {
+          "video": "../unified-merge-review/media/z02-zoo/film.mp4",
+          "poster": "../unified-merge-review/media/z02-zoo/poster.jpg",
+          "contact": "../unified-merge-review/media/z02-zoo/1fps.jpg"
+        },
+        "outing-30": {
+          "video": "../unified-merge-review/media/z02-outing-30/film.mp4",
+          "poster": "../unified-merge-review/media/z02-outing-30/poster.jpg",
+          "contact": "../unified-merge-review/media/z02-outing-30/1fps.jpg"
+        }
+      }
+    },
+    {
+      "id": "Z03",
+      "name": "冰裂纹窗棂",
+      "description": "斜线拼出大小不一的冰裂窗格，交错展示不同生活片段。",
+      "pool": "production",
+      "series": "geometry",
+      "sam2": false,
+      "qwen": false,
+      "fps": 30,
+      "score": null,
+      "detail": "../unified-merge-review/#Z03",
+      "edition": "v4",
+      "samples": {
+        "dali": {
+          "video": "../unified-merge-review/media/z03-dali/film.mp4",
+          "poster": "../unified-merge-review/media/z03-dali/poster.jpg",
+          "contact": "../unified-merge-review/media/z03-dali/1fps.jpg"
+        },
+        "zoo": {
+          "video": "../unified-merge-review/media/z03-zoo/film.mp4",
+          "poster": "../unified-merge-review/media/z03-zoo/poster.jpg",
+          "contact": "../unified-merge-review/media/z03-zoo/1fps.jpg"
+        },
+        "outing-30": {
+          "video": "../unified-merge-review/media/z03-outing-30/film.mp4",
+          "poster": "../unified-merge-review/media/z03-outing-30/poster.jpg",
+          "contact": "../unified-merge-review/media/z03-outing-30/1fps.jpg"
+        }
+      }
+    },
+    {
+      "id": "Z04",
+      "name": "书脊书架",
+      "description": "三层窄书脊先露一角，主窗逐层展开成整幅画面。",
+      "pool": "production",
+      "series": "geometry",
+      "sam2": false,
+      "qwen": false,
+      "fps": 30,
+      "score": null,
+      "detail": "../unified-merge-review/#Z04",
+      "edition": "v4",
+      "samples": {
+        "dali": {
+          "video": "../unified-merge-review/media/z04-dali/film.mp4",
+          "poster": "../unified-merge-review/media/z04-dali/poster.jpg",
+          "contact": "../unified-merge-review/media/z04-dali/1fps.jpg"
+        },
+        "zoo": {
+          "video": "../unified-merge-review/media/z04-zoo/film.mp4",
+          "poster": "../unified-merge-review/media/z04-zoo/poster.jpg",
+          "contact": "../unified-merge-review/media/z04-zoo/1fps.jpg"
+        },
+        "outing-30": {
+          "video": "../unified-merge-review/media/z04-outing-30/film.mp4",
+          "poster": "../unified-merge-review/media/z04-outing-30/poster.jpg",
+          "contact": "../unified-merge-review/media/z04-outing-30/1fps.jpg"
+        }
+      }
+    },
+    {
+      "id": "Z05",
+      "name": "热敏纸小票",
+      "description": "像打印小票一样向上卷动，照片和文字逐段出现。",
+      "pool": "production",
+      "series": "geometry",
+      "sam2": false,
+      "qwen": false,
+      "fps": 30,
+      "score": null,
+      "detail": "../unified-merge-review/#Z05",
+      "edition": "v4",
+      "samples": {
+        "dali": {
+          "video": "../unified-merge-review/media/z05-dali/film.mp4",
+          "poster": "../unified-merge-review/media/z05-dali/poster.jpg",
+          "contact": "../unified-merge-review/media/z05-dali/1fps.jpg"
+        },
+        "zoo": {
+          "video": "../unified-merge-review/media/z05-zoo/film.mp4",
+          "poster": "../unified-merge-review/media/z05-zoo/poster.jpg",
+          "contact": "../unified-merge-review/media/z05-zoo/1fps.jpg"
+        },
+        "outing-30": {
+          "video": "../unified-merge-review/media/z05-outing-30/film.mp4",
+          "poster": "../unified-merge-review/media/z05-outing-30/poster.jpg",
+          "contact": "../unified-merge-review/media/z05-outing-30/1fps.jpg"
+        }
+      }
+    },
+    {
+      "id": "P02",
+      "name": "定格剥离",
+      "description": "从不停播的主窗收集动作，最后让不同过往时刻同时继续。",
+      "pool": "experimental",
+      "series": "spatiotemporal",
+      "sam2": true,
+      "qwen": true,
+      "fps": 30,
+      "score": 8.66,
+      "detail": "../spatiotemporal-lab/#P02",
+      "edition": "V2",
+      "samples": {
+        "dali": {
+          "video": "../spatiotemporal-lab/films-v2/P02/dali/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P02/dali/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P02/dali/1fps.jpg"
+        },
+        "zoo": {
+          "video": "../spatiotemporal-lab/films-v2/P02/zoo/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P02/zoo/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P02/zoo/1fps.jpg"
+        },
+        "outing-30": {
+          "video": "../spatiotemporal-lab/films-v2/P02/outing-30/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P02/outing-30/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P02/outing-30/1fps.jpg"
+        }
+      }
+    },
+    {
+      "id": "P03",
+      "name": "滑刷胶卷",
+      "description": "12 个真实时间窗组成活动胶卷，从惯性滑刷到捏合、吸附和四格舒展。",
+      "pool": "experimental",
+      "series": "spatiotemporal",
+      "sam2": false,
+      "qwen": true,
+      "fps": 30,
+      "score": 8.2,
+      "detail": "../spatiotemporal-lab/#P03",
+      "edition": "V2",
+      "samples": {
+        "dali": {
+          "video": "../spatiotemporal-lab/films-v2/P03/dali/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P03/dali/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P03/dali/1fps.jpg"
+        },
+        "zoo": {
+          "video": "../spatiotemporal-lab/films-v2/P03/zoo/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P03/zoo/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P03/zoo/1fps.jpg"
+        },
+        "outing-30": {
+          "video": "../spatiotemporal-lab/films-v2/P03/outing-30/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P03/outing-30/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P03/outing-30/1fps.jpg"
+        }
+      }
+    },
+    {
+      "id": "P05",
+      "name": "桌面透视漫游",
+      "description": "相纸和木桌使用同一台透视虚拟相机，斜掠之后返回俯视。",
+      "pool": "experimental",
+      "series": "spatiotemporal",
+      "sam2": false,
+      "qwen": false,
+      "fps": 30,
+      "score": 7.96,
+      "detail": "../spatiotemporal-lab/#P05",
+      "edition": "V2",
+      "samples": {
+        "dali": {
+          "video": "../spatiotemporal-lab/films-v2/P05/dali/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P05/dali/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P05/dali/1fps.jpg"
+        },
+        "zoo": {
+          "video": "../spatiotemporal-lab/films-v2/P05/zoo/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P05/zoo/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P05/zoo/1fps.jpg"
+        },
+        "outing-30": {
+          "video": "../spatiotemporal-lab/films-v2/P05/outing-30/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P05/outing-30/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P05/outing-30/1fps.jpg"
+        }
+      }
+    },
+    {
+      "id": "P06",
+      "name": "四折页展开",
+      "description": "视频跟着三维纸页展开；焦点以原速播放，周围的时钟加速。",
+      "pool": "experimental",
+      "series": "spatiotemporal",
+      "sam2": false,
+      "qwen": false,
+      "fps": 30,
+      "score": 8.1,
+      "detail": "../spatiotemporal-lab/#P06",
+      "edition": "V2",
+      "samples": {
+        "dali": {
+          "video": "../spatiotemporal-lab/films-v2/P06/dali/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P06/dali/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P06/dali/1fps.jpg"
+        },
+        "zoo": {
+          "video": "../spatiotemporal-lab/films-v2/P06/zoo/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P06/zoo/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P06/zoo/1fps.jpg"
+        },
+        "outing-30": {
+          "video": "../spatiotemporal-lab/films-v2/P06/outing-30/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P06/outing-30/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P06/outing-30/1fps.jpg"
+        }
+      }
+    },
+    {
+      "id": "P08",
+      "name": "巨人手办",
+      "description": "真实主体在拼图上倚坐。前景与三个独立景窗以不同速度位移。",
+      "pool": "experimental",
+      "series": "spatiotemporal",
+      "sam2": true,
+      "qwen": true,
+      "fps": 30,
+      "score": 8.14,
+      "detail": "../spatiotemporal-lab/#P08",
+      "edition": "V2",
+      "samples": {
+        "dali": {
+          "video": "../spatiotemporal-lab/films-v2/P08/dali/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P08/dali/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P08/dali/1fps.jpg"
+        },
+        "zoo": {
+          "video": "../spatiotemporal-lab/films-v2/P08/zoo/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P08/zoo/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P08/zoo/1fps.jpg"
+        },
+        "outing-30": {
+          "video": "../spatiotemporal-lab/films-v2/P08/outing-30/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P08/outing-30/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P08/outing-30/1fps.jpg"
+        }
+      }
+    },
+    {
+      "id": "P11",
+      "name": "水彩手迹",
+      "description": "同一页水彩的四格依次显影成原片，湿润笔锋和纸边留在画面上。",
+      "pool": "experimental",
+      "series": "spatiotemporal",
+      "sam2": false,
+      "qwen": true,
+      "fps": 30,
+      "score": 8.46,
+      "detail": "../spatiotemporal-lab/#P11",
+      "edition": "V2",
+      "samples": {
+        "dali": {
+          "video": "../spatiotemporal-lab/films-v2/P11/dali/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P11/dali/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P11/dali/1fps.jpg"
+        },
+        "zoo": {
+          "video": "../spatiotemporal-lab/films-v2/P11/zoo/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P11/zoo/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P11/zoo/1fps.jpg"
+        },
+        "outing-30": {
+          "video": "../spatiotemporal-lab/films-v2/P11/outing-30/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P11/outing-30/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P11/outing-30/1fps.jpg"
+        }
+      }
+    },
+    {
+      "id": "P12",
+      "name": "时间碎片",
+      "description": "一张实拍切成四个相差六帧的碎片，洗牌后变成四个现实地点。",
+      "pool": "experimental",
+      "series": "spatiotemporal",
+      "sam2": false,
+      "qwen": true,
+      "fps": 30,
+      "score": 8.28,
+      "detail": "../spatiotemporal-lab/#P12",
+      "edition": "V2",
+      "samples": {
+        "dali": {
+          "video": "../spatiotemporal-lab/films-v2/P12/dali/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P12/dali/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P12/dali/1fps.jpg"
+        },
+        "zoo": {
+          "video": "../spatiotemporal-lab/films-v2/P12/zoo/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P12/zoo/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P12/zoo/1fps.jpg"
+        },
+        "outing-30": {
+          "video": "../spatiotemporal-lab/films-v2/P12/outing-30/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P12/outing-30/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P12/outing-30/1fps.jpg"
+        }
+      }
+    },
+    {
+      "id": "P13",
+      "name": "倒带磁带",
+      "description": "从收尾高光开始，转动卷盘，四章倒回起点再同时正向播放。",
+      "pool": "experimental",
+      "series": "spatiotemporal",
+      "sam2": false,
+      "qwen": true,
+      "fps": 30,
+      "score": 8.38,
+      "detail": "../spatiotemporal-lab/#P13",
+      "edition": "V2",
+      "samples": {
+        "dali": {
+          "video": "../spatiotemporal-lab/films-v2/P13/dali/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P13/dali/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P13/dali/1fps.jpg"
+        },
+        "zoo": {
+          "video": "../spatiotemporal-lab/films-v2/P13/zoo/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P13/zoo/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P13/zoo/1fps.jpg"
+        },
+        "outing-30": {
+          "video": "../spatiotemporal-lab/films-v2/P13/outing-30/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P13/outing-30/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P13/outing-30/1fps.jpg"
+        }
+      }
+    },
+    {
+      "id": "P14",
+      "name": "立体走马灯",
+      "description": "四窗按空间远近转动、显隐，一圈后同时从展台脱开平铺。",
+      "pool": "experimental",
+      "series": "spatiotemporal",
+      "sam2": false,
+      "qwen": true,
+      "fps": 30,
+      "score": 8.52,
+      "detail": "../spatiotemporal-lab/#P14",
+      "edition": "V2",
+      "samples": {
+        "dali": {
+          "video": "../spatiotemporal-lab/films-v2/P14/dali/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P14/dali/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P14/dali/1fps.jpg"
+        },
+        "zoo": {
+          "video": "../spatiotemporal-lab/films-v2/P14/zoo/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P14/zoo/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P14/zoo/1fps.jpg"
+        },
+        "outing-30": {
+          "video": "../spatiotemporal-lab/films-v2/P14/outing-30/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P14/outing-30/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P14/outing-30/1fps.jpg"
+        }
+      }
+    },
+    {
+      "id": "P16",
+      "name": "魔术牌扇",
+      "description": "四牌展开、逐张抬起，再向四角飞开。每张相牌的时间保持独立。",
+      "pool": "experimental",
+      "series": "spatiotemporal",
+      "sam2": false,
+      "qwen": true,
+      "fps": 30,
+      "score": 8.36,
+      "detail": "../spatiotemporal-lab/#P16",
+      "edition": "V2",
+      "samples": {
+        "dali": {
+          "video": "../spatiotemporal-lab/films-v2/P16/dali/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P16/dali/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P16/dali/1fps.jpg"
+        },
+        "zoo": {
+          "video": "../spatiotemporal-lab/films-v2/P16/zoo/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P16/zoo/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P16/zoo/1fps.jpg"
+        },
+        "outing-30": {
+          "video": "../spatiotemporal-lab/films-v2/P16/outing-30/film.mp4",
+          "poster": "../spatiotemporal-lab/films-v2/P16/outing-30/poster.jpg",
+          "contact": "../spatiotemporal-lab/films-v2/P16/outing-30/1fps.jpg"
+        }
+      }
+    },
+    {
+      "id": "A",
+      "name": "画境叠层",
+      "description": "分层画窗用水墨笔触过渡，再逐渐显出真实的旅途画面。",
+      "pool": "experimental",
+      "series": "classic",
+      "sam2": false,
+      "qwen": false,
+      "fps": 30,
+      "score": null,
+      "detail": "../v2-preview/#template-a",
+      "edition": "V2.2",
+      "samples": {
+        "dali": {
+          "video": "../v2-preview/media/a-dali.mp4",
+          "poster": "../v2-preview/posters/a-dali.jpg",
+          "contact": "../v2-preview/contact/a-dali.jpg"
+        },
+        "zoo": {
+          "video": "../v2-preview/media/a-zoo.mp4",
+          "poster": "../v2-preview/posters/a-zoo.jpg",
+          "contact": "../v2-preview/contact/a-zoo.jpg"
+        },
+        "outing-30": {
+          "video": "../v2-preview/media/a-outing.mp4",
+          "poster": "../v2-preview/posters/a-outing.jpg",
+          "contact": "../v2-preview/contact/a-outing.jpg"
+        }
+      }
+    },
+    {
+      "id": "B",
+      "name": "棉纸手账墙",
+      "description": "拍立得相纸铺开成一墙回忆，Q 版主角在画格间穿行。",
+      "pool": "experimental",
+      "series": "classic",
+      "sam2": false,
+      "qwen": true,
+      "fps": 30,
+      "score": null,
+      "detail": "../v2-preview/#template-b",
+      "edition": "V2.2",
+      "samples": {
+        "dali": {
+          "video": "../v2-preview/media/b-dali.mp4",
+          "poster": "../v2-preview/posters/b-dali.jpg",
+          "contact": "../v2-preview/contact/b-dali.jpg"
+        },
+        "zoo": {
+          "video": "../v2-preview/media/b-zoo.mp4",
+          "poster": "../v2-preview/posters/b-zoo.jpg",
+          "contact": "../v2-preview/contact/b-zoo.jpg"
+        },
+        "outing-30": {
+          "video": "../v2-preview/media/b-outing.mp4",
+          "poster": "../v2-preview/posters/b-outing.jpg",
+          "contact": "../v2-preview/contact/b-outing.jpg"
+        }
+      }
+    },
+    {
+      "id": "H",
+      "name": "邮票任意门",
+      "description": "小邮票框展开成实景窗，画面像寄来的明信片一样层层叠放。",
+      "pool": "experimental",
+      "series": "classic",
+      "sam2": false,
+      "qwen": true,
+      "fps": 30,
+      "score": null,
+      "detail": "../v2-preview/#template-h",
+      "edition": "V2.2",
+      "samples": {
+        "dali": {
+          "video": "../v2-preview/media/h-dali.mp4",
+          "poster": "../v2-preview/posters/h-dali.jpg",
+          "contact": "../v2-preview/contact/h-dali.jpg"
+        },
+        "zoo": {
+          "video": "../v2-preview/media/h-zoo.mp4",
+          "poster": "../v2-preview/posters/h-zoo.jpg",
+          "contact": "../v2-preview/contact/h-zoo.jpg"
+        },
+        "outing-30": {
+          "video": "../v2-preview/media/h-outing.mp4",
+          "poster": "../v2-preview/posters/h-outing.jpg",
+          "contact": "../v2-preview/contact/h-outing.jpg"
+        }
+      }
+    }
+  ]
+}
